@@ -1,483 +1,461 @@
 import { loadData, EVIDENCE } from './data.js';
 import * as store from './store.js';
-import { PLAY, TEEN, iso, parseISO, ageMonths, devMonths, ageText, stageFor, buildDay, freeze, swap, setPick, choicesFor, weekDates, coverageDays, levelOffset, progression, interestTrends } from './engine.js';
+import { SLOTS, TEEN, iso, parseISO, ageMonths, devMonths, ageText, stageFor, buildDay, freeze, swap, setPick, choicesFor, weekDates, levelOffset, progression, interestTrends } from './engine.js';
 
 {
-const $ = s => document.querySelector(s);
+// ---------- Basics ----------
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const tidy = v => String(v ?? '').replace(/\s*\((?:REF-[A-Z0-9-]+(?:,\s*)?)+\)/g, m => { const ids = m.match(/REF-[A-Z0-9-]+/g) || []; const pubs = [...new Set(ids.map(i => (D?.ref?.[i]?.publisher || '').replace(/\s*\(.*\)/, '')).filter(Boolean))]; return pubs.length ? ` (${pubs.join(', ')})` : ''; }).replace(/\s*\((LV-[A-Z0-9-]+)\)/g, (m, id) => D?.act?.[id] ? ` (see “${D.act[id].name}”)` : '');
 const esc = v => tidy(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const VIEWS = [['today', 'Today'], ['week', 'Week'], ['library', 'Activities'], ['growth', 'Growth'], ['interests', 'Interests'], ['books', 'Books'], ['more', 'More']];
-let bookSkip = 0, D, S, view = 'today', date = iso(new Date()), lib = { q: '', fits: true, cat: '', setting: '', grouping: '', dur: '', diff: '', sup: '' }, growTab = 'age', pathCat = null;
-
+const TABS = [['today', 'Today'], ['food', 'Food'], ['explore', 'Explore'], ['me', 'Child']];
+let D, S, view = 'today', date = iso(new Date()), explore = { tab: 'acts', q: '', group: '', all: false }, bookSkip = 0, page = null, pathCat = null;
 const child = () => S.children.find(c => c.id === S.active) || S.children[0];
 const catName = id => D.cat[id]?.name || id;
-const SETTING = { indoor: 'Indoors', outdoor: 'Outdoors', either: 'Indoors or out' };
-const GROUP = { individual: 'One child', group: 'Group', either: 'Alone or with others' };
-const ENJOY = { 1: 'Not keen', 2: 'It was fine', 3: 'Loved it' };
-const FIT = { easy: 'Too easy', right: 'Just right', hard: 'Too hard' };
-const MARK = { no: 'Not yet', some: 'Sometimes', often: 'Usually' };
+const slotOf = cat => SLOTS.find(s => s.cats.includes(cat)) || SLOTS[0];
 const persist = () => store.save();
-function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 2600); }
+const short = (t, n = 90) => { t = tidy(t); return t.length > n ? t.slice(0, t.lastIndexOf(' ', n)) + '…' : t; };
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 2400); }
 
-const PLANET = `<svg viewBox="0 0 320 220" role="img" aria-label="A small planet with a tree, a kite and a moon">
-<g fill="#fff">${[[20,30,2],[70,14,1.5],[300,40,2],[270,190,1.5],[40,180,1.5],[150,12,1.2],[250,90,1.2],[12,110,1]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>
+// ---------- Pictures (inline SVG, so everything works offline) ----------
+const COLOR = { move: '#ff7a66', think: '#4f7df5', create: '#b46be0', words: '#21a99c', connect: '#f0709a', life: '#f2a93b', play: '#3aa877', food: '#f2a93b' };
+const P = {
+  move: '<circle cx="24" cy="10" r="5"/><path d="M24 16l-6 12 6 4-2 10M24 16l7 8 7-3M18 28l-8 3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/>',
+  think: '<path d="M24 6a12 12 0 0 0-7 22c1 1 2 3 2 5h10c0-2 1-4 2-5A12 12 0 0 0 24 6z"/><rect x="19" y="36" width="10" height="4" rx="2"/><rect x="20" y="41" width="8" height="3" rx="1.5"/>',
+  create: '<path d="M24 6C13 6 6 14 6 23c0 8 7 13 13 11 3-1 2 4 6 4 10 0 17-7 17-16S35 6 24 6z"/><circle cx="16" cy="20" r="3" fill="#fff"/><circle cx="24" cy="14" r="3" fill="#fff"/><circle cx="32" cy="20" r="3" fill="#fff"/>',
+  words: '<path d="M6 10c6-2 12-1 17 3v27c-5-4-11-5-17-3zM42 10c-6-2-12-1-17 3v27c5-4 11-5 17-3z"/>',
+  connect: '<path d="M24 41S6 30 6 18a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 12-18 23-18 23z"/>',
+  life: '<path d="M8 22L24 8l16 14v18H8z"/><rect x="20" y="28" width="8" height="12" fill="#fff"/>',
+  play: '<path d="M24 4l14 14-14 14L10 18z"/><path d="M24 32c-2 4 2 6 0 10" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>',
+  food: '<path d="M6 22h36a18 18 0 0 1-36 0z"/><path d="M15 16c0-4 4-4 4-8M24 16c0-4 4-4 4-8M33 16c0-4 4-4 4-8" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>',
+  today: '<circle cx="24" cy="24" r="9"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M38 10l-4 4M14 34l-4 4" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>',
+  explore: '<circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="4"/><path d="M31 17l-4 10-10 4 4-10z"/>',
+  me: '<circle cx="24" cy="16" r="9"/><path d="M7 42c2-10 9-14 17-14s15 4 17 14z"/>',
+  check: '<path d="M10 25l9 9 19-19" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+  book: '<rect x="10" y="6" width="28" height="36" rx="3"/><rect x="15" y="12" width="18" height="4" rx="2" fill="#fff"/>',
+  question: '<circle cx="24" cy="24" r="19"/><path d="M18 18a6 6 0 1 1 9 5c-2 1-3 2-3 5" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="24" cy="35" r="2.5" fill="#fff"/>',
+  shield: '<path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10z"/>',
+  chart: '<rect x="8" y="26" width="7" height="14" rx="2"/><rect x="20" y="16" width="7" height="24" rx="2"/><rect x="32" y="8" width="7" height="32" rx="2"/>',
+  star: '<path d="M24 5l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z"/>',
+  clock: '<circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="4"/><path d="M24 13v12l8 5" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>',
+  gear: '<circle cx="24" cy="24" r="7" fill="#fff"/><path d="M21 4h6l1 6 5 2 5-4 4 4-4 5 2 5 6 1v6l-6 1-2 5 4 5-4 4-5-4-5 2-1 6h-6l-1-6-5-2-5 4-4-4 4-5-2-5-6-1v-6l6-1 2-5-4-5 4-4 5 4 5-2z"/>',
+  egg: '<ellipse cx="24" cy="26" rx="13" ry="16" fill="#fff" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="29" r="6"/>',
+  roti: '<circle cx="24" cy="24" r="17"/><circle cx="17" cy="19" r="2" fill="#fff" opacity=".6"/><circle cx="29" cy="27" r="2.5" fill="#fff" opacity=".6"/><circle cx="22" cy="31" r="1.5" fill="#fff" opacity=".6"/>',
+  idli: '<ellipse cx="16" cy="28" rx="10" ry="7" fill="#fff" stroke="currentColor" stroke-width="3"/><ellipse cx="32" cy="24" rx="10" ry="7" fill="#fff" stroke="currentColor" stroke-width="3"/>',
+  fruit: '<circle cx="24" cy="27" r="14"/><path d="M24 13c0-4 2-7 6-8" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M25 11c4-4 9-3 10 0-4 3-8 2-10 0z" fill="#3aa877"/>',
+  cup: '<path d="M10 12h28l-4 30H14z"/><rect x="12" y="14" width="24" height="5" fill="#fff" opacity=".5"/>',
+  sandwich: '<path d="M6 30L24 10l18 20z"/><rect x="6" y="30" width="36" height="7" rx="2"/>',
+  plate: '<circle cx="24" cy="26" r="17" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M24 26V9a17 17 0 0 1 17 17z"/><circle cx="17" cy="31" r="5"/>',
+};
+const ico = (k, color = 'currentColor', size = 24, cls = '') => `<svg class="ico ${cls}" width="${size}" height="${size}" viewBox="0 0 48 48" fill="${color}" style="color:${color}" aria-hidden="true">${P[k] || P.star}</svg>`;
+const foodIcon = n => /egg|omelette|bhurji/i.test(n) ? 'egg' : /idli|dosa|uttapam|dhokla/i.test(n) ? 'idli' : /roti|paratha|cheela|chapati/i.test(n) ? 'roti' : /fruit|banana|papaya|chikoo/i.test(n) ? 'fruit' : /milk|curd|lassi|buttermilk/i.test(n) ? 'cup' : /sandwich|toast|roll/i.test(n) ? 'sandwich' : /rice|pulao|dal|rajma|chole|sambar/i.test(n) ? 'plate' : 'food';
+const avatar = (c, size = 40) => { const hue = [...(c?.name || '?')].reduce((h, ch) => h + ch.charCodeAt(0), 0) % 360; return `<span class="avatar" style="width:${size}px;height:${size}px;background:hsl(${hue} 70% 62%);font-size:${size * 0.45}px">${esc((c?.name || '?').trim()[0]?.toUpperCase())}</span>`; };
+const PLANET = `<svg class="planet" viewBox="0 0 320 220" role="img" aria-label="A small planet with a tree and a house">
+<g fill="#fff">${[[20, 30, 2], [70, 14, 1.5], [300, 40, 2], [270, 190, 1.5], [40, 180, 1.5], [150, 12, 1.2], [250, 90, 1.2]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>
 <circle cx="268" cy="44" r="18" fill="#ffc94a"/><circle cx="276" cy="38" r="16" fill="var(--sky)"/>
-<ellipse cx="160" cy="132" rx="128" ry="26" fill="none" stroke="#ff7a66" stroke-width="7" opacity=".9"/>
-<circle cx="160" cy="120" r="72" fill="#ffc94a"/>
-<path d="M98 150a72 72 0 0 0 124 0c-30 12-94 12-124 0z" fill="#f2a93b"/>
-<path d="M32 132a128 26 0 0 0 256 0" fill="none" stroke="#ff7a66" stroke-width="7"/>
+<ellipse cx="160" cy="132" rx="128" ry="26" fill="none" stroke="#ff7a66" stroke-width="7"/><circle cx="160" cy="120" r="72" fill="#ffc94a"/>
+<path d="M98 150a72 72 0 0 0 124 0c-30 12-94 12-124 0z" fill="#f2a93b"/><path d="M32 132a128 26 0 0 0 256 0" fill="none" stroke="#ff7a66" stroke-width="7"/>
 <rect x="128" y="70" width="6" height="26" rx="2" fill="#7a4a2a"/><circle cx="131" cy="62" r="18" fill="#3aa877"/><circle cx="120" cy="70" r="11" fill="#2f9165"/>
-<rect x="164" y="80" width="30" height="22" rx="3" fill="#fff"/><path d="M160 82l19-16 19 16z" fill="#ff7a66"/><rect x="175" y="90" width="8" height="12" fill="#24307a"/>
-<path d="M210 74l-24-30" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M178 26l16 4 4 16-16-4z" fill="#ff7a66"/>
-</svg>`;
-const LOGO = `<svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="22" rx="17" ry="5" fill="none" stroke="#ff7a66" stroke-width="3"/><circle cx="20" cy="20" r="10" fill="#ffc94a"/><path d="M3 22a17 5 0 0 0 34 0" fill="none" stroke="#ff7a66" stroke-width="3"/></svg>`;
+<rect x="164" y="80" width="30" height="22" rx="3" fill="#fff"/><path d="M160 82l19-16 19 16z" fill="#ff7a66"/><rect x="175" y="90" width="8" height="12" fill="#24307a"/></svg>`;
+const ring = (done, total, size = 84) => { const r = 34, c = 2 * Math.PI * r, f = total ? done / total : 0; return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 84 84" role="img" aria-label="${done} of ${total} done"><circle cx="42" cy="42" r="${r}" fill="none" stroke="rgb(255 255 255/.2)" stroke-width="9"/><circle cx="42" cy="42" r="${r}" fill="none" stroke="#ffc94a" stroke-width="9" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - f)}" transform="rotate(-90 42 42)" class="ringfill"/><text x="42" y="48" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">${done}/${total}</text></svg>`; };
+const FACES = [[1, 'Not keen', '<circle cx="24" cy="24" r="20" fill="#ffd9d0"/><circle cx="17" cy="20" r="2.5" fill="#18203f"/><circle cx="31" cy="20" r="2.5" fill="#18203f"/><path d="M16 33c5-4 11-4 16 0" stroke="#18203f" stroke-width="3" fill="none" stroke-linecap="round"/>'],
+  [2, 'Okay', '<circle cx="24" cy="24" r="20" fill="#fff0c2"/><circle cx="17" cy="20" r="2.5" fill="#18203f"/><circle cx="31" cy="20" r="2.5" fill="#18203f"/><path d="M16 31h16" stroke="#18203f" stroke-width="3" stroke-linecap="round"/>'],
+  [3, 'Loved it', '<circle cx="24" cy="24" r="20" fill="#cdeedd"/><circle cx="17" cy="20" r="2.5" fill="#18203f"/><circle cx="31" cy="20" r="2.5" fill="#18203f"/><path d="M15 28c5 7 13 7 18 0" stroke="#18203f" stroke-width="3" fill="none" stroke-linecap="round"/>']];
 
+// ---------- Shell ----------
 function shell() {
   const c = child();
-  $('#top').innerHTML = `<div class="bar"><div class="brand">${LOGO}LittleVerse</div>
-    ${S.children.length ? `<select id="pick" aria-label="Choose child">${S.children.map(k => `<option value="${esc(k.id)}" ${k.id === c?.id ? 'selected' : ''}>${esc(k.name)}</option>`).join('')}<option value="+">Add a child…</option></select>` : ''}</div>`;
-  $('#tabs').innerHTML = `<div class="in">${VIEWS.map(([id, t]) => `<a href="#${id}" ${id === view ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</div>`;
+  $('#top').innerHTML = `<div class="bar"><div class="brand"><svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><ellipse cx="20" cy="22" rx="17" ry="5" fill="none" stroke="#ff7a66" stroke-width="3"/><circle cx="20" cy="20" r="10" fill="#ffc94a"/><path d="M3 22a17 5 0 0 0 34 0" fill="none" stroke="#ff7a66" stroke-width="3"/></svg>LittleVerse</div>
+  ${c ? `<button class="who" id="who" aria-label="Switch child">${avatar(c, 32)}<span>${esc(c.name)}</span></button>` : ''}</div>`;
   $('#tabs').hidden = !S.children.length;
-  const pick = $('#pick');
-  if (pick) pick.onchange = () => { if (pick.value === '+') { childForm(); pick.value = c.id; } else { S.active = pick.value; persist(); render(); } };
+  $('#tabs').innerHTML = TABS.map(([id, t]) => `<a href="#${id}" ${id === view ? 'aria-current="page"' : ''}>${ico(id, 'currentColor', 26)}<span>${t}</span></a>`).join('');
+  $('#who') && ($('#who').onclick = switcher);
+}
+function switcher() {
+  sheet(`<h2>Who are we planning for?</h2><div class="list">${S.children.map(k => `<button class="row-btn" data-k="${esc(k.id)}">${avatar(k)}<span><b>${esc(k.name)}</b><br><span class="meta">${esc(ageText(Math.max(0, ageMonths(k, iso(new Date())))))}</span></span>${k.id === child().id ? ico('check', 'var(--coral)') : ''}</button>`).join('')}
+  <button class="row-btn" data-k="+"><span class="avatar plus">+</span><b>Add a child</b></button></div>`, (s, close) => s.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { close(); if (b.dataset.k === '+') onboard(); else { S.active = b.dataset.k; persist(); render(); } }));
 }
 
 function render() {
   shell();
-  const m = $('#main');
-  if (!D.ok) { m.innerHTML = `<div class="wrap empty"><h2>The curriculum data didn't load</h2><p>Open LittleVerse from its own folder or web address so it can read its data files.</p></div>`; return; }
+  if (!D.ok) { $('#main').innerHTML = `<div class="wrap empty"><h2>The curriculum didn't load</h2><p>Open LittleVerse from its own web address.</p></div>`; return; }
   if (!S.children.length) return welcome();
-  ({ today, week, library, growth, interests, books, more }[view] || today)();
-  window.scrollTo?.({ top: 0 });
+  ({ today, food, explore: exploreView, me }[view] || today)();
 }
+function refresh() { if (page) page.draw(); else render(); }
 
+// ---------- Welcome and onboarding ----------
 function welcome() {
-  $('#main').innerHTML = `<div class="hero"><div class="wrap"><div><h1>A little universe of everyday learning</h1>
-  <p>LittleVerse turns a research-informed curriculum for ages 1 to 18 into a short, balanced plan for each day: moving, thinking, creating, reading, feelings and life skills, with plenty of free play.</p>
-  <p>It works offline, needs no account, and keeps everything on this device.</p>
-  <button class="primary" id="start">Add your child</button></div>${PLANET}</div></div>
-  <div class="wrap"><section class="grid">${[
-    ['Short, balanced days', 'A small, flexible plan each day, sized for their age, with free play, sleep and family time protected first.'],
-    ['Adapts to your child', 'Plans follow their age, interests and your feedback. Activities get easier or harder as you tell us how they went.'],
-    ['Safety first', 'Every activity shows how much supervision it needs. Milestones are ranges, not deadlines, and nothing here diagnoses or labels a child.'],
-  ].map(([t, p]) => `<div class="card"><h3>${t}</h3><p>${p}</p></div>`).join('')}</section></div>`;
-  $('#start').onclick = () => childForm();
+  $('#main').innerHTML = `<div class="hero welcome"><div class="wrap">${PLANET}<h1>Little steps,<br>every day</h1><p>A simple daily plan for your child, from age 1 to 18. Works offline.</p><button class="primary big" id="start">Get started</button></div></div>
+  <div class="wrap features">${[['today', 'A few short steps each day'], ['food', 'What to eat, all day'], ['shield', 'Safe, no labels, no pressure']].map(([k, t]) => `<div class="feat">${ico(k, COLOR[k] || 'var(--coral)', 40)}<span>${t}</span></div>`).join('')}</div>`;
+  $('#start').onclick = () => onboard();
+}
+function onboard(edit) {
+  const k = edit ? { ...edit } : { name: '', birth: '', interests: [], diet: 'e', minutes: 0, fullAttention: true };
+  let step = 0;
+  const steps = [
+    () => `<h2>What's your child's name?</h2><input id="cn" value="${esc(k.name)}" placeholder="Name or nickname" autocomplete="off">`,
+    () => `<h2>When was ${esc(k.name || 'your child')} born?</h2><input id="cb" type="month" value="${esc(k.birth ? k.birth.slice(0, 7) : '')}" max="${iso(new Date()).slice(0, 7)}"><label for="cp" class="small">Born early? Weeks early (optional)</label><input id="cp" type="number" min="0" max="16" inputmode="numeric" value="${k.pretermWeeks || ''}" placeholder="0">`,
+    () => `<h2>What does ${esc(k.name)} enjoy?</h2><p class="meta">Pick any. You can change this later.</p><div class="pick">${SLOTS.map(s => `<button class="tile" data-slot="${s.id}" aria-pressed="${s.cats.some(c => k.interests.includes(c))}">${ico(s.id, COLOR[s.id], 36)}<span>${s.label}</span></button>`).join('')}</div>`,
+    () => `<h2>What does your family eat?</h2><div class="pick">${[['v', 'Vegetarian', 'roti'], ['e', 'Veg + eggs', 'egg'], ['n', 'Everything', 'plate']].map(([v, t, i]) => `<button class="tile" data-diet="${v}" aria-pressed="${k.diet === v}">${ico(i, COLOR.food, 36)}<span>${t}</span></button>`).join('')}</div>`,
+  ];
+  sheet('<div id="ob"></div>', (s, close) => {
+    const draw = () => {
+      s.querySelector('#ob').innerHTML = `<div class="dots">${steps.map((_, i) => `<i class="${i === step ? 'on' : i < step ? 'past' : ''}"></i>`).join('')}</div>${steps[step]()}<p id="err" class="sup s4" hidden></p>
+      <div class="row end">${step ? '<button class="ghost" id="bk">Back</button>' : '<button class="ghost" data-close>Cancel</button>'}<button class="primary" id="nx">${step === steps.length - 1 ? (edit ? 'Save' : 'Start') : 'Next'}</button></div>${edit && step === 0 ? '<button class="link danger" id="del">Remove this child</button>' : ''}`;
+      s.querySelector('input')?.focus();
+      s.querySelectorAll('[data-slot]').forEach(b => b.onclick = () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); });
+      s.querySelectorAll('[data-diet]').forEach(b => b.onclick = () => { s.querySelectorAll('[data-diet]').forEach(x => x.setAttribute('aria-pressed', x === b)); k.diet = b.dataset.diet; });
+      s.querySelector('#bk') && (s.querySelector('#bk').onclick = () => { step--; draw(); });
+      s.querySelector('#del') && (s.querySelector('#del').onclick = e => {
+        if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = `Tap again to remove ${k.name} and all their history`; return; }
+        S.children = S.children.filter(x => x.id !== k.id); S.logs = S.logs.filter(l => l.child !== k.id); S.books = S.books.filter(l => l.child !== k.id); delete S.marks[k.id];
+        S.active = S.children[0]?.id || null; persist(); close(); $('#page')?.remove(); page = null; go('today');
+      });
+      s.querySelector('#nx').onclick = () => {
+        const err = s.querySelector('#err');
+        if (step === 0) { k.name = s.querySelector('#cn').value.trim(); if (!k.name) { err.hidden = false; err.textContent = 'Please add a name.'; return; } }
+        if (step === 1) { const b = s.querySelector('#cb').value; if (!/^\d{4}-\d{2}$/.test(b)) { err.hidden = false; err.textContent = 'Please pick the month and year.'; return; } k.birth = b + '-01'; k.pretermWeeks = Math.max(0, Math.min(16, +s.querySelector('#cp').value || 0)); }
+        if (step === 2) { const picked = [...s.querySelectorAll('[data-slot][aria-pressed=true]')].map(x => x.dataset.slot); k.interests = SLOTS.filter(sl => picked.includes(sl.id)).flatMap(sl => sl.cats.slice(0, 3)); }
+        if (step < steps.length - 1) { step++; draw(); return; }
+        if (edit) Object.assign(S.children.find(x => x.id === edit.id), k); else { k.id = store.uid(); S.children.push(k); }
+        S.active = k.id; persist(); close(); if (!edit) { date = iso(new Date()); go('today'); } else refresh();
+      };
+    };
+    draw();
+  });
 }
 
-// ---------- Today ----------
+// ---------- Today: a short list of steps, one at a time ----------
 function today() {
   const c = child(), plan = buildDay(D, S, c, date, { frozen: true });
-  const m = ageMonths(c, date);
-  if (!plan) {
-    $('#main').innerHTML = `<div class="hero"><div class="wrap"><div><h1>Hello, ${esc(c.name)}</h1><p>LittleVerse starts at age one. ${esc(c.name)} is ${m < 0 ? 'not born yet by this date' : esc(ageText(Math.max(m, 0))) + ' old'}, so for now the best plan is lots of holding, talking, singing and tummy time, guided by your doctor or health visitor.</p></div>${PLANET}</div></div>`;
-    return;
-  }
+  if (!plan) { $('#main').innerHTML = `<div class="hero"><div class="wrap"><h1>Hello, ${esc(c.name)}</h1><p>LittleVerse starts at age one. Until then: hold, talk, sing and play every day.</p></div></div>`; return; }
   if (date === iso(new Date())) { freeze(S, c, plan); persist(); }
-  const st = plan.stage, teen = TEEN(st.id), sIdx = D.stages.indexOf(st), tpl = plan.tpl;
-  const doneToday = new Set(S.logs.filter(l => l.child === c.id && l.date === date).map(l => l.act || 'cat:' + l.cat));
-  const g = st.guidelines || {}, d = parseISO(date), minimum = D.planning?.minimum_plan || [];
-  const q = curiosityFor(st, date);
-  const voice = sIdx >= 2 ? (teen ? `${esc(c.name)} leads the plan at this age. Offer these as ideas and support their choices.` : `Let ${esc(c.name)} pick one of three in any block. Tap “Let them choose”.`) : 'Skip, shorten or swap anything if they are tired, unwell or not interested.';
-  let cards;
-  if (plan.busy) cards = `<div class="card"><span class="slot">A lighter day</span><h3>The minimum plan is enough today</h3><ul>${minimum.map(x => `<li>${esc(x)}</li>`).join('')}</ul><div class="acts"><button id="unbusy">Back to the full plan</button></div></div>`;
-  else if (plan.rest) cards = `<div class="card"><span class="slot">${esc(plan.day.theme)}</span><h3>No planned activities today</h3><p>Rest, family time and free play are part of the plan. ${plan.day.examples && !/no planned/i.test(plan.day.examples) ? esc(plan.day.examples) : ''}</p><ul>${minimum.map(x => `<li>${esc(x)}</li>`).join('')}</ul><div class="acts"><button id="unrest">Plan a few activities anyway</button></div></div>`;
-  else cards = plan.items.map(i => i.a ? actCard(i, doneToday.has(i.a.id), sIdx >= 2) : ideaCard(i, doneToday.has('cat:' + i.cat))).join('');
-  $('#main').innerHTML = `<div class="hero"><div class="wrap"><div>
-    <div class="row"><button class="ghost" id="prev" aria-label="Previous day" style="color:#fff">‹</button><span>${d.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}</span><button class="ghost" id="next" aria-label="Next day" style="color:#fff">›</button>${date !== iso(new Date()) ? '<button class="ghost" id="now" style="color:#fff">Today</button>' : ''}</div>
-    <h1>${esc(c.name)}'s day: ${esc(plan.day.theme)}</h1>
-    <div class="chips"><span class="chip">${esc(ageText(m))}</span><span class="chip sun">${esc(st.name)}, ages ${esc(st.ages)}</span>${plan.day.outdoor ? '<span class="chip">Outdoor day</span>' : ''}${plan.day.family ? '<span class="chip">Family day</span>' : ''}${plan.devM !== m ? `<span class="chip">Planned for corrected age ${esc(ageText(plan.devM))}</span>` : ''}</div>
-    <p>${plan.busy || plan.rest ? 'Free play, sleep and time together come first.' : `About ${plan.used} minutes of guided time, plus free play.`} ${voice}</p>
-    ${plan.busy || plan.rest ? '' : `<div class="timebar" aria-hidden="true"><i style="width:${Math.min(100, plan.used / plan.budget * 100)}%"></i></div><span class="meta" style="color:#dfe4ff">${plan.used} of ${plan.budget} minutes${c.minutes ? ' you have' : ' suggested for this age'}</span>`}
-  </div>${PLANET}</div></div>
-  <div class="wrap">
-    <section class="grid">${cards}
-      <div class="card"><span class="slot">${PLAY.label}</span><h3>${teen ? 'Unscheduled time, their way' : 'Child-led play, no agenda'}</h3><p>${esc(tpl?.blocks?.find(b => b.block_id === 'free_play')?.examples || `Let ${c.name} choose what to do and how. Boredom is fine; it is where ideas start.`)}</p>${g.physical_activity ? `<p class="meta"><b>Daily movement:</b> ${esc(g.physical_activity)}</p>` : ''}</div>
-      ${q ? `<div class="card"><span class="slot">Question of the day · ${esc(q.topic)}</span><h3>${esc(q.question)}</h3>${q.discussion ? `<p>${esc(q.discussion)}</p>` : ''}<p class="meta">Try: ${esc(q.activity)}</p><p class="meta">Wonder together. There's no need to know the answer.</p></div>` : ''}
-    </section>
-    ${plan.busy || plan.rest ? '' : `<div class="row"><button class="ghost" id="busy">Busy or hard day? Switch to the minimum plan</button></div>`}
-    ${tpl ? `<section><h2>How a day can look at ${esc(st.ages)}</h2><p>${esc(tpl.context || '')} ${tpl.planned_total_minutes ? `Planned time: ${esc(tpl.planned_total_minutes)}.` : ''}</p>
-      <table class="stack"><thead><tr><th>Part of the day</th><th>Time</th><th>Ideas</th></tr></thead><tbody>${tpl.blocks.map(b => `<tr><td><b>${esc(b.name)}</b></td><td>${esc(b.minutes)}</td><td>${esc(b.examples)}</td></tr>`).join('')}</tbody></table></section>` : ''}
-    <section><h2>Healthy day guidelines for ages ${esc(st.ages)}</h2><div class="grid">${Object.entries(g).map(([k, v]) => `<div class="card"><h3>${esc(k.replace(/_/g, ' ').replace(/^./, x => x.toUpperCase()))}</h3><p>${esc(v)}</p></div>`).join('')}</div>
-    <p class="meta">From WHO, IAP and AAP guidance. Source details are under More, then References.</p></section>
+  const st = plan.stage, teen = TEEN(st.id), sIdx = D.stages.indexOf(st);
+  const doneSet = new Set(S.logs.filter(l => l.child === c.id && l.date === date).map(l => l.act || 'cat:' + l.cat));
+  const skipped = new Set(S.skipped?.[plan.key] || []);
+  let steps = plan.items.map(i => ({ ...i, key: i.a ? i.a.id : 'cat:' + i.cat }));
+  if (plan.busy || plan.rest) steps = (D.planning?.minimum_plan || []).map((t, n) => ({ mini: true, text: t, key: 'mini:' + n }));
+  const isDone = s => s.mini ? (S.mini?.[plan.key] || []).includes(s.key) : doneSet.has(s.key);
+  const current = steps.find(s => !s.mini && !isDone(s) && !skipped.has(s.key));
+  const done = steps.filter(isDone).length;
+  const dates = weekDates(date), now = iso(new Date());
+  const meal = nextMeal(c, st);
+  $('#main').innerHTML = `<div class="hero today"><div class="wrap">
+    <div class="week-strip">${dates.map(d => { const x = parseISO(d); return `<button data-d="${d}" class="${d === date ? 'on' : ''} ${d === now ? 'now' : ''}" aria-label="${x.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}"><span>${x.toLocaleDateString(undefined, { weekday: 'narrow' })}</span><b>${x.getDate()}</b></button>`; }).join('')}</div>
+    <div class="today-head">${ring(done, steps.length)}<div><p class="eyebrow">${date === now ? 'Today' : parseISO(date).toLocaleDateString(undefined, { weekday: 'long' })} · ${esc(plan.day.theme)}</p>
+    <h1>${plan.busy ? 'A light day' : plan.rest ? 'Rest day' : done === steps.length ? 'All done!' : `${steps.length - done} small step${steps.length - done > 1 ? 's' : ''} left`}</h1>
+    <p class="sub">${plan.busy || plan.rest ? 'Just these simple things.' : `About ${plan.used} minutes${teen ? `. ${esc(c.name)} chooses` : ''}`}</p></div></div>
+  </div></div>
+  <div class="wrap steps">
+    ${steps.map((s, n) => stepCard(s, n, s === current, isDone(s), skipped.has(s.key), sIdx >= 2)).join('')}
+    ${done === steps.length && steps.length ? `<div class="celebrate">${ico('star', '#ffc94a', 56, 'pop')}<h2>Wonderful day!</h2><p>Now it's free play time.</p></div>` : ''}
+    <a class="step plain" href="#food">${ico('food', COLOR.food, 40)}<div class="grow"><b>${meal ? esc(meal.meal.name) + ': ' + esc(meal.opt.name) : 'Eat well today'}</b><span class="meta">See the whole day's food</span></div><span class="chev">›</span></a>
+    <div class="step plain">${ico('play', COLOR.play, 40)}<div class="grow"><b>${teen ? 'Free time, their way' : 'Free play'}</b><span class="meta">${teen ? 'Unplanned time matters' : 'They lead, you join if invited'}</span></div></div>
+    <div class="row center">${plan.busy ? '<button class="link" id="unbusy">Back to the full plan</button>' : plan.rest ? '<button class="link" id="unrest">Plan a few activities anyway</button>' : '<button class="link" id="busy">Busy or hard day? Do just the basics</button>'}</div>
   </div>`;
-  const shift = n => { const x = parseISO(date); x.setDate(x.getDate() + n); date = iso(x); render(); };
-  $('#prev').onclick = () => shift(-1); $('#next').onclick = () => shift(1);
-  $('#now') && ($('#now').onclick = () => { date = iso(new Date()); render(); });
+  $$('[data-d]').forEach(b => b.onclick = () => { date = b.dataset.d; render(); });
   const flag = (k, v) => { S[k] ||= {}; if (v) S[k][plan.key] = true; else delete S[k][plan.key]; persist(); render(); };
   $('#busy') && ($('#busy').onclick = () => flag('busy', true));
   $('#unbusy') && ($('#unbusy').onclick = () => flag('busy', false));
   $('#unrest') && ($('#unrest').onclick = () => flag('unrest', true));
-  bindCards();
+  $$('[data-open]').forEach(b => b.onclick = () => detail(b.dataset.open));
+  $$('[data-done]').forEach(b => b.onclick = () => feedback(b.dataset.done));
+  $$('[data-skip]').forEach(b => b.onclick = () => { S.skipped ||= {}; (S.skipped[plan.key] ||= []).push(b.dataset.skip); persist(); render(); });
+  $$('[data-swap]').forEach(b => b.onclick = () => { swap(S, c, date, b.dataset.swap, b.dataset.act); persist(); render(); });
+  $$('[data-choose]').forEach(b => b.onclick = () => choose(b.dataset.choose));
+  $$('[data-mini]').forEach(b => b.onclick = () => { S.mini ||= {}; const l = S.mini[plan.key] ||= []; const i = l.indexOf(b.dataset.mini); i < 0 ? l.push(b.dataset.mini) : l.splice(i, 1); persist(); render(); });
+  $$('[data-expand]').forEach(b => b.onclick = () => { S.skipped[plan.key] = S.skipped[plan.key].filter(x => x !== b.dataset.expand); persist(); render(); });
 }
-
-function curiosityFor(st, d) {
-  const steps = D.curiosity.map(p => ({ topic: p.topic, s: p.steps.find(x => x.stage_id === st.id) })).filter(x => x.s);
-  const all = steps.flatMap(x => (x.s.questions || []).map(qq => ({ topic: x.topic, question: qq, activity: x.s.activity, discussion: x.s.discussion })));
-  if (!all.length) return null;
-  const n = Math.floor(parseISO(d) / 864e5);
-  return all[((n % all.length) + all.length) % all.length];
-}
-
-function badges(a) {
-  return `<div class="chips"><span class="chip">${esc(a.durText)}</span>${a.project ? '<span class="chip sun">Project</span>' : ''}<span class="chip">${SETTING[a.setting]}</span><span class="chip">${esc(a.diffLabel)}</span>${a.supRank >= 4 ? '<span class="chip warn">Adult within reach</span>' : ''}${a.professional ? '<span class="chip warn">Needs a trained adult</span>' : ''}${a.sample ? '<span class="chip">Sample</span>' : ''}</div>`;
-}
-function actCard(i, done, choose) {
-  const a = i.a;
-  const vary = i.off > 0 && a.harder ? `<p class="note"><b>Ready for more:</b> ${esc(a.harder)}</p>` : i.off < 0 && a.easier ? `<p class="note"><b>Start gently:</b> ${esc(a.easier)}</p>` : '';
-  return `<div class="card ${done ? 'done' : ''}"><span class="slot">${esc(i.slot.label)} · ${esc(catName(a.cat))}</span><h3>${done ? '✓ ' : ''}${esc(a.name)}</h3>
-  <p>${esc(a.objective)}</p>${badges(a)}${vary}${i.why?.length ? `<p class="meta">Picked because ${esc(i.why[0])}.</p>` : ''}
-  <div class="acts"><button data-open="${esc(a.id)}">Open</button><button class="primary" data-done="${esc(a.id)}">${done ? 'Add feedback' : 'We did it'}</button>${done ? '' : `${choose ? `<button class="ghost" data-choose="${esc(i.slot.id)}">Let them choose</button>` : ''}<button class="ghost" data-swap="${esc(i.slot.id)}" data-act="${esc(a.id)}">Swap</button>`}</div></div>`;
-}
-function ideaCard(i, done) {
-  return `<div class="card idea ${done ? 'done' : ''}"><span class="slot">${esc(i.slot.label)} · ${esc(catName(i.cat))}</span><h3>${done ? '✓ ' : ''}${esc(i.focus)}</h3>
-  <p>${esc(i.objective)}</p><p class="meta">A short idea from the learning path. Five minutes of play or talk around it is plenty.</p>
-  <div class="acts"><button class="primary" data-idea="${esc(i.cat)}">We did something</button></div></div>`;
-}
-function bindCards() {
-  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => detail(b.dataset.open));
-  document.querySelectorAll('[data-done]').forEach(b => b.onclick = () => feedback({ act: b.dataset.done }));
-  document.querySelectorAll('[data-idea]').forEach(b => b.onclick = () => feedback({ cat: b.dataset.idea }));
-  document.querySelectorAll('[data-swap]').forEach(b => b.onclick = () => { swap(S, child(), date, b.dataset.swap, b.dataset.act); persist(); render(); });
-  document.querySelectorAll('[data-choose]').forEach(b => b.onclick = () => choose(b.dataset.choose));
+function stepCard(s, n, current, done, skipped, choose) {
+  if (s.mini) return `<button class="step ${done ? 'done' : ''}" data-mini="${s.key}"><span class="num">${done ? ico('check', '#fff', 20) : n + 1}</span><div class="grow"><b>${esc(s.text)}</b></div></button>`;
+  const a = s.a, slot = s.slot, col = COLOR[slot.id];
+  const title = a ? a.name : s.focus;
+  if (!current) return `<div class="step ${done ? 'done' : ''} ${skipped ? 'skipped' : ''}" style="--c:${col}"><span class="num">${done ? ico('check', '#fff', 20) : n + 1}</span>${ico(slot.id, col, 32)}<div class="grow"><b>${esc(title)}</b><span class="meta">${esc(slot.label)} · ${s.minutes || 5} min${skipped ? ' · skipped' : ''}</span></div>${skipped ? `<button class="link" data-expand="${esc(s.key)}">Do it</button>` : a ? `<button class="icon-btn" data-open="${esc(a.id)}" aria-label="Details">›</button>` : ''}</div>`;
+  const how = a ? a.steps.slice(0, 3) : [];
+  const vary = a && s.off > 0 && a.harder ? `<p class="hint">${ico('star', '#f2a93b', 18)} Ready for more: ${esc(short(a.harder, 110))}</p>` : a && s.off < 0 && a.easier ? `<p class="hint">${ico('star', '#f2a93b', 18)} Start gently: ${esc(short(a.easier, 110))}</p>` : '';
+  return `<div class="step current" style="--c:${col}">
+    <div class="pic" style="background:${col}">${ico(slot.id, '#fff', 64, 'bob')}<span class="mins">${s.minutes || 5} min</span></div>
+    <div class="body"><p class="eyebrow" style="color:${col}">Step ${n + 1} · ${esc(slot.label)}</p><h2>${esc(title)}</h2>
+    <p>${esc(short(a ? a.objective : s.objective, 120))}</p>
+    ${how.length ? `<ol class="how">${how.map(t => `<li>${esc(short(t, 110))}</li>`).join('')}</ol>` : `<p class="meta">Five minutes of play or chat around this is plenty.</p>`}
+    ${vary}
+    ${a && (a.supRank >= 4 || a.professional) ? `<p class="safe">${ico('shield', 'var(--coral)', 18)} ${esc(a.supRank >= 4 ? 'Stay within arm’s reach' : 'Needs a trained adult')}</p>` : a && a.safety ? `<p class="safe soft">${ico('shield', '#f2a93b', 18)} ${esc(short(a.safety, 100))}</p>` : ''}
+    <div class="acts"><button class="primary big" data-done="${esc(s.key)}">${ico('check', '#fff', 22)} Done</button>${a ? `<button data-open="${esc(a.id)}">How to</button>` : ''}
+    <button class="ghost" data-skip="${esc(s.key)}">Skip</button>${a ? `${choose ? `<button class="ghost" data-choose="${slot.id}">Let them pick</button>` : `<button class="ghost" data-swap="${slot.id}" data-act="${esc(a.id)}">Swap</button>`}` : ''}</div></div></div>`;
 }
 function choose(slotId) {
   const c = child(), opts = choicesFor(D, S, c, date, slotId);
-  sheet(`<button class="x ghost" data-close>Close</button><h2>${esc(c.name)} chooses</h2><p>Read these out and let ${esc(c.name)} pick one.</p>
-  <div class="grid">${opts.map(r => `<div class="card"><h3>${esc(r.a.name)}</h3><p>${esc(r.a.objective)}</p>${badges(r.a)}<div class="acts"><button class="primary" data-pick="${esc(r.a.id)}">This one</button><button data-see="${esc(r.a.id)}">Open</button></div></div>`).join('')}</div>`, (s, close) => {
-    s.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => { setPick(S, c, date, slotId, b.dataset.pick); persist(); close(); render(); });
-    s.querySelectorAll('[data-see]').forEach(b => b.onclick = () => { close(); detail(b.dataset.see); });
-  });
+  sheet(`<h2>${esc(c.name)} picks one</h2><div class="list">${opts.map(r => `<button class="row-btn" data-pick="${esc(r.a.id)}">${ico(slotOf(r.a.cat).id, COLOR[slotOf(r.a.cat).id], 36)}<span><b>${esc(r.a.name)}</b><br><span class="meta">${r.a.dMin} min · ${esc(short(r.a.objective, 60))}</span></span></button>`).join('')}</div>`,
+    (s, close) => s.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => { setPick(S, c, date, slotId, b.dataset.pick); persist(); close(); render(); }));
 }
 
-// ---------- Activity detail ----------
-function sheet(html, after) {
-  const s = document.createElement('div'); s.className = 'sheet'; s.innerHTML = `<div role="dialog" aria-modal="true">${html}</div>`;
-  const close = () => { s.remove(); document.removeEventListener('keydown', esc_); };
-  const esc_ = e => e.key === 'Escape' && close();
-  s.onclick = e => { if (e.target === s || e.target.closest('[data-close]')) close(); };
-  document.addEventListener('keydown', esc_);
-  document.body.append(s); s.querySelector('button, input, select')?.focus();
-  after?.(s, close); return close;
-}
-function detail(id) {
-  const a = D.act[id]; if (!a) return;
-  const objs = a.objIds.map(o => D.obj[o]).filter(Boolean);
-  const refs = a.refIds.map(r => D.ref[r]).filter(Boolean);
-  const nexts = a.nextIds.map(n => D.act[n]).filter(Boolean);
-  const ages = a.ageLabel || `${Math.floor(a.minM / 12)}–${Math.floor(a.maxM / 12)} years`;
-  sheet(`<button class="x ghost" data-close aria-label="Close">Close</button>
-  <span class="chip sun">${esc(catName(a.cat))}</span><h2 style="margin-top:10px">${esc(a.name)}</h2>
-  <div class="chips"><span class="chip">Ages ${esc(ages)}</span><span class="chip">${esc(a.durText)}</span><span class="chip">${esc(a.diffLabel)}</span><span class="chip">${SETTING[a.setting]}</span><span class="chip">${GROUP[a.grouping]}</span><span class="chip" title="${esc(D.standards?.evidence_labels?.[a.evidence] || '')}">${esc(EVIDENCE[a.evidence] || a.evidence)}</span>${a.sample ? '<span class="chip">Sample activity</span>' : ''}</div>
-  <p class="sup s${a.supRank}" style="margin-top:14px">Supervision: ${esc(a.supLabel)}</p>
-  ${a.professional ? '<p class="sup s5">This one needs a trained instructor or coach, or is a task for the parent only.</p>' : ''}
-  <h3>What it builds</h3><p>${esc(a.objective)}</p>
-  ${a.why ? `<h3>Why it matters</h3><p>${esc(a.why)}</p>` : ''}
-  <h3>How to do it</h3><ol class="steps">${a.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
-  <h3>You need</h3><p>${a.materials.length ? a.materials.map(esc).join(', ') : 'Nothing special'}</p>
-  ${a.benefits.length ? `<h3>What it helps with</h3><p>${a.benefits.map(esc).join(', ')}</p>` : ''}
-  ${a.safety ? `<h3>Safety</h3><p class="note">${esc(a.safety)}</p>` : ''}
-  ${a.easier || a.harder ? `<h3>Make it easier or harder</h3>${a.easier ? `<p><b>Easier:</b> ${esc(a.easier)}</p>` : ''}${a.harder ? `<p><b>Harder:</b> ${esc(a.harder)}</p>` : ''}` : ''}
-  ${a.progression ? `<h3>Next steps</h3><p>${esc(a.progression)}</p>` : ''}
-  ${nexts.length ? `<div class="chips">${nexts.map(n => `<button class="chip" data-go="${esc(n.id)}">${esc(n.name)}</button>`).join('')}</div>` : ''}
-  ${objs.length ? `<details><summary>Learning objectives this supports</summary><ul>${objs.map(o => `<li>${esc(o.text)}</li>`).join('')}</ul></details>` : ''}
-  ${refs.length ? `<details><summary>Sources</summary><ul>${refs.map(r => `<li>${esc(r.publisher)}: ${esc(r.title)} (${esc(r.date)})</li>`).join('')}</ul></details>` : ''}
-  <div class="row" style="margin-top:16px">${child() ? `<button class="primary" data-did>We did it</button>` : ''}<button data-close>Close</button></div>`,
-  (s, close) => {
-    s.querySelector('[data-did]')?.addEventListener('click', () => { close(); feedback({ act: id }); });
-    s.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { close(); detail(b.dataset.go); });
-  });
-}
-
-// ---------- Feedback ----------
-function feedback({ act, cat }) {
-  const c = child(), a = act && D.act[act];
-  const f = { enjoy: 0, fit: '', done: '', sig: { choose: 0, enjoy: 0, persist: 0, improve: 0, create: 0 } };
-  const signals = D.talent?.signals || [];
-  const seg = (id, pairs) => `<div class="faces" id="${id}">${pairs.map(([k, t]) => `<button data-v="${k}" aria-pressed="false">${t}</button>`).join('')}</div>`;
-  sheet(`<button class="x ghost" data-close>Cancel</button><h2>How did it go?</h2><p class="meta">${esc(a ? a.name : catName(cat))} with ${esc(c.name)}</p>
-  <label>How much did ${esc(c.name)} enjoy it?</label>${seg('fe', Object.entries(ENJOY))}
-  <label>How was the challenge?</label>${seg('ff', Object.entries(FIT))}
-  <label>Did you finish it?</label>${seg('fd', [['yes', 'Yes'], ['partly', 'Partly'], ['no', 'Not this time']])}
-  ${signals.length ? `<details style="margin-top:12px"><summary>Interest signals (optional, 30 seconds)</summary><p class="meta">What did you notice? Over months, these show what ${esc(c.name)} is drawn to.</p>
-  ${signals.map(sg => `<div class="objrow"><span><b>${esc(sg.name)}</b><br><span class="meta">${esc(sg.description)}</span></span><div class="tri" data-sig="${esc(sg.id)}">${['Not seen', 'A little', 'Clearly', 'Strongly'].map((t, i) => `<button data-v="${i}" aria-pressed="${i === 0}">${t}</button>`).join('')}</div></div>`).join('')}</details>` : ''}
-  <label for="fn">Anything to remember? (optional)</label><textarea id="fn" placeholder="What they said, what they liked, what to change next time"></textarea>
-  <p class="meta">This only shapes future plans. It isn't a test, and one day never says much about a child.</p>
-  <div class="row"><button class="primary" id="fs">Save</button><button data-close>Cancel</button></div>`, (s, close) => {
-    const tog = (box, set) => s.querySelectorAll(`#${box} button`).forEach(b => b.onclick = () => { s.querySelectorAll(`#${box} button`).forEach(x => x.setAttribute('aria-pressed', x === b)); set(b.dataset.v); });
-    tog('fe', v => f.enjoy = +v); tog('ff', v => f.fit = v); tog('fd', v => f.done = v);
-    s.querySelectorAll('[data-sig]').forEach(row => row.querySelectorAll('button').forEach(b => b.onclick = () => { row.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); f.sig[row.dataset.sig] = +b.dataset.v; }));
-    s.querySelector('#fs').onclick = () => {
-      const enjoy = f.enjoy || 2;
-      if (!Object.values(f.sig).some(Boolean)) f.sig.enjoy = enjoy - 1 + (enjoy === 3 ? 1 : 0);
-      S.logs.push({ id: store.uid(), child: c.id, act: act || null, cat: a ? a.cat : cat, date, enjoy, fit: f.fit || 'right', done: f.done || 'yes', sig: f.sig, note: s.querySelector('#fn').value.trim(), at: new Date().toISOString() });
+// One-tap feedback: tap a face. Challenge and notes are optional.
+function feedback(key) {
+  const c = child(), a = D.act[key], cat = a ? a.cat : key.replace('cat:', '');
+  let fit = 'right';
+  sheet(`<h2>How was it?</h2><p class="meta">${esc(a ? a.name : catName(cat))}</p>
+  <div class="seg" id="fit">${[['easy', 'Too easy'], ['right', 'Just right'], ['hard', 'Too hard']].map(([k, t]) => `<button data-v="${k}" aria-pressed="${k === fit}">${t}</button>`).join('')}</div>
+  <div class="faces">${FACES.map(([v, t, svg]) => `<button data-e="${v}"><svg viewBox="0 0 48 48" width="64" height="64" aria-hidden="true">${svg}</svg><span>${t}</span></button>`).join('')}</div>
+  <p class="meta center">Tap a face to save</p>
+  <details><summary>Add a note or what you noticed</summary><textarea id="fn" placeholder="Optional"></textarea>
+  <div class="chips">${(D.talent?.signals || []).filter(x => x.id !== 'enjoy').map(x => `<button class="chip" data-sig="${x.id}" aria-pressed="false">${esc(x.name)}</button>`).join('')}</div></details>`, (s, close) => {
+    s.querySelectorAll('#fit button').forEach(b => b.onclick = () => { s.querySelectorAll('#fit button').forEach(x => x.setAttribute('aria-pressed', x === b)); fit = b.dataset.v; });
+    s.querySelectorAll('[data-sig]').forEach(b => b.onclick = () => b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'));
+    s.querySelectorAll('[data-e]').forEach(b => b.onclick = () => {
+      const enjoy = +b.dataset.e, sig = { choose: 0, enjoy: enjoy === 3 ? 3 : enjoy - 1, persist: 0, improve: 0, create: 0 };
+      s.querySelectorAll('[data-sig][aria-pressed=true]').forEach(x => sig[x.dataset.sig] = 2);
+      S.logs.push({ id: store.uid(), child: c.id, act: a ? a.id : null, cat, date, enjoy, fit, done: 'yes', sig, note: s.querySelector('#fn').value.trim(), at: new Date().toISOString() });
       persist(); close(); render();
-      const off = levelOffset(S, c, a ? a.cat : cat, D);
-      toast(off > 0 ? 'Saved. Next time, try the harder version.' : off < 0 ? 'Saved. Next time, start with the easier version.' : 'Saved');
-    };
-  });
-}
-
-// ---------- Child form ----------
-function childForm(edit) {
-  const k = edit || { name: '', birth: '', interests: [], minutes: 0, noMaterials: false, group: '', notes: '', pretermWeeks: 0, fullAttention: true, hideMilestones: false, languages: '' };
-  const ym = k.birth ? k.birth.slice(0, 7) : '';
-  sheet(`<button class="x ghost" data-close>Cancel</button><h2>${edit ? 'Edit ' + esc(k.name) : 'Add a child'}</h2>
-  <label for="cn">Name or nickname</label><input id="cn" value="${esc(k.name)}" autocomplete="off">
-  <label for="cb">Month and year of birth</label><input id="cb" type="month" value="${esc(ym)}" max="${iso(new Date()).slice(0, 7)}">
-  <label for="cp">Born early? Weeks early (optional)</label><input id="cp" type="number" min="0" max="16" inputmode="numeric" value="${k.pretermWeeks || ''}" placeholder="0">
-  <p class="meta">Until age two, plans use corrected age, as doctors usually do.</p>
-  <label>What do they enjoy already? (optional)</label><div class="chips" id="ci">${D.categories.map(c => `<button class="chip" data-v="${esc(c.id)}" aria-pressed="${k.interests.includes(c.id)}">${esc(c.name)}</button>`).join('')}</div>
-  <label for="cm">Time you usually have for guided activities each day</label><select id="cm"><option value="0">Suggested for their age</option>${[10, 15, 20, 30, 45, 60, 90].map(n => `<option value="${n}" ${k.minutes === n ? 'selected' : ''}>${n} minutes</option>`).join('')}</select>
-  <label for="cl">Languages at home (optional)</label><input id="cl" value="${esc(k.languages || '')}" placeholder="For example: Malayalam, English">
-  <label class="check"><input type="checkbox" id="cf" ${k.fullAttention !== false ? 'checked' : ''}> An adult can usually give full attention (needed for water, heat and toddler climbing)</label>
-  <label class="check"><input type="checkbox" id="cx" ${k.noMaterials ? 'checked' : ''}> Prefer activities that need few materials</label>
-  <label class="check"><input type="checkbox" id="cg" ${k.group === 'solo' ? 'checked' : ''}> Usually just us, so skip group-only activities</label>
-  <label class="check"><input type="checkbox" id="ch" ${k.hideMilestones ? 'checked' : ''}> Hide milestone checklists</label>
-  <label for="cno">Anything that helps you plan (optional)</label><textarea id="cno" placeholder="For example: loves dinosaurs, uses a wheelchair, sensitive to loud sounds">${esc(k.notes)}</textarea>
-  <p class="meta">Stays on this device. LittleVerse never diagnoses, and plans adapt to each child.</p>
-  <p id="cerr" class="sup s4" hidden></p>
-  <div class="row"><button class="primary" id="csave">Save</button>${edit ? '<button class="ghost" id="cdel">Remove</button>' : ''}</div>`, (s, close) => {
-    s.querySelectorAll('#ci button').forEach(b => b.onclick = () => b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'));
-    s.querySelector('#csave').onclick = () => {
-      const name = s.querySelector('#cn').value.trim(), b = s.querySelector('#cb').value, err = s.querySelector('#cerr');
-      if (!name || !/^\d{4}-\d{2}$/.test(b)) { err.hidden = false; err.textContent = 'Please add a name and the month and year of birth.'; return; }
-      Object.assign(k, { name, birth: b + '-01', pretermWeeks: Math.max(0, Math.min(16, +s.querySelector('#cp').value || 0)), interests: [...s.querySelectorAll('#ci [aria-pressed=true]')].map(x => x.dataset.v), minutes: +s.querySelector('#cm').value,
-        languages: s.querySelector('#cl').value.trim(), fullAttention: s.querySelector('#cf').checked, noMaterials: s.querySelector('#cx').checked, group: s.querySelector('#cg').checked ? 'solo' : '', hideMilestones: s.querySelector('#ch').checked, notes: s.querySelector('#cno').value.trim() });
-      if (!edit) { k.id = store.uid(); S.children.push(k); }
-      S.active = k.id; persist(); close(); view = 'today'; location.hash = 'today'; render();
-    };
-    s.querySelector('#cdel')?.addEventListener('click', () => {
-      const btn = s.querySelector('#cdel');
-      if (btn.dataset.sure) { S.children = S.children.filter(x => x.id !== k.id); S.logs = S.logs.filter(l => l.child !== k.id); S.books = S.books.filter(l => l.child !== k.id); delete S.marks[k.id]; if (S.levels) delete S.levels[k.id]; S.active = S.children[0]?.id || null; persist(); close(); render(); }
-      else { btn.dataset.sure = 1; btn.textContent = `Remove ${k.name} and all their history`; }
+      const off = levelOffset(S, c, cat, D);
+      toast(off > 0 ? 'Saved. Next time it gets a bit harder.' : off < 0 ? 'Saved. Next time it starts gentler.' : enjoy === 3 ? 'Saved. Lovely!' : 'Saved');
     });
   });
 }
 
-// ---------- Week ----------
-function week() {
-  const c = child(), dates = weekDates(date), now = iso(new Date());
-  const plans = dates.map(d => buildDay(D, S, c, d, { frozen: true })).filter(Boolean);
-  if (!plans.length) { $('#main').innerHTML = `<div class="wrap"><h1>${esc(c.name)}'s week</h1><p>Weekly plans begin at age one.</p></div>`; return; }
-  const st = plans[0].stage, win = coverageDays(st);
-  const from = new Date(); from.setDate(from.getDate() - win);
-  const recent = new Set(S.logs.filter(l => l.child === c.id && l.date >= iso(from)).map(l => D.act[l.act]?.cat || l.cat));
-  const planned = new Set(plans.flatMap(p => p.items.map(i => i.a?.cat || i.cat)));
-  const stale = D.categories.filter(k => !recent.has(k.id) && !planned.has(k.id));
-  const outdoor = plans.filter(p => p.day.outdoor).length + plans.flatMap(p => p.items).filter(i => i.a?.setting === 'outdoor').length;
-  $('#main').innerHTML = `<div class="wrap"><h1>${esc(c.name)}'s week</h1>
-  <p>Each day has a light focus from the curriculum's weekly plan for ages ${esc(st.ages)}. ${TEEN(st.id) ? `At this age ${esc(c.name)} can plan most of the week, with you as support.` : D.stages.indexOf(st) >= 3 ? `${esc(c.name)} can plan part of the week.` : ''}</p>
-  <div class="row"><button id="wp">‹ Last week</button><button id="wn">Next week ›</button></div>
-  <section class="week">${plans.map(p => `<div class="day ${p.date === now ? 'today' : ''}"><b>${esc(p.day.name)}</b> <span class="meta">${parseISO(p.date).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}</span>
-    <div class="chips" style="margin:6px 0"><span class="chip sun">${esc(p.day.theme)}</span>${p.day.outdoor ? '<span class="chip">Outdoors</span>' : ''}${p.day.family ? '<span class="chip">Family</span>' : ''}</div>
-    ${p.rest || p.busy ? `<p class="meta">${p.busy ? 'Minimum plan' : 'No planned activities. Rest and free play.'}</p>` : `<ul>${p.items.map(i => `<li>${esc(i.a ? i.a.name : i.focus)}</li>`).join('')}<li>Free play</li></ul><p class="meta">About ${p.used} guided minutes</p>`}
-    ${p.day.examples && !p.rest ? `<p class="meta">Idea: ${esc(p.day.examples)}</p>` : ''}<button data-day="${p.date}">Open day</button></div>`).join('')}</section>
-  <section><h2>Balance</h2><p>Over the last ${win === 14 ? 'two weeks' : 'month'} and this week's plan, ${esc(c.name)} reaches <b>${D.categories.length - stale.length} of ${D.categories.length}</b> areas, with about <b>${outdoor}</b> outdoor experiences this week.</p>
-  ${stale.length ? `<p>Not touched lately, if you want to mix things up:</p><div class="chips">${stale.slice(0, 16).map(k => `<button class="chip" data-cat="${esc(k.id)}">${esc(k.name)}</button>`).join('')}</div>` : ''}
-  ${D.planning?.weekly_rules ? `<details style="margin-top:14px"><summary>How weeks are balanced</summary><ul>${D.planning.weekly_rules.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
-  <p class="meta">Days ahead can change as you give feedback. A day becomes fixed once it starts.</p></section></div>`;
-  const shift = n => { const x = parseISO(date); x.setDate(x.getDate() + n); date = iso(x); render(); };
-  $('#wp').onclick = () => shift(-7); $('#wn').onclick = () => shift(7);
-  document.querySelectorAll('[data-day]').forEach(b => b.onclick = () => { date = b.dataset.day; go('today'); });
-  document.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { lib = { ...lib, cat: b.dataset.cat, fits: true }; go('library'); });
+// ---------- Food: the whole day at a glance ----------
+const foodPlan = st => D.food?.plans?.find(p => p.stages.includes(st.id));
+const dietOk = (c, o) => (c.diet || 'e') === 'n' || o.diet === 'v' || (c.diet === 'e' && o.diet === 'e');
+function mealPick(c, m, d) {
+  const opts = m.options.filter(o => dietOk(c, o));
+  const shift = S.food?.[`${c.id}|${d}`]?.[m.id]?.shift || 0;
+  const n = Math.floor(parseISO(d) / 864e5) + m.id.length + shift;
+  return { opts, opt: opts[((n % opts.length) + opts.length) % opts.length] };
+}
+function nextMeal(c, st) {
+  const fp = foodPlan(st); if (!fp) return null;
+  const eaten = S.food?.[`${c.id}|${date}`] || {};
+  const m = fp.meals.find(m => !eaten[m.id]?.eaten) || fp.meals[0];
+  return { meal: m, opt: mealPick(c, m, date).opt };
+}
+function food() {
+  const c = child(), st = stageFor(D, devMonths(c, date)), fp = st && foodPlan(st);
+  if (!fp) { $('#main').innerHTML = `<div class="wrap pad"><h1>Food</h1><p>Food plans begin at age one. Follow your doctor's feeding advice until then.</p></div>`; return; }
+  const key = `${c.id}|${date}`, rec = (S.food ||= {})[key] ||= {};
+  const eaten = fp.meals.filter(m => rec[m.id]?.eaten).length;
+  const F = D.food;
+  const srcs = [...new Set(F.sources.map(r => D.ref[r]).filter(Boolean).map(r => r.publisher.replace(/\s*\(.*\)/, '')))];
+  $('#main').innerHTML = `<div class="hero food"><div class="wrap"><div class="today-head">${ring(eaten, fp.meals.length)}<div><p class="eyebrow">${esc(c.name)} · ${esc(fp.title)}</p><h1>Today's food</h1><p class="sub">${esc(fp.texture)}</p></div></div>
+  <div class="seg light" id="diet">${[['v', 'Veg'], ['e', 'Veg + egg'], ['n', 'All']].map(([v, t]) => `<button data-v="${v}" aria-pressed="${(c.diet || 'e') === v}">${t}</button>`).join('')}</div></div></div>
+  <div class="wrap">
+    <div class="timeline">${fp.meals.map(m => { const { opt, opts } = mealPick(c, m, date); const done = rec[m.id]?.eaten; return `<div class="meal ${done ? 'done' : ''}">
+      <span class="time">${esc(m.time)}</span><span class="dot"></span>
+      <div class="mcard">${ico(foodIcon(opt.name), COLOR.food, 44)}<div class="grow"><p class="eyebrow">${esc(m.name)}</p><b>${esc(opt.name)}</b>${opt.diet !== 'v' ? ` <span class="tag ${opt.diet}">${opt.diet === 'e' ? 'Egg' : 'Non-veg'}</span>` : ''}</div>
+      <div class="mbtns"><button class="icon-btn ${done ? 'on' : ''}" data-eat="${m.id}" aria-label="${done ? 'Eaten' : 'Mark as eaten'}">${ico('check', done ? '#fff' : 'var(--muted)', 20)}</button>${opts.length > 1 ? `<button class="icon-btn" data-next="${m.id}" aria-label="Show another idea">↻</button>` : ''}</div></div></div>`; }).join('')}</div>
+    <p class="meta center">Tap ↻ for another idea, ✓ when eaten.</p>
+    <section><h2>A balanced plate</h2><div class="plate-wrap">${plateSVG(F.plate)}<ul class="legend">${F.plate.map((p, i) => `<li><i style="background:${['#3aa877', '#f2a93b', '#ff7a66'][i]}"></i>${esc(p.part)}</li>`).join('')}<li><i style="background:#9ec9ff"></i>${esc(F.plate_note)}</li></ul></div></section>
+    <section><h2>Good to know</h2><div class="tips">${fp.tips.map((t, i) => `<div class="tipc">${ico(['cup', 'fruit', 'shield', 'star', 'me'][i % 5], ['#4f7df5', '#3aa877', '#ff7a66', '#f2a93b', '#b46be0'][i % 5], 30)}<span>${esc(t)}</span></div>`).join('')}</div>
+    <p class="meta">${esc(F.care_note)} Based on guidance from ${srcs.map(esc).join(', ')}.</p></section>
+    ${nutritionActs(st)}
+  </div>`;
+  $$('#diet button').forEach(b => b.onclick = () => { c.diet = b.dataset.v; persist(); render(); });
+  $$('[data-eat]').forEach(b => b.onclick = () => { const r = rec[b.dataset.eat] ||= {}; r.eaten = !r.eaten; persist(); render(); });
+  $$('[data-next]').forEach(b => b.onclick = () => { const r = rec[b.dataset.next] ||= {}; r.shift = (r.shift || 0) + 1; persist(); render(); });
+  $$('[data-open]').forEach(b => b.onclick = () => detail(b.dataset.open));
+}
+function plateSVG(parts) {
+  let a0 = -90; const col = ['#3aa877', '#f2a93b', '#ff7a66'];
+  const seg = parts.map((p, i) => { const a1 = a0 + p.share * 3.6, r = 58, x0 = 70 + r * Math.cos(a0 * Math.PI / 180), y0 = 70 + r * Math.sin(a0 * Math.PI / 180), x1 = 70 + r * Math.cos(a1 * Math.PI / 180), y1 = 70 + r * Math.sin(a1 * Math.PI / 180); const d = `M70 70L${x0.toFixed(1)} ${y0.toFixed(1)}A${r} ${r} 0 ${p.share > 50 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}z`; a0 = a1; return `<path d="${d}" fill="${col[i]}"/>`; }).join('');
+  return `<svg class="plate" viewBox="0 0 180 140" width="220" role="img" aria-label="Half the plate vegetables and fruit, a quarter grains, a quarter protein"><circle cx="70" cy="70" r="66" fill="#fff" stroke="var(--line)" stroke-width="3"/>${seg}<circle cx="70" cy="70" r="58" fill="none" stroke="#fff" stroke-width="2"/><rect x="146" y="58" width="22" height="40" rx="5" fill="#9ec9ff"/><rect x="146" y="58" width="22" height="10" rx="5" fill="#fff" opacity=".6"/></svg>`;
+}
+function nutritionActs(st) {
+  const acts = D.activities.filter(a => a.cat === 'nutrition' && a.stageIds.includes(st.id));
+  return acts.length ? `<section><h2>Cook and explore together</h2><div class="list">${acts.map(a => `<button class="row-btn" data-open="${esc(a.id)}">${ico('food', COLOR.food, 36)}<span><b>${esc(a.name)}</b><br><span class="meta">${esc(a.durText)}</span></span></button>`).join('')}</div></section>` : '';
 }
 
-// ---------- Library ----------
-function library() {
-  const c = child(), m = c ? devMonths(c, iso(new Date())) : null;
-  const sel = (id, label, opts) => `<div><label for="${id}">${label}</label><select id="${id}">${opts.map(([v, t]) => `<option value="${esc(v)}" ${lib[id.slice(1)] === v ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></div>`;
-  $('#main').innerHTML = `<div class="wrap"><h1>Activities</h1>
-  <p>${D.activities.length} activities for ages 1 to 18. Each one shows its supervision level and safety notes.</p>
-  <div class="filters"><div><label for="lq">Search</label><input id="lq" type="search" value="${esc(lib.q)}" placeholder="Name, skill or material"></div>
-  ${sel('lcat', 'Area', [['', 'All areas'], ...D.categories.map(k => [k.id, k.name])])}
-  ${sel('lsetting', 'Where', [['', 'Anywhere'], ['indoor', 'Indoors'], ['outdoor', 'Outdoors']])}
-  ${sel('lgrouping', 'Who', [['', 'Anyone'], ['individual', 'One child'], ['group', 'Group']])}
-  ${sel('ldur', 'Time', [['', 'Any length'], ['10', 'Up to 10 min'], ['20', 'Up to 20 min'], ['30', 'Up to 30 min']])}
-  ${sel('ldiff', 'Level', [['', 'Any level'], ['1', 'Easy'], ['2', 'Moderate'], ['3', 'Challenging']])}
-  ${sel('lsup', 'Supervision', [['', 'Any'], ['low', 'Light supervision only']])}
-  ${c ? `<div><label>&nbsp;</label><label class="check" style="margin:0"><input type="checkbox" id="lfits" ${lib.fits ? 'checked' : ''}> Right for ${esc(c.name)}'s age</label></div>` : ''}</div>
-  <div id="lres"></div></div>`;
-  const draw = () => {
-    const q = lib.q.toLowerCase();
-    const list = D.activities.filter(a => (!lib.fits || m == null || (m >= a.minM - 3 && m <= a.maxM + 3)) && (!lib.cat || a.cat === lib.cat) && (!lib.setting || a.setting === lib.setting || a.setting === 'either')
-      && (!lib.grouping || a.grouping === lib.grouping || a.grouping === 'either') && (!lib.dur || a.dMin <= +lib.dur) && (!lib.diff || a.diff === +lib.diff) && (!lib.sup || a.supRank <= 3)
-      && (!q || [a.name, a.objective, a.why, catName(a.cat), ...a.materials].join(' ').toLowerCase().includes(q)));
-    $('#lres').innerHTML = list.length ? `<p class="meta">${list.length} found</p><div class="grid">${list.map(a => `<div class="card"><span class="slot">${esc(catName(a.cat))} · ages ${esc(a.ageLabel || Math.floor(a.minM / 12) + '–' + Math.floor(a.maxM / 12) + 'y')}</span><h3>${esc(a.name)}</h3><p>${esc(a.objective)}</p>${badges(a)}<div class="acts"><button data-open="${esc(a.id)}">Open</button></div></div>`).join('')}</div>`
-      : `<div class="empty"><p>No activities match yet. Try fewer filters${lib.fits ? ', or show all ages' : ''}.</p></div>`;
-    document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => detail(b.dataset.open));
-  };
-  $('#lq').oninput = e => { lib.q = e.target.value; draw(); };
-  for (const k of ['cat', 'setting', 'grouping', 'dur', 'diff', 'sup']) $('#l' + k).onchange = e => { lib[k] = e.target.value; draw(); };
-  $('#lfits') && ($('#lfits').onchange = e => { lib.fits = e.target.checked; draw(); });
-  draw();
-}
-
-// ---------- Growth ----------
-function growth() {
+// ---------- Explore: activities, books, questions ----------
+function exploreView() {
   const c = child(), m = devMonths(c, iso(new Date())), st = stageFor(D, m);
-  if (!st) { $('#main').innerHTML = `<div class="wrap"><h1>Growth</h1><p>This section begins at age one.</p></div>`; return; }
-  const tabs = [['age', 'This age'], ['paths', 'Learning paths'], ['moments', 'Real-life moments'], ['curious', 'Curiosity'], ['history', 'History']];
-  const list = (t, xs, intro = '') => xs?.length ? `<section><h2>${t}</h2>${intro}<ul>${xs.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>` : '';
-  let body = '';
-  if (growTab === 'age') {
-    body = `<section><p>${esc(st.overview)}</p><p class="meta">${esc(st.nep_stage || '')}</p></section>
-    <section><h2>What children typically develop at ${esc(st.ages)}</h2><table class="stack"><thead><tr><th>Area</th><th>Typical development</th></tr></thead><tbody>${Object.entries(st.domains || {}).map(([k, v]) => `<tr><td><b>${esc(k.replace(/_/g, ' ').replace(/^./, x => x.toUpperCase()))}</b></td><td>${esc(v)}</td></tr>`).join('')}</tbody></table></section>
-    ${c.hideMilestones ? '<p class="meta">Milestone checklists are hidden for this child. You can show them again under More.</p>' : `<section><h2>Things many children do around this age</h2><p class="note">These are common markers, not deadlines. Children reach them at different times, and prematurity, disability, several home languages and temperament all change the timing. If something worries you, talk to your doctor or the child's teacher. A missed item is a reason for a conversation, never a label.</p>
-    ${(st.milestones || []).map(g => `<details><summary>Around ${esc(g.age)}</summary><ul>${g.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`).join('')}</section>`}
-    ${list('What helps most now', st.parents_encourage)}${list('Good activities for this age', st.suitable_activities)}${list('Skills that grow gradually', st.skills_improving)}
-    ${list('Not fair to expect yet', st.inappropriate_expectations)}${list('Noticing interests and strengths', st.recognizing_interests)}
-    ${list('When to talk to a doctor or specialist', st.talk_to_professional, '<p>Raise these early with someone who knows children well. Early support helps, and asking is never an overreaction.</p>')}`;
-  } else if (growTab === 'paths') {
-    pathCat ||= (c.interests?.[0] || D.paths[0]?.category_id);
-    const lp = D.path[pathCat], pr = progression(D, S, c, pathCat, st), L = pr.L, ageIdx = D.stages.indexOf(st);
-    const step = lp?.steps[L], marks = S.marks[c.id] ||= {};
-    const ahead = Object.values(S.levels?.[c.id] || {}).filter(v => v > 0).length;
-    const card = pr.rule === 'up' ? `<div class="card"><h3>Ready for the next level in ${esc(catName(pathCat))}?</h3><p>Recent activities felt right or easy, and you've marked at least half of this level's goals. Moving up brings in activities from the next level.</p><div class="acts"><button class="primary" data-lv="1">Move up a level</button><button data-lv="0">Not yet</button></div></div>`
-      : pr.rule === 'back' ? `<div class="card"><h3>Building foundations in ${esc(catName(pathCat))}</h3><p>A few recent activities felt hard. Spending a little time on earlier activities often makes the next step easier.</p><div class="acts"><button class="primary" data-lv="-1">Use earlier activities for now</button><button data-lv="0">Keep as is</button></div></div>` : '';
-    body = `<label for="pc">Area</label><select id="pc">${D.paths.map(p => `<option value="${esc(p.category_id)}" ${p.category_id === pathCat ? 'selected' : ''}>${esc(catName(p.category_id))}</option>`).join('')}</select>
-    ${lp ? `<div class="levels">${lp.steps.map((s, i) => `<div class="${i === L ? 'on' : ''}"><b>Level ${s.level}</b><br>Ages ${esc(D.stage[s.stage_id]?.ages)}<br>${esc(s.focus)}</div>`).join('')}</div>
-    <p class="meta">Levels are a direction of travel, not a timetable. A child can be at one level in music and another in reading.</p>
-    ${card}${pr.lowEnjoy ? `<p class="note">${esc(c.name)} hasn't enjoyed the last few here. Try a different format, such as a game, outdoors or shorter, and offer it a little less often for a while.</p>` : ''}
-    ${L !== ageIdx ? `<p class="note">This path is ${L > ageIdx ? 'ahead of' : 'working on foundations before'} ${esc(c.name)}'s age level. <button class="ghost" data-lv="reset">Return to age level</button></p>` : ''}
-    ${ahead > 2 ? `<p class="note">Several paths are ahead of age level. Keep play, sleep and free time protected.</p>` : ''}
-    <h2>Level ${step.level}: ${esc(step.focus)}</h2><p>Mark what you notice, whenever you notice it. There is no score.</p>
-    ${step.objective_ids.map(id => D.obj[id]).filter(Boolean).map(o => `<div class="objrow"><span>${esc(o.text)}</span><div class="tri">${Object.entries(MARK).map(([k, t]) => `<button data-o="${esc(o.id)}" data-v="${k}" aria-pressed="${marks[o.id] === k}">${t}</button>`).join('')}</div></div>`).join('')}
-    <h3 style="margin-top:20px">Signs of progress</h3><ul>${step.progress_indicators.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p class="meta">Basis: ${esc(lp.basis)}</p>
-    <button data-cat="${esc(pathCat)}">See activities for this area</button>` : ''}`;
-  } else if (growTab === 'moments') {
-    const mods = (D.sel?.modules || []).filter(x => x.stage_id === st.id);
-    body = `<section><p>Feelings, kindness and good judgement grow through real moments and warm conversations, not lectures. When one of these situations comes up, try the exercise.</p>
-    ${D.sel?.principles ? `<details><summary>Principles</summary><ul>${D.sel.principles.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}</section>
-    <div class="grid">${mods.map(x => `<div class="card"><span class="slot">${esc(x.theme)}</span><h3>${esc(x.situation)}</h3><p>${esc(x.exercise)}</p></div>`).join('')}</div>`;
-  } else if (growTab === 'curious') {
-    body = `<section><p>Questions to wonder about together, with something to try and something to talk about. Follow ${esc(c.name)}'s questions first.</p></section>
-    <div class="grid">${D.curiosity.map(p => { const s = p.steps.find(x => x.stage_id === st.id); return s ? `<div class="card"><span class="slot">${esc(p.topic)}</span><h3>${(s.questions || []).map(esc).join(' ')}</h3><p><b>Try:</b> ${esc(s.activity)}</p>${s.discussion ? `<p class="meta"><b>Talk about:</b> ${esc(s.discussion)}</p>` : ''}</div>` : ''; }).join('')}</div>`;
-  } else {
-    const logs = S.logs.filter(l => l.child === c.id).slice().reverse();
-    body = logs.length ? `<table class="stack"><thead><tr><th>Date</th><th>Activity</th><th>Enjoyed</th><th>Challenge</th><th>Note</th><th></th></tr></thead><tbody>${logs.map(l => `<tr><td>${esc(parseISO(l.date).toLocaleDateString())}</td><td>${esc(D.act[l.act]?.name || 'Idea: ' + catName(l.cat))}</td><td>${ENJOY[l.enjoy]}</td><td>${FIT[l.fit]}</td><td>${esc(l.note)}</td><td><button class="ghost" data-del="${esc(l.id)}">Delete</button></td></tr>`).join('')}</tbody></table>`
-      : `<div class="empty"><p>Nothing recorded yet. When you tap “We did it” on an activity, it shows up here.</p></div>`;
+  const tabs = [['acts', 'Activities', 'today'], ['books', 'Books', 'book'], ['ask', 'Questions', 'question']];
+  let body = '', qs = [];
+  if (explore.tab === 'acts') {
+    const q = explore.q.toLowerCase();
+    const list = D.activities.filter(a => (explore.all || (m >= a.minM - 6 && m <= a.maxM + 12)) && (!explore.group || slotOf(a.cat).id === explore.group)
+      && (!q || [a.name, a.objective, catName(a.cat), ...a.materials].join(' ').toLowerCase().includes(q)));
+    body = `<input type="search" id="eq" placeholder="Search activities" value="${esc(explore.q)}">
+    <div class="groups">${[['', 'All', 'star'], ...SLOTS.map(s => [s.id, s.label, s.id])].map(([id, t, i]) => `<button class="g ${explore.group === id ? 'on' : ''}" data-g="${id}">${ico(i, id ? COLOR[id] : '#f2a93b', 30)}<span>${t}</span></button>`).join('')}</div>
+    <p class="meta">${list.length} activities${explore.all ? '' : ` for ${esc(c.name)}'s age`} · <button class="link" id="eall">${explore.all ? 'Show for this age' : 'Show all ages'}</button></p>
+    <div class="list">${list.slice(0, 80).map(a => { const sl = slotOf(a.cat); return `<button class="row-btn" data-open="${esc(a.id)}">${ico(sl.id, COLOR[sl.id], 36)}<span><b>${esc(a.name)}</b><br><span class="meta">${esc(a.durText)} · ${esc(a.diffLabel)}${a.supRank >= 4 ? ' · stay close' : ''}</span></span></button>`; }).join('')}</div>
+    ${list.length > 80 ? '<p class="meta">Search to see more.</p>' : ''}`;
+  } else if (explore.tab === 'books') body = booksBody(c, st);
+  else {
+    qs = D.curiosity.map(p => ({ p, s: p.steps.find(x => x.stage_id === st?.id) })).filter(x => x.s);
+    const cols = Object.values(COLOR);
+    body = `<p class="meta">Wonder together. Nobody needs to know the answer.</p><div class="qgrid">${qs.map(({ p, s }, i) => `<button class="qcard" data-q="${i}">${ico('question', cols[i % 7], 34)}<b>${esc(s.questions?.[0] || p.topic)}</b><span class="meta">${esc(p.topic)}</span></button>`).join('')}</div>`;
   }
-  $('#main').innerHTML = `<div class="wrap"><h1>${esc(c.name)}: ${esc(st.name)}</h1><div class="chips">${tabs.map(([id, t]) => `<button class="chip" data-gt="${id}" aria-pressed="${growTab === id}">${t}</button>`).join('')}</div>${body}</div>`;
-  document.querySelectorAll('[data-gt]').forEach(b => b.onclick = () => { growTab = b.dataset.gt; render(); });
-  $('#pc') && ($('#pc').onchange = e => { pathCat = e.target.value; render(); });
-  document.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { const mk = S.marks[c.id]; mk[b.dataset.o] = mk[b.dataset.o] === b.dataset.v ? undefined : b.dataset.v; persist(); render(); });
-  document.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => {
-    const lv = (S.levels ||= {})[c.id] ||= {};
-    if (b.dataset.lv === 'reset') delete lv[pathCat]; else if (b.dataset.lv !== '0') lv[pathCat] = (lv[pathCat] || 0) + +b.dataset.lv;
-    else { b.closest('.card')?.remove(); return; }
-    persist(); render();
-  });
-  document.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { S.logs = S.logs.filter(l => l.id !== b.dataset.del); persist(); render(); });
-  document.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { lib = { ...lib, cat: b.dataset.cat }; go('library'); });
+  $('#main').innerHTML = `<div class="wrap pad"><div class="seg big" id="et">${tabs.map(([id, t, i]) => `<button data-t="${id}" aria-pressed="${explore.tab === id}">${ico(i, 'currentColor', 20)} ${t}</button>`).join('')}</div>${body}</div>`;
+  $$('#et button').forEach(b => b.onclick = () => { explore.tab = b.dataset.t; render(); });
+  $('#eq') && ($('#eq').oninput = e => { explore.q = e.target.value; const pos = e.target.selectionStart; render(); const n = $('#eq'); n.focus(); n.setSelectionRange(pos, pos); });
+  $$('[data-g]').forEach(b => b.onclick = () => { explore.group = b.dataset.g; render(); });
+  $('#eall') && ($('#eall').onclick = () => { explore.all = !explore.all; render(); });
+  $$('[data-open]').forEach(b => b.onclick = () => detail(b.dataset.open));
+  $$('[data-q]').forEach(b => b.onclick = () => { const { p, s } = qs[+b.dataset.q]; sheet(`<p class="eyebrow">${esc(p.topic)}</p>${(s.questions || []).map(q => `<h2>${esc(q)}</h2>`).join('')}<div class="tipc">${ico('create', COLOR.create, 30)}<span><b>Try:</b> ${esc(s.activity)}</span></div>${s.discussion ? `<div class="tipc">${ico('connect', COLOR.connect, 30)}<span><b>Talk:</b> ${esc(s.discussion)}</span></div>` : ''}`); });
+  bindBooks(c);
 }
-
-// ---------- Interests ----------
-function interests() {
-  const c = child(), st = stageFor(D, devMonths(c, iso(new Date()))), T = D.talent || {};
-  const trends = interestTrends(D, S, c);
-  const tried = new Set(S.logs.filter(l => l.child === c.id).map(l => l.act));
-  const TW = { growing: 'Growing', steady: 'Steady', fading: 'Quieter lately' };
-  const tasters = st ? (T.taster_map || []).filter(t => t.stage_id === st.id).map(t => ({ dm: trends.find(x => x.id === t.domain_id), ids: t.activity_ids.filter(id => D.act[id] && !tried.has(id)) })).filter(t => t.dm && t.ids.length) : [];
-  $('#main').innerHTML = `<div class="wrap"><h1>What ${esc(c.name)} is drawn to</h1>
-  <p class="note">Interests show up through wide, repeated, low-pressure experiences, over months. LittleVerse shows a gentle trend only after at least four observations across three different weeks, and never a score or a label. Interests change, and a quieter one is information, not failure.</p>
-  <section><h2>Areas so far</h2><table class="stack"><thead><tr><th>Area</th><th>Observations</th><th>Trend</th></tr></thead><tbody>${trends.map(t => `<tr><td><b>${esc(t.name)}</b></td><td>${t.n}</td><td>${t.trend ? TW[t.trend] : t.n ? 'Too early to tell' : 'Not tried yet'}</td></tr>`).join('')}</tbody></table>
-  ${trends.some(t => t.trend === 'growing') ? `<p>For growing areas, offer a harder activity, a club, a mentor or a project, while keeping variety elsewhere.</p>` : ''}</section>
-  ${tasters.length ? `<section><h2>Tasters to try next</h2><p>One taster per area each ${st && D.stages.indexOf(st) <= 2 ? 'month' : 'term'} keeps the door open.</p><div class="grid">${tasters.map(t => `<div class="card"><span class="slot">${esc(t.dm.name)}</span>${t.ids.slice(0, 2).map(id => `<button class="chip" data-open="${esc(id)}">${esc(D.act[id].name)}</button>`).join(' ')}</div>`).join('')}</div></section>` : ''}
-  ${T.signals ? `<section><h2>The five signals to watch</h2><div class="grid">${T.signals.map(s => `<div class="card"><h3>${esc(s.name)}</h3><p>${esc(s.description)}</p><p class="meta">${esc(s.how || '')}</p></div>`).join('')}</div><p class="meta">Rate them after an activity, under “Interest signals” in the feedback form.</p></section>` : ''}
-  <section class="grid">${T.parent_dos ? `<div class="card"><h3>Do</h3><ul>${T.parent_dos.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}${T.parent_donts ? `<div class="card"><h3>Avoid</h3><ul>${T.parent_donts.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}</section>
-  <section><h2>Interests you picked</h2><div class="chips">${(c.interests || []).map(i => `<span class="chip sun">${esc(catName(i))}</span>`).join('') || '<span class="meta">None yet.</span>'}</div><p><button id="ei">Change interests</button></p></section></div>`;
-  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => detail(b.dataset.open));
-  $('#ei').onclick = () => childForm(c);
+function bookCover(b, size = 'm') {
+  const h = [...b.title].reduce((x, ch) => x + ch.charCodeAt(0), 0) % 360;
+  return `<span class="cover ${size}" style="background:hsl(${h} 55% 52%)"><span>${esc(b.title.split(/[,:(]/)[0])}</span></span>`;
 }
-
-// ---------- Books ----------
-function books() {
-  const c = child(), m = devMonths(c, iso(new Date())), st = stageFor(D, m);
-  if (!st) { $('#main').innerHTML = `<div class="wrap"><h1>Reading</h1><p>Read, sing and talk every day. Book plans begin at age one.</p></div>`; return; }
-  const goals = D.readingGoals[st.id], rd = D.path.reading_literature?.steps.find(s => s.stage_id === st.id);
-  const recs = D.books.filter(b => b.stage_id === st.id);
-  const mine = S.books.filter(b => b.child === c.id).slice().reverse();
-  const G = goals ? Object.entries(goals).filter(([k, v]) => k !== 'stage_id' && k !== 'book_types' && typeof v === 'string') : [];
+function booksBody(c, st) {
+  if (!st) return '';
+  const recs = D.books.filter(b => b.stage_id === st.id), mine = S.books.filter(b => b.child === c.id);
   const readSet = new Set(mine.map(b => b.title.toLowerCase()));
   const guide = b => D.bookGuide[b.id] || { good: b.why, tip: '', themes: [] };
-  const growing = new Set(interestTrends(D, S, c).filter(t => t.trend === 'growing').flatMap(t => t.categories));
-  const likes = new Set([...(c.interests || []), ...growing]);
-  const wk = Math.floor(Date.now() / 6048e5);
-  const reasonFor = b => {
-    const hit = guide(b).themes.filter(t => likes.has(t) && t !== 'reading_literature');
-    if (hit.length) return `It connects to ${c.name}'s interest in ${hit.map(catName).map(x => x.toLowerCase()).slice(0, 2).join(' and ')}.`;
-    if (rd) return `It's a good fit for ages ${st.ages}, the stage of ${rd.focus.toLowerCase()}.`;
-    return `It is a well-loved choice for ages ${st.ages}.`;
-  };
-  const score = b => guide(b).themes.filter(t => likes.has(t) && t !== 'reading_literature').length * 2 + (((parseInt(b.id.replace(/\D/g, ''), 10) || 0) * 7 + wk) % 5) / 5;
-  const unread = recs.filter(b => !readSet.has(b.title.toLowerCase()));
-  const sorted = unread.slice().sort((a, b) => score(b) - score(a)), off = sorted.length ? (bookSkip * 3) % sorted.length : 0;
+  const likes = new Set([...(c.interests || []), ...interestTrends(D, S, c).filter(t => t.trend === 'growing').flatMap(t => t.categories)]);
+  const score = b => guide(b).themes.filter(t => likes.has(t) && t !== 'reading_literature').length * 2 + (((parseInt(b.id.replace(/\D/g, ''), 10) || 0) * 7) % 5) / 5;
+  const sorted = recs.filter(b => !readSet.has(b.title.toLowerCase())).sort((a, b) => score(b) - score(a));
+  const off = sorted.length ? (bookSkip * 3) % sorted.length : 0;
   const picks = sorted.slice(off).concat(sorted.slice(0, off)).slice(0, 3);
-  const next = D.books.filter(b => b.stage_id === D.stages[D.stages.indexOf(st) + 1]?.id).slice(0, 3);
-  const themeChips = b => guide(b).themes.filter(t => t !== 'reading_literature').slice(0, 3).map(t => `<span class="chip">${esc(catName(t))}</span>`).join('');
-  $('#main').innerHTML = `<div class="wrap"><h1>Reading with ${esc(c.name)}</h1>
-  ${rd ? `<p>${esc(rd.focus)}. Reading together often matters more than any single book.</p>` : ''}
-  <section><h2>Read next with ${esc(c.name)}</h2>${picks.length ? `<p class="meta">Picked for ages ${esc(st.ages)}${likes.size ? ` and ${esc(c.name)}'s interests` : ''}. New picks appear as you log books you've read.</p>
-  <div class="grid">${picks.map((b, n) => `<div class="card"><span class="slot">${n === 0 ? 'Top pick' : 'Also great'} · ${esc(b.type || '')}</span><h3>${esc(b.title)}</h3><p class="meta">${esc(b.author || '')}</p>
-    <p><b>Why it's good:</b> ${esc(guide(b).good)}</p><p><b>Good for ${esc(c.name)}:</b> ${esc(reasonFor(b))}</p>${guide(b).tip ? `<p class="note"><b>Reading tip:</b> ${esc(guide(b).tip)}</p>` : ''}
-    <div class="chips">${themeChips(b)}</div><div class="acts"><button class="primary" data-read="${esc(b.title)}">We read this</button></div></div>`).join('')}</div>
-  ${unread.length > 3 ? '<p><button id="bmore">Show other picks</button></p>' : ''}` : `<p>You've read every book on this age's list. Wonderful! Let ${esc(c.name)} choose freely from the library, or look at the books coming up next.</p>`}</section>
-  ${G.length ? `<section><h2>Reading and language goals for ages ${esc(st.ages)}</h2><table class="stack"><thead><tr><th>Area</th><th>Goal</th></tr></thead><tbody>${G.map(([k, v]) => `<tr><td><b>${esc(k.replace(/_/g, ' ').replace(/^./, x => x.toUpperCase()))}</b></td><td>${esc(v)}</td></tr>`).join('')}</tbody></table>
-  ${goals.book_types ? `<p>Good kinds of books now:</p><div class="chips">${goals.book_types.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div>` : ''}</section>` : ''}
-  <section><h2>All books for ages ${esc(st.ages)}</h2><p class="meta">Easy to find in India and internationally. Libraries and second-hand shops are great sources.${c.languages ? ` Look for books in ${esc(c.languages)} too.` : ''}</p>
-  <div class="grid">${recs.map(b => `<div class="card ${readSet.has(b.title.toLowerCase()) ? 'done' : ''}"><span class="slot">${esc(b.type || '')}</span><h3>${readSet.has(b.title.toLowerCase()) ? '✓ ' : ''}${esc(b.title)}</h3><p class="meta">${esc(b.author || '')}</p><p>${esc(guide(b).good)}</p>${b.note ? `<p class="meta">${esc(b.note)}</p>` : ''}<div class="chips">${themeChips(b)}</div>${readSet.has(b.title.toLowerCase()) ? '' : `<div class="acts"><button data-read="${esc(b.title)}">We read this</button></div>`}</div>`).join('')}</div></section>
-  ${next.length ? `<section><h2>Coming up next</h2><p class="meta">For when ${esc(c.name)} is ready, often around ages ${esc(D.stages[D.stages.indexOf(st) + 1].ages)}. There's no rush.</p><div class="grid">${next.map(b => `<div class="card"><h3>${esc(b.title)}</h3><p class="meta">${esc(b.author || '')}</p><p>${esc(guide(b).good)}</p></div>`).join('')}</div></section>` : ''}
-  <section><h2>Our reading log</h2><div class="filters"><div><label for="bt">Book</label><input id="bt" placeholder="Title"></div><div><label for="bw">How</label><select id="bw"><option>Read together</option><option>Read aloud to them</option><option>Read alone</option><option>Audiobook</option></select></div><div><label>&nbsp;</label><button class="primary" id="ba">Add</button></div></div>
-  ${mine.length ? `<table class="stack"><thead><tr><th>Date</th><th>Book</th><th>How</th><th></th></tr></thead><tbody>${mine.map(b => `<tr><td>${esc(parseISO(b.date).toLocaleDateString())}</td><td>${esc(b.title)}</td><td>${esc(b.how)}</td><td><button class="ghost" data-bd="${esc(b.id)}">Delete</button></td></tr>`).join('')}</tbody></table>` : '<p class="meta">Books you read together appear here.</p>'}</section></div>`;
-  const add = (t, how) => { S.books.push({ id: store.uid(), child: c.id, title: t, how, date: iso(new Date()) }); persist(); render(); toast('Added to the reading log'); };
-  $('#ba').onclick = () => { const t = $('#bt').value.trim(); if (t) add(t, $('#bw').value); };
-  $('#bmore') && ($('#bmore').onclick = () => { bookSkip++; render(); });
-  document.querySelectorAll('[data-read]').forEach(b => b.onclick = () => add(b.dataset.read, 'Read together'));
-  document.querySelectorAll('[data-bd]').forEach(b => b.onclick = () => { S.books = S.books.filter(x => x.id !== b.dataset.bd); persist(); render(); });
+  return `<h2>Read next</h2>${picks.length ? `<div class="picks">${picks.map(b => `<button class="pick-book" data-book="${esc(b.id)}">${bookCover(b, 'l')}<span><b>${esc(b.title)}</b><span class="meta">${esc(short(guide(b).good, 80))}</span><span class="why">Why it's good ›</span></span></button>`).join('')}</div>
+    ${sorted.length > 3 ? '<button class="link" id="bmore">Show other picks</button>' : ''}` : `<p>You've read every book on this list. Wonderful!</p>`}
+  <h2>All for ages ${esc(st.ages)}</h2><div class="shelf">${recs.map(b => `<button class="shelf-book ${readSet.has(b.title.toLowerCase()) ? 'read' : ''}" data-book="${esc(b.id)}">${bookCover(b)}${readSet.has(b.title.toLowerCase()) ? `<span class="badge">${ico('check', '#fff', 14)}</span>` : ''}<span class="t">${esc(b.title)}</span></button>`).join('')}</div>
+  <p class="meta">${mine.length} book${mine.length === 1 ? '' : 's'} read · <button class="link" id="blog">Reading log</button></p>`;
+}
+function bindBooks(c) {
+  $$('[data-book]').forEach(b => b.onclick = () => bookSheet(c, D.books.find(x => x.id === b.dataset.book)));
+  $('#bmore') && ($('#bmore').onclick = () => { bookSkip++; refresh(); });
+  $('#blog') && ($('#blog').onclick = () => readingLog(c));
+}
+function bookSheet(c, b) {
+  const g = D.bookGuide[b.id] || { good: b.why, tip: '', themes: [] };
+  const hit = g.themes.filter(t => (c.interests || []).includes(t) && t !== 'reading_literature');
+  sheet(`<div class="book-head">${bookCover(b, 'l')}<div><h2>${esc(b.title)}</h2><p class="meta">${esc(b.author || '')}</p><span class="chip">${esc(b.type || '')}</span></div></div>
+  <div class="tipc">${ico('star', '#f2a93b', 30)}<span><b>Why it's good:</b> ${esc(g.good)}</span></div>
+  ${hit.length ? `<div class="tipc">${ico('connect', COLOR.connect, 30)}<span><b>Good for ${esc(c.name)}:</b> it connects to ${hit.map(catName).map(x => x.toLowerCase()).slice(0, 2).join(' and ')}.</span></div>` : ''}
+  ${g.tip ? `<div class="tipc">${ico('words', COLOR.words, 30)}<span><b>Reading tip:</b> ${esc(g.tip)}</span></div>` : ''}
+  ${b.note ? `<p class="meta">${esc(b.note)}</p>` : ''}
+  <div class="row end"><button class="primary big" id="read">${ico('check', '#fff', 20)} We read this</button></div>`, (s, close) => {
+    s.querySelector('#read').onclick = () => { S.books.push({ id: store.uid(), child: c.id, title: b.title, how: 'Read together', date: iso(new Date()) }); persist(); close(); refresh(); toast('Added to the reading log'); };
+  });
+}
+function readingLog(c) {
+  openPage('Reading log', () => { const mine = S.books.filter(b => b.child === c.id).slice().reverse(); return `<div class="row"><input id="bt" placeholder="Add a book title"><button class="primary" id="ba">Add</button></div>
+    <div class="list">${mine.map(b => `<div class="row-btn">${ico('book', COLOR.words, 30)}<span><b>${esc(b.title)}</b><br><span class="meta">${esc(parseISO(b.date).toLocaleDateString())}</span></span><button class="link" data-bd="${esc(b.id)}">Remove</button></div>`).join('') || '<p class="meta">Books you read together appear here.</p>'}</div>`; },
+  () => { $('#ba').onclick = () => { const t = $('#bt').value.trim(); if (t) { S.books.push({ id: store.uid(), child: c.id, title: t, how: 'Read together', date: iso(new Date()) }); persist(); refresh(); } };
+    $$('[data-bd]').forEach(b => b.onclick = () => { S.books = S.books.filter(x => x.id !== b.dataset.bd); persist(); refresh(); }); });
 }
 
-// ---------- More ----------
-function agesFit(str, m) {
-  if (/all/i.test(str)) return true;
-  const r = String(str).match(/(\d+)\s*-\s*(\d+)/); if (!r) return true;
-  return m >= +r[1] * 12 && m <= +r[2] * 12 + 11;
+// ---------- Activity detail ----------
+function detail(id) {
+  const a = D.act[id]; if (!a) return;
+  const sl = slotOf(a.cat), col = COLOR[sl.id];
+  sheet(`<div class="pic wide" style="background:${col}">${ico(sl.id, '#fff', 72, 'bob')}</div>
+  <p class="eyebrow" style="color:${col}">${esc(catName(a.cat))}</p><h2>${esc(a.name)}</h2>
+  <div class="facts"><span>${ico('clock', 'var(--muted)', 18)} ${esc(a.durText)}</span><span>${ico('chart', 'var(--muted)', 18)} ${esc(a.diffLabel)}</span><span>${ico('me', 'var(--muted)', 18)} ${a.ageLabel ? esc(a.ageLabel) : Math.floor(a.minM / 12) + '–' + Math.floor(a.maxM / 12) + ' yrs'}</span></div>
+  <p class="safe ${a.supRank >= 4 || a.professional ? '' : 'soft'}">${ico('shield', a.supRank >= 4 ? 'var(--coral)' : '#f2a93b', 18)} ${esc(a.supLabel)}</p>
+  <p>${esc(a.objective)}</p>
+  <h3>How to do it</h3><ol class="how big">${a.steps.map(t => `<li>${esc(t)}</li>`).join('')}</ol>
+  ${a.materials.length ? `<h3>You need</h3><div class="chips">${a.materials.map(m => `<span class="chip">${esc(m)}</span>`).join('')}</div>` : ''}
+  ${a.safety ? `<div class="tipc">${ico('shield', 'var(--coral)', 28)}<span><b>Safety:</b> ${esc(a.safety)}</span></div>` : ''}
+  ${a.easier ? `<div class="tipc">${ico('chart', COLOR.words, 26)}<span><b>Easier:</b> ${esc(a.easier)}</span></div>` : ''}${a.harder ? `<div class="tipc">${ico('star', '#f2a93b', 26)}<span><b>Harder:</b> ${esc(a.harder)}</span></div>` : ''}
+  <details><summary>Why it matters</summary><p>${esc(a.why)}</p>${a.progression ? `<p><b>Next:</b> ${esc(a.progression)}</p>` : ''}<p class="meta">${esc(EVIDENCE[a.evidence] || '')}</p></details>`);
 }
-function more() {
-  const c = child(), m = c ? ageMonths(c, iso(new Date())) : 0, SS = D.standards || {};
-  const guides = D.safety.filter(g => agesFit(g.ages, m));
-  $('#main').innerHTML = `<div class="wrap"><h1>More</h1>
-  <section><h2>Children</h2><div class="grid">${S.children.map(k => `<div class="card"><h3>${esc(k.name)}</h3><p class="meta">${esc(ageText(Math.max(0, ageMonths(k, iso(new Date())))))}</p><button data-edit="${esc(k.id)}">Edit</button></div>`).join('')}<div class="card"><h3>Another child</h3><button class="primary" id="add">Add a child</button></div></div></section>
-  <section><h2>Safety at home for ${esc(c?.name || 'your child')}</h2><p>Guidance that fits ${esc(c?.name || 'this')} age, from WHO, AAP and other health bodies.</p>
-  ${guides.map(g => `<details><summary>${esc(g.area)}</summary><p>${esc(g.text)}</p></details>`).join('')}</section>
-  ${SS.supervision_levels ? `<section><h2>Supervision levels</h2><table class="stack"><thead><tr><th>Level</th><th>What it means</th></tr></thead><tbody>${SS.supervision_levels.map(x => `<tr><td><b>${esc(x.id.replace(/^./, y => y.toUpperCase()))}</b></td><td>${esc(x.rule)}</td></tr>`).join('')}</tbody></table></section>` : ''}
-  ${SS.professional_guidance ? `<section><h2>Who to talk to</h2><ul>${SS.professional_guidance.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
-  <section><h2>What LittleVerse never does</h2><ul>${(SS.never || ['Diagnose, label or compare children.']).map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
-  ${SS.evidence_labels ? `<section><h2>Evidence labels on activities</h2><ul>${Object.values(SS.evidence_labels).map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
-  <section><h2>Your data</h2><p>Everything stays in this browser on this device${store.isPersistent() ? '' : '. This browser is not letting LittleVerse save right now, so changes last only until you close it'}. Copy a backup to keep it safe or move it to another device.</p>
-  <div class="row"><button id="bk">Copy backup</button></div><label for="rs">Restore from a backup</label><textarea id="rs" placeholder="Paste a backup here"></textarea><div class="row" style="margin-top:8px"><button id="rb">Restore</button></div><p id="rmsg" class="meta"></p></section>
-  <section><h2>Curriculum</h2><p>${D.stages.length} stages, ${D.categories.length} areas, ${D.objectives.length} objectives, ${D.paths.length} learning paths, ${D.activities.length} activities and ${D.books.length} books.</p></section>
-  <section><h2>References</h2><div class="scroll"><table class="stack"><thead><tr><th>Source</th><th>Date</th><th>Link</th></tr></thead><tbody>${D.references.map(r => `<tr><td>${esc(r.publisher)}: ${esc(r.title)}</td><td>${esc(r.date)}</td><td>${/^https:\/\//.test(r.url || '') ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">Open</a>` : ''}</td></tr>`).join('')}</tbody></table></div></section></div>`;
-  document.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => childForm(S.children.find(k => k.id === b.dataset.edit)));
-  $('#add').onclick = () => childForm();
-  $('#bk').onclick = () => navigator.clipboard?.writeText(JSON.stringify(S)).then(() => toast('Backup copied. Paste it somewhere safe.'), () => toast("Copying isn't allowed here."));
-  $('#rb').onclick = () => {
-    try { const o = JSON.parse($('#rs').value); if (!Array.isArray(o.children)) throw 0; store.replaceAll(o); S = store.load(); render(); toast('Restored'); }
-    catch { $('#rmsg').textContent = "That doesn't look like a LittleVerse backup."; }
-  };
+
+// ---------- Child: growth and everything else, one tap away ----------
+function me() {
+  const c = child(), st = stageFor(D, devMonths(c, iso(new Date())));
+  const tiles = [['age', 'This age', 'me'], ['paths', 'Progress', 'chart'], ['interests', 'Interests', 'star'], ['moments', 'Feelings and values', 'connect'], ['history', 'History', 'clock'], ['reading', 'Reading log', 'book'], ['safety', 'Safety', 'shield'], ['edit', 'Edit child', 'gear'], ['data', 'Backup and sources', 'explore']];
+  const logs = S.logs.filter(l => l.child === c.id), cols = Object.values(COLOR);
+  $('#main').innerHTML = `<div class="hero me"><div class="wrap"><div class="today-head">${avatar(c, 72)}<div><h1>${esc(c.name)}</h1><p class="sub">${esc(ageText(Math.max(0, ageMonths(c, iso(new Date())))))}${st ? ' · ' + esc(st.name) : ''}</p></div></div>
+  <div class="stats"><div><b>${logs.length}</b><span>activities</span></div><div><b>${new Set(logs.map(l => D.act[l.act]?.cat || l.cat)).size}</b><span>areas tried</span></div><div><b>${S.books.filter(b => b.child === c.id).length}</b><span>books</span></div></div></div></div>
+  <div class="wrap"><div class="tiles">${tiles.map(([id, t, i], n) => `<button class="tile" data-tile="${id}">${ico(i, cols[n % 7], 36)}<span>${t}</span></button>`).join('')}</div></div>`;
+  $$('[data-tile]').forEach(b => b.onclick = () => { if (!st && !['edit', 'data', 'reading', 'history'].includes(b.dataset.tile)) return toast('This starts at age one'); ({ age: ageInfo, paths, interests, moments, history, reading: () => readingLog(c), safety, edit: () => onboard(c), data: dataPage }[b.dataset.tile])(); });
+}
+function openPage(title, html, bind) {
+  $('#page')?.remove();
+  const draw = () => { const s = $('#page'); if (!s) return; s.querySelector('.pbody').innerHTML = html(); bind?.(); };
+  const s = document.createElement('div'); s.className = 'sheet full'; s.id = 'page';
+  s.innerHTML = `<div role="dialog" aria-modal="true" aria-label="${esc(title)}"><div class="phead"><button class="icon-btn" id="pback" aria-label="Back">‹</button><h2>${esc(title)}</h2></div><div class="pbody"></div></div>`;
+  document.body.append(s); page = { draw };
+  s.querySelector('#pback').onclick = () => { s.remove(); page = null; render(); };
+  draw();
+}
+const ul = xs => `<ul class="clean">${(xs || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+const fold = (t, inner, open) => `<details class="fold" ${open ? 'open' : ''}><summary>${t}</summary>${inner}</details>`;
+function ageInfo() {
+  const c = child(), st = stageFor(D, devMonths(c, iso(new Date())));
+  const dk = Object.keys(st.domains || {}), cols = Object.values(COLOR);
+  openPage(`Ages ${st.ages}`, () => `<p>${esc(short(st.overview, 260))}</p>
+    ${fold('What helps most now', ul(st.parents_encourage), true)}
+    ${fold('What grows at this age', `<div class="list">${dk.map((k, i) => `<div class="tipc">${ico(['move', 'think', 'words', 'connect', 'create', 'life'][i % 6], cols[i % 7], 28)}<span><b>${esc(k.replace(/_/g, ' ').replace(/^./, x => x.toUpperCase()))}:</b> ${esc(st.domains[k])}</span></div>`).join('')}</div>`)}
+    ${c.hideMilestones ? '' : fold('Things many children do around this age', `<p class="note">Common markers, not deadlines. Children vary a lot. If something worries you, talk to your doctor or teacher.</p>${(st.milestones || []).map(g => `<h3>Around ${esc(g.age)}</h3>${ul(g.items)}`).join('')}`)}
+    ${fold('Not fair to expect yet', ul(st.inappropriate_expectations))}
+    ${fold('Sleep, movement and screens', `<div class="list">${Object.entries(st.guidelines || {}).map(([k, v]) => `<div class="tipc">${ico({ physical_activity: 'move', sleep: 'clock', screens: 'explore' }[k] || 'star', COLOR.think, 28)}<span><b>${esc(k.replace(/_/g, ' ').replace(/^./, x => x.toUpperCase()))}:</b> ${esc(v)}</span></div>`).join('')}</div>`)}
+    ${fold('When to talk to a doctor', `<p>Raising a worry early is never an overreaction.</p>${ul(st.talk_to_professional)}`)}`);
+}
+function paths() {
+  const c = child(), st = stageFor(D, devMonths(c, iso(new Date())));
+  pathCat ||= c.interests?.[0] || D.paths[0]?.category_id;
+  openPage('Progress', () => {
+    const lp = D.path[pathCat], pr = progression(D, S, c, pathCat, st), step = lp?.steps[pr.L], marks = S.marks[c.id] ||= {};
+    const sl = slotOf(pathCat);
+    return `<select id="pc" aria-label="Area">${D.paths.map(p => `<option value="${esc(p.category_id)}" ${p.category_id === pathCat ? 'selected' : ''}>${esc(catName(p.category_id))}</option>`).join('')}</select>
+    <div class="ladder">${lp.steps.map((s, i) => `<span class="${i === pr.L ? 'on' : i < pr.L ? 'past' : ''}" style="--c:${COLOR[sl.id]}">${s.level}</span>`).join('')}</div>
+    <h2>${esc(step.focus)}</h2>
+    ${pr.rule === 'up' ? `<div class="tipc">${ico('star', '#f2a93b', 30)}<span><b>Ready for the next level?</b><br><button class="primary" data-lv="1">Move up</button> <button class="ghost" data-lv="0">Not yet</button></span></div>` : pr.rule === 'back' ? `<div class="tipc">${ico('chart', COLOR.words, 30)}<span><b>Build foundations for a while?</b><br><button class="primary" data-lv="-1">Use earlier activities</button> <button class="ghost" data-lv="0">Keep as is</button></span></div>` : ''}
+    <p class="meta">Tap what you notice. No scores.</p>
+    ${step.objective_ids.map(id => D.obj[id]).filter(Boolean).map(o => `<div class="obj"><span>${esc(o.text)}</span><div class="seg small">${[['no', 'Not yet'], ['some', 'Sometimes'], ['often', 'Usually']].map(([k, t]) => `<button data-o="${esc(o.id)}" data-v="${k}" aria-pressed="${marks[o.id] === k}">${t}</button>`).join('')}</div></div>`).join('')}
+    ${fold('Signs of progress', ul(step.progress_indicators))}`;
+  }, () => {
+    $('#pc').onchange = e => { pathCat = e.target.value; refresh(); };
+    $$('[data-o]').forEach(b => b.onclick = () => { const mk = S.marks[child().id]; mk[b.dataset.o] = mk[b.dataset.o] === b.dataset.v ? undefined : b.dataset.v; persist(); refresh(); });
+    $$('[data-lv]').forEach(b => b.onclick = () => { const lv = (S.levels ||= {})[child().id] ||= {}; if (b.dataset.lv !== '0') { lv[pathCat] = (lv[pathCat] || 0) + +b.dataset.lv; persist(); refresh(); } else b.closest('.tipc').remove(); });
+  });
+}
+function interests() {
+  const c = child(), T = D.talent || {};
+  const TW = { growing: ['Growing', '#3aa877'], steady: ['Steady', '#4f7df5'], fading: ['Quieter lately', '#aab1d8'] };
+  openPage('Interests', () => { const tr = interestTrends(D, S, c); return `<p class="note">Interests show up slowly, over months. These are gentle trends, never labels.</p>
+    <div class="list">${tr.map(t => `<div class="row-btn">${ico('star', t.trend ? TW[t.trend][1] : 'var(--line)', 30)}<span><b>${esc(t.name)}</b><br><span class="meta">${t.trend ? TW[t.trend][0] : t.n ? 'Too early to tell' : 'Not tried yet'}</span></span></div>`).join('')}</div>
+    ${fold('Five things to watch', `<div class="list">${(T.signals || []).map(s => `<div class="tipc">${ico('star', '#f2a93b', 26)}<span><b>${esc(s.name)}:</b> ${esc(s.description)}</span></div>`).join('')}</div>`)}
+    ${fold('Do and avoid', `<h3>Do</h3>${ul(T.parent_dos)}<h3>Avoid</h3>${ul(T.parent_donts)}`)}`; });
+}
+function moments() {
+  const c = child(), st = stageFor(D, devMonths(c, iso(new Date())));
+  openPage('Feelings and values', () => `<p class="meta">When one of these moments happens, try this.</p>
+    <div class="list">${(D.sel?.modules || []).filter(x => x.stage_id === st.id).map(x => `<details class="fold"><summary>${ico('connect', COLOR.connect, 22)} ${esc(x.situation)}</summary><p>${esc(x.exercise)}</p><p class="meta">${esc(x.theme)}</p></details>`).join('')}</div>`);
+}
+function history() {
+  const c = child(), F = { 1: 'Not keen', 2: 'Okay', 3: 'Loved it' };
+  openPage('History', () => { const logs = S.logs.filter(l => l.child === c.id).slice().reverse(); return logs.length ? `<div class="list">${logs.map(l => { const sl = slotOf(D.act[l.act]?.cat || l.cat); return `<div class="row-btn">${ico(sl.id, COLOR[sl.id], 30)}<span><b>${esc(D.act[l.act]?.name || catName(l.cat))}</b><br><span class="meta">${esc(parseISO(l.date).toLocaleDateString())} · ${F[l.enjoy]}${l.note ? ' · ' + esc(l.note) : ''}</span></span><button class="link" data-del="${esc(l.id)}">Remove</button></div>`; }).join('')}</div>` : '<p class="meta">Activities you finish appear here.</p>'; },
+  () => $$('[data-del]').forEach(b => b.onclick = () => { S.logs = S.logs.filter(l => l.id !== b.dataset.del); persist(); refresh(); }));
+}
+function safety() {
+  const c = child(), m = ageMonths(c, iso(new Date())), SS = D.standards || {};
+  const fits = s => { if (/all/i.test(s)) return true; const r = String(s).match(/(\d+)\s*-\s*(\d+)/); return !r || (m >= +r[1] * 12 && m <= +r[2] * 12 + 11); };
+  openPage('Safety', () => `<div class="list">${D.safety.filter(g => fits(g.ages)).map(g => fold(`${ico('shield', 'var(--coral)', 22)} ${esc(g.area)}`, `<p>${esc(g.text)}</p>`)).join('')}</div>
+    ${fold('Who to talk to', ul(SS.professional_guidance))}${fold('What LittleVerse never does', ul(SS.never))}`);
+}
+function dataPage() {
+  openPage('Backup and sources', () => `<p>Everything stays on this device${store.isPersistent() ? '' : '. This browser is not saving right now'}.</p>
+    <div class="row"><button id="bk">Copy backup</button></div><textarea id="rs" placeholder="Paste a backup here to restore"></textarea><div class="row"><button id="rb">Restore</button></div><p id="rmsg" class="meta"></p>
+    ${fold('Sources', `<div class="list">${D.references.map(r => `<p>${esc(r.publisher)}: ${esc(r.title)} (${esc(r.date)}) ${/^https:\/\//.test(r.url || '') ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">Open</a>` : ''}</p>`).join('')}</div>`)}`,
+  () => { $('#bk').onclick = () => navigator.clipboard?.writeText(JSON.stringify(S)).then(() => toast('Backup copied'), () => toast("Copying isn't allowed here"));
+    $('#rb').onclick = () => { try { const o = JSON.parse($('#rs').value); if (!Array.isArray(o.children)) throw 0; store.replaceAll(o); S = store.load(); toast('Restored'); refresh(); } catch { $('#rmsg').textContent = "That doesn't look like a LittleVerse backup."; } }; });
+}
+
+// ---------- Sheet ----------
+function sheet(html, after) {
+  const s = document.createElement('div'); s.className = 'sheet'; s.innerHTML = `<div role="dialog" aria-modal="true"><button class="x icon-btn" data-close aria-label="Close">✕</button>${html}</div>`;
+  const close = () => { s.remove(); document.removeEventListener('keydown', k); };
+  const k = e => e.key === 'Escape' && close();
+  s.addEventListener('click', e => { if (e.target === s || e.target.closest('[data-close]')) close(); });
+  document.addEventListener('keydown', k); document.body.append(s);
+  after?.(s, close); return close;
 }
 
 function go(v) { if (location.hash !== '#' + v) location.hash = v; else { view = v; render(); } }
-function route() { const h = location.hash.slice(1); view = VIEWS.some(([id]) => id === h) ? h : 'today'; render(); }
+function route() { const h = location.hash.slice(1); view = TABS.some(([id]) => id === h) ? h : 'today'; $('#page')?.remove(); page = null; render(); window.scrollTo?.({ top: 0 }); }
 
 async function start() {
-  $('#main').innerHTML = '<div class="wrap empty"><p>Loading the curriculum…</p></div>';
+  $('#main').innerHTML = `<div class="wrap empty">${PLANET}<p>Loading…</p></div>`;
   D = await loadData(); S = store.load();
+  for (const c of S.children) c.diet ||= 'e';
   const hot = window.claude?.hot;
-  hot?.snapshot?.(() => ({ view, date, growTab, pathCat }));
-  const boot = d => { if (d?.date) ({ date, growTab, pathCat } = { date: d.date, growTab: d.growTab || 'age', pathCat: d.pathCat || null }); route(); };
+  hot?.snapshot?.(() => ({ view, date }));
+  const boot = d => { if (d?.date) date = d.date; route(); };
   addEventListener('hashchange', route);
   hot?.ready ? hot.ready(boot) : boot(hot?.data);
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol === 'https:' && !location.hostname.endsWith('claude.ai')) navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 start();
 }

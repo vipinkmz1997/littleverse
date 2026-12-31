@@ -3,7 +3,7 @@
 
 const FILES = ['stages', 'categories', 'objectives', 'learning_paths', 'references', 'activities', 'books', 'reading_goals',
   'daily_plans', 'weekly_plans', 'planning_rules', 'personalization_rules', 'talent_discovery', 'sel_modules', 'curiosity_paths',
-  'safety_guidelines', 'safety_standards', 'book_guide'];
+  'safety_guidelines', 'safety_standards', 'book_guide', 'food_plans'];
 
 async function getJSON(name) {
   try {
@@ -96,7 +96,7 @@ export async function loadData() {
     objectives: raw.objectives || [],
     paths: raw.learning_paths || [],
     references: raw.references || [],
-    books: raw.books || [], bookGuide: raw.book_guide || {},
+    books: raw.books || [], bookGuide: raw.book_guide || {}, food: raw.food_plans || null,
     readingGoals: byStage(raw.reading_goals),
     daily: byStage(raw.daily_plans), weekly: byStage(raw.weekly_plans),
     planning: raw.planning_rules || null, rules: raw.personalization_rules || null,

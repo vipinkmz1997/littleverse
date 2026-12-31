@@ -1,0 +1,576 @@
+{
+ "plate": [
+  {
+   "part": "Vegetables and fruit",
+   "share": 50
+  },
+  {
+   "part": "Whole grains",
+   "share": 25
+  },
+  {
+   "part": "Dal, beans, paneer, egg, fish or meat",
+   "share": 25
+  }
+ ],
+ "plate_note": "Plus milk or curd, and water.",
+ "care_note": "For allergies, medical conditions or special diets, follow your doctor or dietitian.",
+ "sources": [
+  "REF-ICMR-NIN-DGI-2024",
+  "REF-WHO-SUGAR-2015",
+  "REF-AAP-CHOKING",
+  "REF-CDC-CHOKING"
+ ],
+ "plans": [
+  {
+   "id": "toddler",
+   "stages": [
+    "S1"
+   ],
+   "title": "Ages 1–2",
+   "texture": "Soft, mashed or finely chopped family food. Let them feed themselves.",
+   "meals": [
+    {
+     "id": "breakfast",
+     "name": "Breakfast",
+     "time": "8 am",
+     "options": [
+      {
+       "name": "Ragi porridge with mashed banana",
+       "diet": "v"
+      },
+      {
+       "name": "Soft idli with dal",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable suji upma, soft",
+       "diet": "v"
+      },
+      {
+       "name": "Mashed boiled egg with soft roti pieces",
+       "diet": "e"
+      },
+      {
+       "name": "Vegetable dalia, soft",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "snack1",
+     "name": "Morning snack",
+     "time": "10:30 am",
+     "options": [
+      {
+       "name": "Soft fruit pieces: banana, papaya or chikoo",
+       "diet": "v"
+      },
+      {
+       "name": "Plain curd",
+       "diet": "v"
+      },
+      {
+       "name": "Steamed sweet potato",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "lunch",
+     "name": "Lunch",
+     "time": "12:30 pm",
+     "options": [
+      {
+       "name": "Soft vegetable khichdi with a little ghee",
+       "diet": "v"
+      },
+      {
+       "name": "Rice, mashed dal and soft vegetables",
+       "diet": "v"
+      },
+      {
+       "name": "Soft roti dipped in dal, with paneer bits",
+       "diet": "v"
+      },
+      {
+       "name": "Rice with soft boneless fish",
+       "diet": "n"
+      },
+      {
+       "name": "Rice with soft minced chicken",
+       "diet": "n"
+      }
+     ]
+    },
+    {
+     "id": "snack2",
+     "name": "Evening snack",
+     "time": "4 pm",
+     "options": [
+      {
+       "name": "Milk or curd with fruit",
+       "diet": "v"
+      },
+      {
+       "name": "Soft vegetable cheela",
+       "diet": "v"
+      },
+      {
+       "name": "Mashed potato and peas",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "dinner",
+     "name": "Dinner",
+     "time": "7 pm",
+     "options": [
+      {
+       "name": "Moong dal khichdi",
+       "diet": "v"
+      },
+      {
+       "name": "Soft roti with dal and vegetable",
+       "diet": "v"
+      },
+      {
+       "name": "Soft vegetable pulao",
+       "diet": "v"
+      },
+      {
+       "name": "Egg curry with soft rice",
+       "diet": "e"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    "Offer water through the day.",
+    "Milk or curd twice a day is a good habit.",
+    "No added sugar or salt in food or drinks under age 2.",
+    "Choking risks: cut grapes lengthwise; no whole nuts, popcorn or hard pieces.",
+    "No tea, coffee, juice packs or fizzy drinks."
+   ]
+  },
+  {
+   "id": "preschool",
+   "stages": [
+    "S2"
+   ],
+   "title": "Ages 3–5",
+   "texture": "Family food in small pieces. Let them serve and choose a little.",
+   "meals": [
+    {
+     "id": "breakfast",
+     "name": "Breakfast",
+     "time": "8 am",
+     "options": [
+      {
+       "name": "Vegetable poha with crushed peanuts",
+       "diet": "v"
+      },
+      {
+       "name": "Idli or dosa with sambar",
+       "diet": "v"
+      },
+      {
+       "name": "Besan cheela with chutney",
+       "diet": "v"
+      },
+      {
+       "name": "Egg bhurji with roti",
+       "diet": "e"
+      },
+      {
+       "name": "Ragi or oats porridge with fruit",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "snack1",
+     "name": "Morning snack",
+     "time": "10:30 am",
+     "options": [
+      {
+       "name": "Seasonal fruit",
+       "diet": "v"
+      },
+      {
+       "name": "Soft sprouts chaat",
+       "diet": "v"
+      },
+      {
+       "name": "Buttermilk with roasted makhana",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "lunch",
+     "name": "Lunch",
+     "time": "12:30 pm",
+     "options": [
+      {
+       "name": "Rice, dal, vegetable sabzi and curd",
+       "diet": "v"
+      },
+      {
+       "name": "Roti, rajma or chole, and cucumber",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable pulao with raita",
+       "diet": "v"
+      },
+      {
+       "name": "Fish curry with rice",
+       "diet": "n"
+      },
+      {
+       "name": "Chicken curry with roti",
+       "diet": "n"
+      }
+     ]
+    },
+    {
+     "id": "snack2",
+     "name": "Evening snack",
+     "time": "4 pm",
+     "options": [
+      {
+       "name": "Milk with a banana",
+       "diet": "v"
+      },
+      {
+       "name": "Sweet corn chaat",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable sandwich",
+       "diet": "v"
+      },
+      {
+       "name": "Date and ground-nut laddoo, homemade",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "dinner",
+     "name": "Dinner",
+     "time": "7 pm",
+     "options": [
+      {
+       "name": "Vegetable khichdi",
+       "diet": "v"
+      },
+      {
+       "name": "Roti, paneer sabzi and dal",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable uttapam with sambar",
+       "diet": "v"
+      },
+      {
+       "name": "Egg curry with rice",
+       "diet": "e"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    "Fill half the plate with vegetables and fruit.",
+    "Water is the best drink.",
+    "Keep sweets and packaged snacks occasional.",
+    "Whole nuts and whole grapes are still choking risks under 5.",
+    "Eat together when you can."
+   ]
+  },
+  {
+   "id": "school",
+   "stages": [
+    "S3",
+    "S4"
+   ],
+   "title": "Ages 6–12",
+   "texture": "Full family meals, plus a packed tiffin on school days.",
+   "meals": [
+    {
+     "id": "breakfast",
+     "name": "Breakfast",
+     "time": "7:30 am",
+     "options": [
+      {
+       "name": "Vegetable or paneer paratha with curd",
+       "diet": "v"
+      },
+      {
+       "name": "Idli or dosa with sambar",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable poha or upma with peanuts",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable omelette with toast",
+       "diet": "e"
+      },
+      {
+       "name": "Ragi or oats porridge with nuts and fruit",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "snack1",
+     "name": "School tiffin",
+     "time": "10:30 am",
+     "options": [
+      {
+       "name": "Fruit and roasted chana",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable sandwich",
+       "diet": "v"
+      },
+      {
+       "name": "Mini idlis",
+       "diet": "v"
+      },
+      {
+       "name": "Paneer and vegetable roll",
+       "diet": "v"
+      },
+      {
+       "name": "Boiled egg and fruit",
+       "diet": "e"
+      }
+     ]
+    },
+    {
+     "id": "lunch",
+     "name": "Lunch",
+     "time": "1 pm",
+     "options": [
+      {
+       "name": "Roti, dal, sabzi, salad and curd",
+       "diet": "v"
+      },
+      {
+       "name": "Rice, sambar, vegetable poriyal and curd",
+       "diet": "v"
+      },
+      {
+       "name": "Rajma or chole with rice and salad",
+       "diet": "v"
+      },
+      {
+       "name": "Fish or chicken with rice and vegetables",
+       "diet": "n"
+      }
+     ]
+    },
+    {
+     "id": "snack2",
+     "name": "After school",
+     "time": "4:30 pm",
+     "options": [
+      {
+       "name": "Milk or lassi with fruit",
+       "diet": "v"
+      },
+      {
+       "name": "Corn or chana chaat",
+       "diet": "v"
+      },
+      {
+       "name": "Roasted makhana and peanuts",
+       "diet": "v"
+      },
+      {
+       "name": "Homemade dhokla",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "dinner",
+     "name": "Dinner",
+     "time": "7:30 pm",
+     "options": [
+      {
+       "name": "Roti with dal and sabzi",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable khichdi with raita",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable pulao with raita",
+       "diet": "v"
+      },
+      {
+       "name": "Egg curry with roti",
+       "diet": "e"
+      },
+      {
+       "name": "Chicken curry with roti",
+       "diet": "n"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    "Eat breakfast before school.",
+    "Send a water bottle every day.",
+    "Keep chips, sweets and sugary drinks occasional.",
+    "Active days need a bigger snack.",
+    "Let them help pack their tiffin."
+   ]
+  },
+  {
+   "id": "teen",
+   "stages": [
+    "S5",
+    "S6"
+   ],
+   "title": "Ages 13–18",
+   "texture": "Growing bodies need more food. Teens can plan and cook some meals.",
+   "meals": [
+    {
+     "id": "breakfast",
+     "name": "Breakfast",
+     "time": "7:30 am",
+     "options": [
+      {
+       "name": "Stuffed paratha with curd",
+       "diet": "v"
+      },
+      {
+       "name": "Moong dal cheela with chutney",
+       "diet": "v"
+      },
+      {
+       "name": "Eggs with whole-wheat toast",
+       "diet": "e"
+      },
+      {
+       "name": "Oats or dalia with milk, nuts and fruit",
+       "diet": "v"
+      },
+      {
+       "name": "Idli or dosa with sambar",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "snack1",
+     "name": "Mid-morning",
+     "time": "11 am",
+     "options": [
+      {
+       "name": "Fruit and a handful of nuts",
+       "diet": "v"
+      },
+      {
+       "name": "Sprouts chaat",
+       "diet": "v"
+      },
+      {
+       "name": "Paneer sandwich",
+       "diet": "v"
+      },
+      {
+       "name": "Boiled eggs",
+       "diet": "e"
+      }
+     ]
+    },
+    {
+     "id": "lunch",
+     "name": "Lunch",
+     "time": "1:30 pm",
+     "options": [
+      {
+       "name": "Roti, dal, sabzi, salad and curd",
+       "diet": "v"
+      },
+      {
+       "name": "Rice with rajma or chole and salad",
+       "diet": "v"
+      },
+      {
+       "name": "Rice, sambar, vegetables and curd",
+       "diet": "v"
+      },
+      {
+       "name": "Fish or chicken curry with rice",
+       "diet": "n"
+      }
+     ]
+    },
+    {
+     "id": "snack2",
+     "name": "Evening snack",
+     "time": "5 pm",
+     "options": [
+      {
+       "name": "Lassi or buttermilk",
+       "diet": "v"
+      },
+      {
+       "name": "Roasted chana and makhana",
+       "diet": "v"
+      },
+      {
+       "name": "Fruit chaat",
+       "diet": "v"
+      },
+      {
+       "name": "Peanut butter sandwich",
+       "diet": "v"
+      }
+     ]
+    },
+    {
+     "id": "dinner",
+     "name": "Dinner",
+     "time": "8 pm",
+     "options": [
+      {
+       "name": "Roti with paneer or soya sabzi and dal",
+       "diet": "v"
+      },
+      {
+       "name": "Vegetable pulao with raita",
+       "diet": "v"
+      },
+      {
+       "name": "Khichdi with vegetables",
+       "diet": "v"
+      },
+      {
+       "name": "Egg or chicken with roti and vegetables",
+       "diet": "n"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    "Dairy, green leafy vegetables and pulses help growing bones and blood.",
+    "Don't skip breakfast, even on exam days.",
+    "Skip energy drinks and keep caffeine low.",
+    "Talk about strength and energy, not weight.",
+    "If meals are often skipped or there is worry about weight, talk to a doctor."
+   ]
+  }
+ ]
+}
