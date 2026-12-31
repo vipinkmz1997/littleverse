@@ -4,7 +4,8 @@ import { PLAY, TEEN, iso, parseISO, ageMonths, devMonths, ageText, stageFor, bui
 
 {
 const $ = s => document.querySelector(s);
-const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const tidy = v => String(v ?? '').replace(/\s*\((?:REF-[A-Z0-9-]+(?:,\s*)?)+\)/g, m => { const ids = m.match(/REF-[A-Z0-9-]+/g) || []; const pubs = [...new Set(ids.map(i => (D?.ref?.[i]?.publisher || '').replace(/\s*\(.*\)/, '')).filter(Boolean))]; return pubs.length ? ` (${pubs.join(', ')})` : ''; }).replace(/\s*\((LV-[A-Z0-9-]+)\)/g, (m, id) => D?.act?.[id] ? ` (see “${D.act[id].name}”)` : '');
+const esc = v => tidy(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const VIEWS = [['today', 'Today'], ['week', 'Week'], ['library', 'Activities'], ['growth', 'Growth'], ['interests', 'Interests'], ['books', 'Books'], ['more', 'More']];
 let bookSkip = 0, D, S, view = 'today', date = iso(new Date()), lib = { q: '', fits: true, cat: '', setting: '', grouping: '', dur: '', diff: '', sup: '' }, growTab = 'age', pathCat = null;
 
@@ -56,7 +57,7 @@ function welcome() {
   <p>It works offline, needs no account, and keeps everything on this device.</p>
   <button class="primary" id="start">Add your child</button></div>${PLANET}</div></div>
   <div class="wrap"><section class="grid">${[
-    ['Short, balanced days', 'Ten to forty-five minutes of guided time a day, depending on age, so childhood never turns into a classroom.'],
+    ['Short, balanced days', 'A small, flexible plan each day, sized for their age, with free play, sleep and family time protected first.'],
     ['Adapts to your child', 'Plans follow their age, interests and your feedback. Activities get easier or harder as you tell us how they went.'],
     ['Safety first', 'Every activity shows how much supervision it needs. Milestones are ranges, not deadlines, and nothing here diagnoses or labels a child.'],
   ].map(([t, p]) => `<div class="card"><h3>${t}</h3><p>${p}</p></div>`).join('')}</section></div>`;
@@ -405,7 +406,7 @@ function books() {
   const reasonFor = b => {
     const hit = guide(b).themes.filter(t => likes.has(t) && t !== 'reading_literature');
     if (hit.length) return `It connects to ${c.name}'s interest in ${hit.map(catName).map(x => x.toLowerCase()).slice(0, 2).join(' and ')}.`;
-    if (goals?.reading) return `It fits what reading looks like at ${st.ages}: ${goals.reading.charAt(0).toLowerCase() + goals.reading.slice(1)}`;
+    if (rd) return `It's a good fit for ages ${st.ages}, the stage of ${rd.focus.toLowerCase()}.`;
     return `It is a well-loved choice for ages ${st.ages}.`;
   };
   const score = b => guide(b).themes.filter(t => likes.has(t) && t !== 'reading_literature').length * 2 + (((parseInt(b.id.replace(/\D/g, ''), 10) || 0) * 7 + wk) % 5) / 5;

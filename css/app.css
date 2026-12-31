@@ -21,13 +21,13 @@ header.top{background:var(--sky);color:#fff}
 .brand svg{width:34px;height:34px}
 header select{background:var(--sky2);color:#fff;border-color:transparent;width:auto;max-width:60vw}
 nav.tabs{background:var(--sky);position:sticky;top:0;z-index:5}
-nav.tabs .in{max-width:1240px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:0 12px 8px}
+nav.tabs .in{max-width:1240px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:0 12px 8px;scrollbar-width:none}nav.tabs .in::-webkit-scrollbar{display:none}
 nav.tabs a{flex:none;color:#dfe4ff;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:12px}
 nav.tabs a[aria-current]{background:var(--sun);color:#18203f}
 .hero{background:var(--sky);color:#fff;padding:8px 0 28px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
 .hero svg{width:100%;max-height:260px}.hero p{color:#dfe4ff}
-@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:150px;order:-1}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:110px;order:-1}}
 .wrap{max-width:1240px;margin:auto;padding:0 16px}
 main .wrap{padding-top:20px;padding-bottom:80px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}

@@ -41,9 +41,15 @@ export function normActivity(a, stages) {
   let dMin = 10, dMax = 15, dNote = '', hours = false;
   if (dur && typeof dur === 'object') { dMin = num(dur.min) ?? 10; dMax = num(dur.max) ?? dMin; dNote = String(dur.note || '').trim(); }
   else if (num(dur) != null) { dMin = dMax = num(dur); }
-  if (/\bhours?\b/i.test(dNote)) { hours = true; dNote = dNote.replace(/^hours?\s*/i, ''); }
+  if (/\bhours?\b/i.test(dNote)) hours = true;
   if (dMax < dMin) dMax = dMin;
-  const durText = (dMin === dMax ? `${dMin}` : `${dMin}–${dMax}`) + (hours ? ' hours' : ' min') + (dNote ? ' ' + dNote : '');
+  const range = dMin === dMax ? `${dMin}` : `${dMin}–${dMax}`;
+  let durText;
+  if (hours) durText = /^\d/.test(dNote) ? dNote.replace(/(\d)\s*-\s*(\d)/, '$1–$2') : `${range} hours ${dNote}`;
+  else if (/^\d[\d\s-]*(weeks?|days?|months?)\b/i.test(dNote)) durText = dNote.replace(/(\d)\s*-\s*(\d)/, '$1–$2');
+  else if (/^\d/.test(dNote)) durText = dNote.replace(/^(\d+(?:\s*-\s*\d+)?)/, m => m.replace(/\s*-\s*/, '–') + ' min');
+  else durText = `${range} min${dNote ? ' · ' + dNote : ''}`;
+  const project = hours || /several|ongoing/i.test(dNote) || /^\d[\d\s-]*(weeks?|days?|months?)\b/i.test(dNote);
   const diff = pick(a, 'difficulty');
   const dl = typeof diff === 'object' ? num(diff.level) : num(diff) ?? ({ easy: 1, moderate: 2, medium: 2, challenging: 3, hard: 3 }[String(diff).toLowerCase()]);
   const sup = pick(a, 'supervision');
@@ -62,7 +68,7 @@ export function normActivity(a, stages) {
     why: pick(a, 'why_it_matters', 'why') || '',
     steps: arr(pick(a, 'instructions', 'steps')),
     materials: arr(pick(a, 'materials', 'materials_required')).filter(m => !/^none$/i.test(m)),
-    dMin: hours ? dMin * 60 : dMin, dMax: hours ? dMax * 60 : dMax, durText, project: hours || /week|month/i.test(dNote), diff: dl || 1, diffLabel: (typeof diff === 'object' && diff.label) || ['', 'Easy', 'Moderate', 'Challenging'][dl || 1],
+    dMin: hours ? dMin * 60 : dMin, dMax: hours ? dMax * 60 : dMax, durText, project, diff: dl || 1, diffLabel: (typeof diff === 'object' && diff.label) || ['', 'Easy', 'Moderate', 'Challenging'][dl || 1],
     benefits: arr(pick(a, 'expected_benefits', 'benefits')).join ? arr(pick(a, 'expected_benefits', 'benefits')) : [],
     safety: pick(a, 'safety', 'safety_considerations') || '',
     sup: supLevel, supRank: supInfo.rank, supLabel: (typeof sup === 'object' && sup.description) || supInfo.label,
