@@ -47,6 +47,7 @@ const P = {
   plate: '<circle cx="24" cy="26" r="17" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M24 26V9a17 17 0 0 1 17 17z"/><circle cx="17" cy="31" r="5"/>',
 };
 const ico = (k, color = 'currentColor', size = 24, cls = '') => `<svg class="ico ${cls}" width="${size}" height="${size}" viewBox="0 0 48 48" fill="${color}" style="color:${color}" aria-hidden="true">${P[k] || P.star}</svg>`;
+const FOODCOL = { roti: '#d9a066', idli: '#c9a13b', egg: '#f2a93b', fruit: '#ef7d3c', cup: '#6aa6e8', sandwich: '#d9a066', plate: '#3aa877', food: '#f2a93b' };
 const foodIcon = n => /egg|omelette|bhurji/i.test(n) ? 'egg' : /idli|dosa|uttapam|dhokla/i.test(n) ? 'idli' : /roti|paratha|cheela|chapati/i.test(n) ? 'roti' : /fruit|banana|papaya|chikoo/i.test(n) ? 'fruit' : /milk|curd|lassi|buttermilk/i.test(n) ? 'cup' : /sandwich|toast|roll/i.test(n) ? 'sandwich' : /rice|pulao|dal|rajma|chole|sambar/i.test(n) ? 'plate' : 'food';
 const avatar = (c, size = 40) => { const hue = [...(c?.name || '?')].reduce((h, ch) => h + ch.charCodeAt(0), 0) % 360; return `<span class="avatar" style="width:${size}px;height:${size}px;background:hsl(${hue} 70% 62%);font-size:${size * 0.45}px">${esc((c?.name || '?').trim()[0]?.toUpperCase())}</span>`; };
 const PLANET = `<svg class="planet" viewBox="0 0 320 220" role="img" aria-label="A small planet with a tree and a house">
@@ -94,7 +95,7 @@ function onboard(edit) {
   let step = 0;
   const steps = [
     () => `<h2>What's your child's name?</h2><input id="cn" value="${esc(k.name)}" placeholder="Name or nickname" autocomplete="off">`,
-    () => `<h2>When was ${esc(k.name || 'your child')} born?</h2><input id="cb" type="month" value="${esc(k.birth ? k.birth.slice(0, 7) : '')}" max="${iso(new Date()).slice(0, 7)}"><label for="cp" class="small">Born early? Weeks early (optional)</label><input id="cp" type="number" min="0" max="16" inputmode="numeric" value="${k.pretermWeeks || ''}" placeholder="0">`,
+    () => `<h2>When was ${esc(k.name || 'your child')} born?</h2><input id="cb" type="month" aria-label="Month and year of birth" value="${esc(k.birth ? k.birth.slice(0, 7) : '')}" max="${iso(new Date()).slice(0, 7)}"><label for="cp" class="small">Born early? Weeks early (optional)</label><input id="cp" type="number" min="0" max="16" inputmode="numeric" value="${k.pretermWeeks || ''}" placeholder="0">`,
     () => `<h2>What does ${esc(k.name)} enjoy?</h2><p class="meta">Pick any. You can change this later.</p><div class="pick">${SLOTS.map(s => `<button class="tile" data-slot="${s.id}" aria-pressed="${s.cats.some(c => k.interests.includes(c))}">${ico(s.id, COLOR[s.id], 36)}<span>${s.label}</span></button>`).join('')}</div>`,
     () => `<h2>What does your family eat?</h2><div class="pick">${[['v', 'Vegetarian', 'roti'], ['e', 'Veg + eggs', 'egg'], ['n', 'Everything', 'plate']].map(([v, t, i]) => `<button class="tile" data-diet="${v}" aria-pressed="${k.diet === v}">${ico(i, COLOR.food, 36)}<span>${t}</span></button>`).join('')}</div>`,
   ];
@@ -239,7 +240,7 @@ function food() {
   <div class="wrap">
     <div class="timeline">${fp.meals.map(m => { const { opt, opts } = mealPick(c, m, date); const done = rec[m.id]?.eaten; return `<div class="meal ${done ? 'done' : ''}">
       <span class="time">${esc(m.time)}</span><span class="dot"></span>
-      <div class="mcard">${ico(foodIcon(opt.name), COLOR.food, 44)}<div class="grow"><p class="eyebrow">${esc(m.name)}</p><b>${esc(opt.name)}</b>${opt.diet !== 'v' ? ` <span class="tag ${opt.diet}">${opt.diet === 'e' ? 'Egg' : 'Non-veg'}</span>` : ''}</div>
+      <div class="mcard">${ico(foodIcon(opt.name), FOODCOL[foodIcon(opt.name)], 44)}<div class="grow"><p class="eyebrow">${esc(m.name)}</p><b>${esc(opt.name)}</b>${opt.diet !== 'v' ? ` <span class="tag ${opt.diet}">${opt.diet === 'e' ? 'Egg' : 'Non-veg'}</span>` : ''}</div>
       <div class="mbtns"><button class="icon-btn ${done ? 'on' : ''}" data-eat="${m.id}" aria-label="${done ? 'Eaten' : 'Mark as eaten'}">${ico('check', done ? '#fff' : 'var(--muted)', 20)}</button>${opts.length > 1 ? `<button class="icon-btn" data-next="${m.id}" aria-label="Show another idea">↻</button>` : ''}</div></div></div>`; }).join('')}</div>
     <p class="meta center">Tap ↻ for another idea, ✓ when eaten.</p>
     <section><h2>A balanced plate</h2><div class="plate-wrap">${plateSVG(F.plate)}<ul class="legend">${F.plate.map((p, i) => `<li><i style="background:${['#3aa877', '#f2a93b', '#ff7a66'][i]}"></i>${esc(p.part)}</li>`).join('')}<li><i style="background:#9ec9ff"></i>${esc(F.plate_note)}</li></ul></div></section>
@@ -293,7 +294,7 @@ function exploreView() {
 }
 function bookCover(b, size = 'm') {
   const h = [...b.title].reduce((x, ch) => x + ch.charCodeAt(0), 0) % 360;
-  return `<span class="cover ${size}" style="background:hsl(${h} 55% 52%)"><span>${esc(b.title.split(/[,:(]/)[0])}</span></span>`;
+  return `<span class="cover ${size}" style="background:hsl(${h} 50% 40%)"><span>${esc(b.title.split(/[,:(]/)[0])}</span></span>`;
 }
 function booksBody(c, st) {
   if (!st) return '';
