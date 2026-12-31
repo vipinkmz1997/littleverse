@@ -1,0 +1,518 @@
+{
+ "BK-001": {
+  "good": "Each flap hides an animal, so your toddler gets to predict, lift and name. The repeated line soon becomes theirs to say.",
+  "tip": "Pause before each flap and let them guess the animal and make its sound.",
+  "themes": [
+   "reading_literature",
+   "language_communication",
+   "nature_environment"
+  ]
+ },
+ "BK-002": {
+  "good": "The rhythm and repeated question make it one of the first books toddlers can 'read' back to you. Bold colours and animals give lots to point at.",
+  "tip": "Stop before the next animal and let them fill in the name or colour.",
+  "themes": [
+   "reading_literature",
+   "language_communication",
+   "creativity_art"
+  ]
+ },
+ "BK-003": {
+  "good": "Its slow, quiet rhythm signals that the day is ending, which makes it a calming part of a bedtime routine.",
+  "tip": "Read it in the same place each night and say goodnight to things in your own room afterwards.",
+  "themes": [
+   "reading_literature",
+   "sleep_routines"
+  ]
+ },
+ "BK-004": {
+  "good": "A simple hide-and-seek story that matches what toddlers are learning: things still exist when hidden.",
+  "tip": "Let them lift every flap, then play hide-and-seek with a soft toy.",
+  "themes": [
+   "reading_literature",
+   "cognitive",
+   "language_communication"
+  ]
+ },
+ "BK-005": {
+  "good": "Counting, days of the week, food and a big change at the end, all in a story toddlers love to repeat.",
+  "tip": "Count the fruit together and poke a finger through the holes.",
+  "themes": [
+   "reading_literature",
+   "mathematics",
+   "science",
+   "nutrition"
+  ]
+ },
+ "BK-006": {
+  "good": "Free stories in many Indian languages, so your child hears books in the language of home as well as English.",
+  "tip": "Print a few short stories and read them in your home language.",
+  "themes": [
+   "reading_literature",
+   "language_communication",
+   "culture_heritage"
+  ]
+ },
+ "BK-007": {
+  "good": "A clever mouse outwits bigger animals with words alone. The rhyme and repetition make it easy to join in and retell.",
+  "tip": "After a few readings, let them tell the next line before you turn the page.",
+  "themes": [
+   "reading_literature",
+   "language_communication",
+   "critical_thinking"
+  ]
+ },
+ "BK-008": {
+  "good": "Shows a child's anger and imagination without judging, and ends with being loved and welcomed home.",
+  "tip": "Ask: what makes you feel wild, and what helps you calm down?",
+  "themes": [
+   "reading_literature",
+   "emotional_intelligence",
+   "creativity_art"
+  ]
+ },
+ "BK-009": {
+  "good": "A funny Indian elephant story full of sound words children love to shout, available in several Indian languages.",
+  "tip": "Make the sounds together and read it in your home language too.",
+  "themes": [
+   "reading_literature",
+   "language_communication",
+   "culture_heritage"
+  ]
+ },
+ "BK-010": {
+  "good": "Playful rhymes and striking folk-style art make it a book to look at as much as to read.",
+  "tip": "Look at the art closely and try drawing a tiger in the same style.",
+  "themes": [
+   "reading_literature",
+   "creativity_art",
+   "culture_heritage"
+  ]
+ },
+ "BK-011": {
+  "good": "A spider keeps working while others try to distract her, a gentle story about persistence. Raised pictures invite touching.",
+  "tip": "Trace the web with a finger and make each animal's sound.",
+  "themes": [
+   "reading_literature",
+   "nature_environment",
+   "emotional_intelligence"
+  ]
+ },
+ "BK-012": {
+  "good": "Two hares compare how big their love is, which brings in size words like long, tall and far in a warm story.",
+  "tip": "Stretch your arms and compare 'how much' with your own measures.",
+  "themes": [
+   "reading_literature",
+   "mathematics",
+   "emotional_intelligence"
+  ]
+ },
+ "BK-013": {
+  "good": "Short animal fables that invite children to think about choices and what happens next, from India's own storytelling tradition.",
+  "tip": "Ask what the character should have done, rather than telling them the moral.",
+  "themes": [
+   "reading_literature",
+   "morality_values",
+   "culture_heritage"
+  ]
+ },
+ "BK-014": {
+  "good": "A book that seems to respond when you press, shake and tilt it, so children explore cause and effect with no screen.",
+  "tip": "Let them do every action and guess what will happen next.",
+  "themes": [
+   "reading_literature",
+   "cognitive",
+   "science"
+  ]
+ },
+ "BK-015": {
+  "good": "Each crayon writes a funny letter of complaint, which helps children see that others feel differently about the same thing.",
+  "tip": "Ask which crayon they agree with, then write a letter from a toy together.",
+  "themes": [
+   "reading_literature",
+   "creativity_art",
+   "emotional_intelligence"
+  ]
+ },
+ "BK-016": {
+  "good": "Short, kind stories about two friends, written simply enough for new readers to manage alone.",
+  "tip": "Take turns: you read Frog, they read Toad.",
+  "themes": [
+   "reading_literature",
+   "social_skills"
+  ]
+ },
+ "BK-017": {
+  "good": "Stories told by a grandmother to her grandchildren, mixing Indian tales with warmth and gentle lessons. Good both read aloud and alone.",
+  "tip": "After a story, ask a grandparent to tell one of their own.",
+  "themes": [
+   "reading_literature",
+   "culture_heritage",
+   "morality_values"
+  ]
+ },
+ "BK-018": {
+  "good": "Two children travel to different times and places in each book, so reading stamina grows alongside history and science.",
+  "tip": "Find the place or time on a map or timeline after each book.",
+  "themes": [
+   "reading_literature",
+   "world_knowledge",
+   "general_knowledge"
+  ]
+ },
+ "BK-019": {
+  "good": "Rhyming stories about children who build, test and fail before they succeed, showing that mistakes are part of science and engineering.",
+  "tip": "Build something together and celebrate the first version that doesn't work.",
+  "themes": [
+   "reading_literature",
+   "science",
+   "technology_engineering",
+   "learning_skills"
+  ]
+ },
+ "BK-020": {
+  "good": "A girl gets frustrated when her invention won't come out right, takes a break and tries again, a story about handling frustration and improving a design.",
+  "tip": "Talk about a time they got frustrated making something and what helped.",
+  "themes": [
+   "reading_literature",
+   "technology_engineering",
+   "emotional_intelligence"
+  ]
+ },
+ "BK-021": {
+  "good": "Classic Indian tales where clever thinking solves tricky problems, which children enjoy retelling.",
+  "tip": "Pause before the answer and ask how they would solve it.",
+  "themes": [
+   "reading_literature",
+   "critical_thinking",
+   "culture_heritage"
+  ]
+ },
+ "BK-022": {
+  "good": "Short comics and stories that many Indian children love, a good way into regular reading for children who find books hard to start.",
+  "tip": "Let them choose which stories to read; any reading counts.",
+  "themes": [
+   "reading_literature",
+   "culture_heritage"
+  ]
+ },
+ "BK-023": {
+  "good": "A story plus activities that introduce how computers think, with no screen needed.",
+  "tip": "Do one of the unplugged activities together after reading.",
+  "themes": [
+   "reading_literature",
+   "coding_ai",
+   "critical_thinking"
+  ]
+ },
+ "BK-024": {
+  "good": "Short picture biographies of scientists, artists and leaders, showing that famous people started as curious children.",
+  "tip": "Let them pick people who match their interests.",
+  "themes": [
+   "reading_literature",
+   "general_knowledge",
+   "career_purpose",
+   "world_knowledge"
+  ]
+ },
+ "BK-025": {
+  "good": "A pig, a spider and a girl in a story about friendship, loss and kindness. A gentle first experience of a sad ending, shared with you.",
+  "tip": "Read a chapter a night and talk about the sad parts when they come up.",
+  "themes": [
+   "reading_literature",
+   "emotional_intelligence",
+   "social_skills",
+   "nature_environment"
+  ]
+ },
+ "BK-026": {
+  "good": "A girl who loves books stands up to unfair adults, funny and full of the joy of reading.",
+  "tip": "Ask: was Matilda right to fight back? What would you do?",
+  "themes": [
+   "reading_literature",
+   "morality_values",
+   "leadership_confidence"
+  ]
+ },
+ "BK-027": {
+  "good": "A boy with a facial difference starts school, told from several points of view. Excellent for empathy and kindness.",
+  "tip": "Talk about how each narrator sees the same events differently.",
+  "themes": [
+   "reading_literature",
+   "morality_values",
+   "social_skills",
+   "emotional_intelligence"
+  ]
+ },
+ "BK-028": {
+  "good": "The first of a long series that has turned millions of children into keen readers, with friendship, courage and a world to get lost in.",
+  "tip": "Read the first chapters together, then let them carry on alone.",
+  "themes": [
+   "reading_literature",
+   "creativity_art",
+   "social_skills"
+  ]
+ },
+ "BK-029": {
+  "good": "A short Indian classic about a girl, a prized umbrella and envy in a hill village, quick to read and good to talk about.",
+  "tip": "Ask why people wanted the umbrella and how the ending made them feel.",
+  "themes": [
+   "reading_literature",
+   "morality_values",
+   "culture_heritage"
+  ]
+ },
+ "BK-030": {
+  "good": "School days, mischief and friendship in a small South Indian town, a classic many Indian parents read themselves.",
+  "tip": "Compare Swami's school life with theirs.",
+  "themes": [
+   "reading_literature",
+   "culture_heritage",
+   "social_skills"
+  ]
+ },
+ "BK-031": {
+  "good": "A robot wakes up on a wild island and learns to survive and belong, mixing nature with technology.",
+  "tip": "Talk about what makes the robot 'alive', and look up real island animals.",
+  "themes": [
+   "reading_literature",
+   "nature_environment",
+   "technology_engineering",
+   "coding_ai"
+  ]
+ },
+ "BK-032": {
+  "good": "A bored boy travels through a land of words and numbers, full of puns that make learning feel like play.",
+  "tip": "Collect the jokes and wordplay you both enjoy.",
+  "themes": [
+   "reading_literature",
+   "language_communication",
+   "mathematics",
+   "learning_skills"
+  ]
+ },
+ "BK-033": {
+  "good": "A cleverly plotted story where past and present connect, about unfair punishment, friendship and luck.",
+  "tip": "Keep track of clues together and guess how the stories link.",
+  "themes": [
+   "reading_literature",
+   "critical_thinking",
+   "morality_values"
+  ]
+ },
+ "BK-034": {
+  "good": "Comic adventures across many countries that spark interest in places, maps and travel. Some older albums show outdated views of other cultures, which is worth talking about.",
+  "tip": "Find each place on a map, and discuss any scenes that feel unfair today.",
+  "themes": [
+   "reading_literature",
+   "world_knowledge",
+   "critical_thinking"
+  ]
+ },
+ "BK-035": {
+  "good": "Short true-to-life stories from India about kindness, honesty and everyday choices.",
+  "tip": "Read one story and share a similar moment from your own life.",
+  "themes": [
+   "reading_literature",
+   "morality_values",
+   "culture_heritage"
+  ]
+ },
+ "BK-036": {
+  "good": "A funny, illustrated diary that many reluctant readers finish. Greg isn't always a good friend, which gives you plenty to talk about.",
+  "tip": "Ask: was Greg fair to his friend? Try keeping a funny diary of your own.",
+  "themes": [
+   "reading_literature",
+   "social_skills",
+   "morality_values"
+  ]
+ },
+ "BK-037": {
+  "good": "A teenage girl's real diary written while hiding during the Second World War, honest about growing up, family and fear.",
+  "tip": "Read alongside some background on the war and talk about her hopes.",
+  "themes": [
+   "reading_literature",
+   "world_knowledge",
+   "emotional_intelligence"
+  ]
+ },
+ "BK-038": {
+  "good": "Dr Kalam's own story from a small town to leading India's space and missile work, about hard work, teachers and science.",
+  "tip": "Talk about the people who helped him and who helps them.",
+  "themes": [
+   "reading_literature",
+   "science",
+   "career_purpose",
+   "leadership_confidence"
+  ]
+ },
+ "BK-039": {
+  "good": "A story of a lawyer defending an innocent man, told through his daughter's eyes. A powerful start for talking about justice and prejudice.",
+  "tip": "Discuss what courage means for Atticus and for Scout.",
+  "themes": [
+   "reading_literature",
+   "morality_values",
+   "citizenship_service"
+  ]
+ },
+ "BK-040": {
+  "good": "A classic adventure with rich language, riddles and an unlikely hero who discovers his courage.",
+  "tip": "Try the riddles together before reading the answers.",
+  "themes": [
+   "reading_literature",
+   "creativity_art",
+   "leadership_confidence"
+  ]
+ },
+ "BK-041": {
+  "good": "A short fable about animals taking over a farm, showing how power and propaganda work. Quick to read and rich to discuss.",
+  "tip": "Find a slogan in the book and talk about slogans they see today.",
+  "themes": [
+   "reading_literature",
+   "critical_thinking",
+   "citizenship_service",
+   "digital_media"
+  ]
+ },
+ "BK-042": {
+  "good": "Classic detective stories in which careful observation and logic solve the case.",
+  "tip": "Try to solve each mystery before Feluda does.",
+  "themes": [
+   "reading_literature",
+   "critical_thinking",
+   "culture_heritage"
+  ]
+ },
+ "BK-043": {
+  "good": "Malala's own story of standing up for girls' education, written for younger readers.",
+  "tip": "Talk about something they think is unfair and what they could do.",
+  "themes": [
+   "reading_literature",
+   "citizenship_service",
+   "leadership_confidence",
+   "world_knowledge"
+  ]
+ },
+ "BK-044": {
+  "good": "A girl in wartime Germany steals books and finds strength in words. Moving and memorable, with mature themes, so best from about 14.",
+  "tip": "Read it at the same time and talk about the hardest parts.",
+  "themes": [
+   "reading_literature",
+   "world_knowledge",
+   "emotional_intelligence"
+  ]
+ },
+ "BK-045": {
+  "good": "A teenager in Malawi builds a windmill from scrap to bring power to his village, a true story of engineering and resilience.",
+  "tip": "Look up how wind turbines work and sketch his design.",
+  "themes": [
+   "reading_literature",
+   "technology_engineering",
+   "science",
+   "nature_environment"
+  ]
+ },
+ "BK-046": {
+  "good": "Short stories about ordinary people in a small Indian town, easy to dip into and full of character.",
+  "tip": "Read one story each and swap favourites.",
+  "themes": [
+   "reading_literature",
+   "culture_heritage"
+  ]
+ },
+ "BK-047": {
+  "good": "Uses data to show how the world has changed and why our instincts often get it wrong.",
+  "tip": "Try the book's quiz questions together before reading the answers.",
+  "themes": [
+   "reading_literature",
+   "critical_thinking",
+   "world_knowledge",
+   "mathematics"
+  ]
+ },
+ "BK-048": {
+  "good": "A mystery novel that is also a tour of the history of philosophy, good for teens who ask big questions.",
+  "tip": "Pick one big question from the book and debate it over dinner.",
+  "themes": [
+   "reading_literature",
+   "critical_thinking",
+   "morality_values"
+  ]
+ },
+ "BK-049": {
+  "good": "A classic about a society that watches everyone and controls the truth, more relevant than ever in a digital age.",
+  "tip": "Talk about privacy, surveillance and how they decide what's true online.",
+  "themes": [
+   "reading_literature",
+   "critical_thinking",
+   "digital_media",
+   "citizenship_service"
+  ]
+ },
+ "BK-050": {
+  "good": "Gandhi's own account of his life and mistakes, an example of honest self-examination and a window into India's history.",
+  "tip": "Discuss a value he struggled with that they also find hard.",
+  "themes": [
+   "reading_literature",
+   "morality_values",
+   "world_knowledge"
+  ]
+ },
+ "BK-051": {
+  "good": "A funny, readable tour of science, from the universe to atoms, told through the people who made the discoveries.",
+  "tip": "Pick a chapter that matches their interest and read it first.",
+  "themes": [
+   "reading_literature",
+   "science",
+   "astronomy",
+   "general_knowledge"
+  ]
+ },
+ "BK-052": {
+  "good": "Short chapters on how people actually behave with money, useful for building saving and long-term thinking before first earnings.",
+  "tip": "Talk about one chapter and connect it to a real choice they face.",
+  "themes": [
+   "reading_literature",
+   "financial_literacy",
+   "career_purpose"
+  ]
+ },
+ "BK-053": {
+  "good": "Mandela's long story of struggle, prison and leadership, showing patience and principle over many years.",
+  "tip": "Read sections over time and talk about forgiveness and leadership.",
+  "themes": [
+   "reading_literature",
+   "leadership_confidence",
+   "citizenship_service",
+   "world_knowledge"
+  ]
+ },
+ "BK-054": {
+  "good": "Nehru's view of India's long history, written in prison. Dense but rewarding, and good for discussing whose perspective history is told from.",
+  "tip": "Read selected chapters and compare them with a modern history source.",
+  "themes": [
+   "reading_literature",
+   "world_knowledge",
+   "culture_heritage",
+   "critical_thinking"
+  ]
+ },
+ "BK-055": {
+  "good": "Funny stories from a Nobel-winning physicist who was endlessly curious, showing that science can be playful.",
+  "tip": "Share a story you both enjoyed and try one of his puzzles.",
+  "themes": [
+   "reading_literature",
+   "science",
+   "general_knowledge"
+  ]
+ },
+ "BK-056": {
+  "good": "A classic African novel about a proud man and his community changing under colonial rule, a perspective rarely taught.",
+  "tip": "Compare it with what they know about colonial India.",
+  "themes": [
+   "reading_literature",
+   "world_knowledge",
+   "culture_heritage"
+  ]
+ }
+}

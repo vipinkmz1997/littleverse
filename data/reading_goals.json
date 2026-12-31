@@ -1,0 +1,121 @@
+[
+  {
+    "stage_id": "S1",
+    "reading": "Enjoy books every day; point to pictures; turn board-book pages; ask for favourite books again and again.",
+    "comprehension": "Recognise familiar objects and people in pictures; anticipate a repeated line.",
+    "vocabulary": "Understand hundreds of words and say first words to short phrases.",
+    "storytelling": "Listen to very short stories about their own day.",
+    "writing": "Scribble with chunky crayons.",
+    "speaking": "Use gestures, sounds and words to share interest.",
+    "listening": "Turn to name; follow simple one-step directions.",
+    "conversation": "Take turns with sounds and words (serve and return).",
+    "book_types": [
+      "board books",
+      "touch-and-feel books",
+      "lift-the-flap books",
+      "photo books of family",
+      "songs and rhyme books"
+    ]
+  },
+  {
+    "stage_id": "S2",
+    "reading": "Know how books work; pretend-read familiar books; recognise some letters, especially in their name; hear rhymes and first sounds.",
+    "comprehension": "Retell a familiar story; predict what happens next; talk about characters' feelings.",
+    "vocabulary": "Learn several new words a week through dialogic reading and talk.",
+    "storytelling": "Tell stories with a beginning and end using puppets and pictures.",
+    "writing": "Draw and 'write' with marks and some letters; dictate stories to an adult.",
+    "speaking": "Show-and-tell to family; sing and recite rhymes.",
+    "listening": "Listen to a story for 10-15 minutes; follow two-step directions.",
+    "conversation": "Hold conversations of three or more turns; ask why questions.",
+    "book_types": [
+      "picture books with repetition and rhyme",
+      "concept books (numbers",
+      "colours)",
+      "simple non-fiction about animals and vehicles",
+      "folk tales",
+      "books in home languages and English"
+    ]
+  },
+  {
+    "stage_id": "S3",
+    "reading": "Decode words and read simple books independently; build fluency; choose books by interest; aim for daily reading (independent or shared) of 15-20 minutes.",
+    "comprehension": "Answer who, what, why questions; retell in order; connect stories to their life.",
+    "vocabulary": "Learn words from books, word games and conversation; use a picture dictionary.",
+    "storytelling": "Tell and write short stories with a problem and a solution.",
+    "writing": "Write sentences and short paragraphs; spelling develops from phonetic to conventional.",
+    "speaking": "Speak to the class or family; read aloud with expression.",
+    "listening": "Listen to chapter books read aloud over several days.",
+    "conversation": "Give opinions with reasons; take turns in group talk.",
+    "book_types": [
+      "early readers",
+      "early chapter books",
+      "comics",
+      "joke and riddle books",
+      "simple biographies",
+      "non-fiction on animals",
+      "space and the body",
+      "folk tales and fables"
+    ]
+  },
+  {
+    "stage_id": "S4",
+    "reading": "Read longer novels and informational texts independently; read for pleasure most days; try new genres.",
+    "comprehension": "Summarise, infer, compare characters and texts, distinguish fact and opinion.",
+    "vocabulary": "Learn word roots, prefixes and suffixes; use a dictionary and thesaurus.",
+    "storytelling": "Write stories with dialogue and description; create comics.",
+    "writing": "Write organised paragraphs, letters, reports and simple persuasive pieces.",
+    "speaking": "Give short presentations; join quizzes or elocution.",
+    "listening": "Take notes from talks or podcasts.",
+    "conversation": "Discuss books in a book club; argue both sides of an issue.",
+    "book_types": [
+      "middle-grade novels",
+      "mysteries",
+      "fantasy",
+      "graphic novels",
+      "biographies",
+      "science and history non-fiction",
+      "poetry",
+      "Indian classics retold for children"
+    ]
+  },
+  {
+    "stage_id": "S5",
+    "reading": "Read classic and contemporary literature from many cultures, news and long-form non-fiction.",
+    "comprehension": "Analyse themes, symbols, author purpose and bias.",
+    "vocabulary": "Use academic vocabulary and subject-specific terms.",
+    "storytelling": "Develop a personal voice in creative writing; experiment with forms.",
+    "writing": "Write essays with claims, evidence and analysis; write for real audiences.",
+    "speaking": "Debate, present and take part in Model UN or youth parliament if interested.",
+    "listening": "Listen critically to podcasts, speeches and news.",
+    "conversation": "Disagree respectfully; steel-man the other side.",
+    "book_types": [
+      "young adult fiction",
+      "classics",
+      "memoirs",
+      "popular science",
+      "history",
+      "poetry",
+      "plays",
+      "translated literature"
+    ]
+  },
+  {
+    "stage_id": "S6",
+    "reading": "Read complex fiction and non-fiction independently; synthesise ideas across books; keep reading beyond exams.",
+    "comprehension": "Evaluate arguments and evidence; read research summaries critically.",
+    "vocabulary": "Master academic and professional vocabulary.",
+    "storytelling": "Write and share creative work; personal statements tell their story.",
+    "writing": "Write research papers, applications and professional emails.",
+    "speaking": "Present to adult audiences; interviews; negotiation.",
+    "listening": "Listen to understand in disagreements; take meeting notes.",
+    "conversation": "Discuss social, ethical and philosophical issues with nuance.",
+    "book_types": [
+      "adult literary fiction",
+      "philosophy introductions",
+      "economics and psychology for general readers",
+      "biographies and memoirs",
+      "essays",
+      "world literature"
+    ]
+  }
+]

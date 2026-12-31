@@ -1,0 +1,727 @@
+{
+  "principles": [
+    "Interests are discovered through wide, repeated, low-pressure exposure, not single trials or tests.",
+    "Observe five signals over months: choosing, enjoying, persisting, improving and creating.",
+    "Never label a child gifted, talented, untalented or incapable based on a few activities. Labels narrow what children try and can harm motivation.",
+    "Interests change, especially before adolescence. A dropped interest is information, not failure.",
+    "Separate the child's interest from the parent's hopes. Ask whose goal it is.",
+    "Access shapes interest. A child who never meets a keyboard, a football or a microscope cannot show interest in it, so offer breadth before depth.",
+    "Children with disabilities or developmental differences show interests in their own ways; adapt materials and watch for their signals of engagement."
+  ],
+  "signals": [
+    {
+      "id": "choose",
+      "name": "Chooses it",
+      "description": "Picks the activity in free time without being asked.",
+      "how": "Count how often they choose it when other options are available."
+    },
+    {
+      "id": "enjoy",
+      "name": "Enjoys it",
+      "description": "Shows pleasure, absorption or excitement; loses track of time.",
+      "how": "Note facial expressions, talk about it afterwards, wanting to repeat."
+    },
+    {
+      "id": "persist",
+      "name": "Persists",
+      "description": "Keeps going after difficulty or failure.",
+      "how": "Note what happens after a setback: try again, ask for help, or quit."
+    },
+    {
+      "id": "improve",
+      "name": "Improves",
+      "description": "Gets noticeably better over weeks or months with practice.",
+      "how": "Compare with their own earlier work, never with other children."
+    },
+    {
+      "id": "create",
+      "name": "Extends it",
+      "description": "Invents new versions, asks deeper questions, teaches others or connects it to other interests.",
+      "how": "Note questions, inventions and self-started projects."
+    }
+  ],
+  "rating": {
+    "scale": "Each signal is rated by the parent after an activity: 0 not seen, 1 a little, 2 clearly, 3 strongly.",
+    "interest_score": "Per domain, a rolling average over the last 8 observations, weighted so recent observations count more. Shown to parents as a gentle trend ('growing', 'steady', 'fading'), never as a number or a rank.",
+    "minimum_evidence": "No trend is shown until a domain has at least 4 observations across at least 3 different weeks."
+  },
+  "domains": [
+    {
+      "id": "sports",
+      "name": "Sports and movement",
+      "categories": [
+        "sports_fitness",
+        "physical_motor"
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "dance",
+      "name": "Dance",
+      "categories": [
+        "dance_movement"
+      ]
+    },
+    {
+      "id": "art",
+      "name": "Art and making",
+      "categories": [
+        "creativity_art"
+      ]
+    },
+    {
+      "id": "maths",
+      "name": "Mathematics and patterns",
+      "categories": [
+        "mathematics"
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science and nature",
+      "categories": [
+        "science",
+        "astronomy",
+        "nature_environment"
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology, engineering and coding",
+      "categories": [
+        "technology_engineering",
+        "coding_ai"
+      ]
+    },
+    {
+      "id": "words",
+      "name": "Reading, writing and language",
+      "categories": [
+        "reading_literature",
+        "language_communication"
+      ]
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership and social impact",
+      "categories": [
+        "leadership_confidence",
+        "citizenship_service",
+        "social_skills"
+      ]
+    },
+    {
+      "id": "problem_solving",
+      "name": "Problem-solving and strategy",
+      "categories": [
+        "critical_thinking",
+        "cognitive"
+      ]
+    },
+    {
+      "id": "world",
+      "name": "People, history and cultures",
+      "categories": [
+        "world_knowledge",
+        "culture_heritage",
+        "general_knowledge"
+      ]
+    }
+  ],
+  "cycle": [
+    {
+      "step": "Explore",
+      "description": "Offer a broad 'taster' set across all domains: at least one activity per domain each month for ages 1-8, and each term for ages 9-18."
+    },
+    {
+      "step": "Observe",
+      "description": "After each activity, the parent logs the five signals in under 30 seconds."
+    },
+    {
+      "step": "Reflect",
+      "description": "Every 3 months the app shows a gentle summary and asks the parent and, from about age 6, the child: 'What did you love? What do you want more of?'"
+    },
+    {
+      "step": "Deepen",
+      "description": "For domains with a growing trend, offer more challenging activities, a club, a mentor or a project, while keeping breadth elsewhere."
+    },
+    {
+      "step": "Refresh",
+      "description": "Every 6 months re-introduce domains that have been quiet, because interests change."
+    }
+  ],
+  "parent_dos": [
+    "Describe what you saw: 'You kept trying that tricky chord for 20 minutes.'",
+    "Ask what they enjoyed and what they would like to try next.",
+    "Offer access: library books, free community programmes, borrowed instruments, school clubs.",
+    "Let older children choose their commitments and set a minimum trial period (for example one term).",
+    "Connect them with adults who share the interest."
+  ],
+  "parent_donts": [
+    "Do not push early specialisation in one sport or skill before adolescence (AAP 2016).",
+    "Do not compare siblings or classmates.",
+    "Do not use talent tests, brain-type quizzes or fingerprint 'aptitude' tests (dermatoglyphics), which have no scientific support.",
+    "Do not make love or approval depend on performance.",
+    "Do not fill every free hour with classes; free play is where many interests begin."
+  ],
+  "taster_map": [
+    {
+      "domain_id": "sports",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-PHY-001",
+        "LV-S1-PHY-002",
+        "LV-S1-PHY-003",
+        "LV-S1-SPT-001"
+      ]
+    },
+    {
+      "domain_id": "sports",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-PHY-001",
+        "LV-S2-PHY-002",
+        "LV-S2-SPT-001",
+        "LV-S2-SPT-002"
+      ]
+    },
+    {
+      "domain_id": "sports",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-PHY-001",
+        "LV-S3-PHY-002",
+        "LV-S3-SPT-001",
+        "LV-S3-SPT-002"
+      ]
+    },
+    {
+      "domain_id": "sports",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-PHY-001",
+        "LV-S4-PHY-002",
+        "LV-S4-SPT-001",
+        "LV-S4-SPT-002"
+      ]
+    },
+    {
+      "domain_id": "sports",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-PHY-001",
+        "LV-S5-SPT-001"
+      ]
+    },
+    {
+      "domain_id": "sports",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-PHY-001",
+        "LV-S6-SPT-001"
+      ]
+    },
+    {
+      "domain_id": "music",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-MUS-001",
+        "LV-S1-MUS-002"
+      ]
+    },
+    {
+      "domain_id": "music",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-MUS-001",
+        "LV-S2-MUS-002"
+      ]
+    },
+    {
+      "domain_id": "music",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-MUS-001"
+      ]
+    },
+    {
+      "domain_id": "music",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-MUS-001"
+      ]
+    },
+    {
+      "domain_id": "music",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-MUS-001"
+      ]
+    },
+    {
+      "domain_id": "music",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-MUS-001"
+      ]
+    },
+    {
+      "domain_id": "dance",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-DNC-001"
+      ]
+    },
+    {
+      "domain_id": "dance",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-DNC-001"
+      ]
+    },
+    {
+      "domain_id": "dance",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-DNC-001"
+      ]
+    },
+    {
+      "domain_id": "dance",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-DNC-001"
+      ]
+    },
+    {
+      "domain_id": "dance",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-DNC-001"
+      ]
+    },
+    {
+      "domain_id": "dance",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-DNC-001"
+      ]
+    },
+    {
+      "domain_id": "art",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-ART-001",
+        "LV-S1-ART-002"
+      ]
+    },
+    {
+      "domain_id": "art",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-ART-001",
+        "LV-S2-ART-002"
+      ]
+    },
+    {
+      "domain_id": "art",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-ART-001",
+        "LV-S3-ART-002"
+      ]
+    },
+    {
+      "domain_id": "art",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-ART-001"
+      ]
+    },
+    {
+      "domain_id": "art",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-ART-001"
+      ]
+    },
+    {
+      "domain_id": "art",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-ART-001"
+      ]
+    },
+    {
+      "domain_id": "maths",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-MAT-001"
+      ]
+    },
+    {
+      "domain_id": "maths",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-MAT-001",
+        "LV-S2-MAT-002"
+      ]
+    },
+    {
+      "domain_id": "maths",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-MAT-001",
+        "LV-S3-MAT-002"
+      ]
+    },
+    {
+      "domain_id": "maths",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-MAT-001",
+        "LV-S4-MAT-002"
+      ]
+    },
+    {
+      "domain_id": "maths",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-MAT-001",
+        "LV-S5-MAT-002"
+      ]
+    },
+    {
+      "domain_id": "maths",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-MAT-001"
+      ]
+    },
+    {
+      "domain_id": "science",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-SCI-001",
+        "LV-S1-SCI-002",
+        "LV-S1-NAT-001"
+      ]
+    },
+    {
+      "domain_id": "science",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-SCI-001",
+        "LV-S2-SCI-002",
+        "LV-S2-SCI-003",
+        "LV-S2-AST-001"
+      ]
+    },
+    {
+      "domain_id": "science",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-SCI-001",
+        "LV-S3-SCI-002",
+        "LV-S3-AST-001",
+        "LV-S3-NAT-001"
+      ]
+    },
+    {
+      "domain_id": "science",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-SCI-001",
+        "LV-S4-SCI-002",
+        "LV-S4-AST-001",
+        "LV-S4-NAT-001"
+      ]
+    },
+    {
+      "domain_id": "science",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-SCI-001",
+        "LV-S5-AST-001",
+        "LV-S5-NAT-001"
+      ]
+    },
+    {
+      "domain_id": "science",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-SCI-001",
+        "LV-S6-AST-001",
+        "LV-S6-NAT-001"
+      ]
+    },
+    {
+      "domain_id": "technology",
+      "stage_id": "S1",
+      "activity_ids": []
+    },
+    {
+      "domain_id": "technology",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-TEC-001",
+        "LV-S2-COD-001"
+      ]
+    },
+    {
+      "domain_id": "technology",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-TEC-001",
+        "LV-S3-COD-001"
+      ]
+    },
+    {
+      "domain_id": "technology",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-TEC-001",
+        "LV-S4-COD-001",
+        "LV-S4-COD-002"
+      ]
+    },
+    {
+      "domain_id": "technology",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-TEC-001",
+        "LV-S5-COD-001",
+        "LV-S5-COD-002"
+      ]
+    },
+    {
+      "domain_id": "technology",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-TEC-001",
+        "LV-S6-COD-001",
+        "LV-S6-COD-002"
+      ]
+    },
+    {
+      "domain_id": "words",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-RDG-001",
+        "LV-S1-RDG-002",
+        "LV-S1-LAN-001",
+        "LV-S1-LAN-002"
+      ]
+    },
+    {
+      "domain_id": "words",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-RDG-001",
+        "LV-S2-RDG-002",
+        "LV-S2-LAN-001",
+        "LV-S2-LAN-002"
+      ]
+    },
+    {
+      "domain_id": "words",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-RDG-001",
+        "LV-S3-RDG-002",
+        "LV-S3-LAN-001",
+        "LV-S3-LAN-002"
+      ]
+    },
+    {
+      "domain_id": "words",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-RDG-001",
+        "LV-S4-LAN-001",
+        "LV-S4-LAN-002",
+        "LV-S4-LAN-003"
+      ]
+    },
+    {
+      "domain_id": "words",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-RDG-001",
+        "LV-S5-LAN-001",
+        "LV-S5-LAN-002"
+      ]
+    },
+    {
+      "domain_id": "words",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-RDG-001",
+        "LV-S6-LAN-001"
+      ]
+    },
+    {
+      "domain_id": "leadership",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-SOC-001"
+      ]
+    },
+    {
+      "domain_id": "leadership",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-SOC-001",
+        "LV-S2-LEA-001",
+        "LV-S2-CIT-001"
+      ]
+    },
+    {
+      "domain_id": "leadership",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-SOC-001",
+        "LV-S3-LEA-001",
+        "LV-S3-CIT-001"
+      ]
+    },
+    {
+      "domain_id": "leadership",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-SOC-001",
+        "LV-S4-LEA-001",
+        "LV-S4-CIT-001"
+      ]
+    },
+    {
+      "domain_id": "leadership",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-SOC-001",
+        "LV-S5-LEA-001",
+        "LV-S5-CIT-001"
+      ]
+    },
+    {
+      "domain_id": "leadership",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-SOC-001",
+        "LV-S6-LEA-001",
+        "LV-S6-CIT-001"
+      ]
+    },
+    {
+      "domain_id": "problem_solving",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-COG-001",
+        "LV-S1-COG-002",
+        "LV-S1-CRT-001"
+      ]
+    },
+    {
+      "domain_id": "problem_solving",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-COG-001",
+        "LV-S2-COG-002",
+        "LV-S2-CRT-001",
+        "LV-S2-CRT-002"
+      ]
+    },
+    {
+      "domain_id": "problem_solving",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-COG-001",
+        "LV-S3-CRT-001",
+        "LV-S3-CRT-002"
+      ]
+    },
+    {
+      "domain_id": "problem_solving",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-COG-001",
+        "LV-S4-CRT-001",
+        "LV-S4-CRT-002"
+      ]
+    },
+    {
+      "domain_id": "problem_solving",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-COG-001",
+        "LV-S5-CRT-001"
+      ]
+    },
+    {
+      "domain_id": "problem_solving",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-COG-001",
+        "LV-S6-CRT-001"
+      ]
+    },
+    {
+      "domain_id": "world",
+      "stage_id": "S1",
+      "activity_ids": [
+        "LV-S1-CUL-001"
+      ]
+    },
+    {
+      "domain_id": "world",
+      "stage_id": "S2",
+      "activity_ids": [
+        "LV-S2-WLD-001",
+        "LV-S2-GEN-001",
+        "LV-S2-CUL-001"
+      ]
+    },
+    {
+      "domain_id": "world",
+      "stage_id": "S3",
+      "activity_ids": [
+        "LV-S3-WLD-001",
+        "LV-S3-GEN-001",
+        "LV-S3-CUL-001"
+      ]
+    },
+    {
+      "domain_id": "world",
+      "stage_id": "S4",
+      "activity_ids": [
+        "LV-S4-WLD-001",
+        "LV-S4-GEN-001",
+        "LV-S4-CUL-001"
+      ]
+    },
+    {
+      "domain_id": "world",
+      "stage_id": "S5",
+      "activity_ids": [
+        "LV-S5-WLD-001",
+        "LV-S5-GEN-001",
+        "LV-S5-CUL-001"
+      ]
+    },
+    {
+      "domain_id": "world",
+      "stage_id": "S6",
+      "activity_ids": [
+        "LV-S6-WLD-001",
+        "LV-S6-GEN-001",
+        "LV-S6-CUL-001"
+      ]
+    }
+  ]
+}

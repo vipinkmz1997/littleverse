@@ -1,0 +1,187 @@
+[
+  {
+    "id": "SAFE-001",
+    "area": "Water",
+    "ages": "all",
+    "text": "Drowning can happen silently in seconds in a few centimetres of water. Keep constant supervision near any water, empty buckets and tubs after use, keep toilet lids, tanks and wells covered, and never rely on floats as safety devices. Swimming lessons reduce but do not remove risk.",
+    "refs": [
+      "REF-AAP-WATER",
+      "REF-WHO-DROWNING",
+      "REF-WHO-DROWNING-GUIDE-2021"
+    ]
+  },
+  {
+    "id": "SAFE-002",
+    "area": "Choking",
+    "ages": "1-5",
+    "text": "Children under 4 should not be given whole nuts, popcorn, whole grapes or cherry tomatoes (cut lengthwise into quarters), hard raw vegetables, hard sweets, chunks of meat or cheese, or spoonfuls of nut butter. Always seat children while eating. Toy parts must be too large to fit inside a toilet-roll tube.",
+    "refs": [
+      "REF-AAP-CHOKING",
+      "REF-CDC-CHOKING"
+    ]
+  },
+  {
+    "id": "SAFE-003",
+    "area": "Button batteries and magnets",
+    "ages": "all, especially under 6",
+    "text": "Swallowed button or coin batteries and strong magnets can cause severe internal injury within hours. Store out of reach, check toys and remotes for secure battery covers, never use them in activities for young children, and go to hospital immediately if one may have been swallowed.",
+    "refs": [
+      "REF-AAP-BATTERY"
+    ]
+  },
+  {
+    "id": "SAFE-004",
+    "area": "Kitchen and heat",
+    "ages": "all",
+    "text": "Keep children away from hot stoves, pressure cookers, boiling water, hot oil and irons. Introduce cooking gradually with constant supervision; teach knife and gas safety before independence. Cool burns under cool running water for 20 minutes and seek medical care for serious burns.",
+    "refs": []
+  },
+  {
+    "id": "SAFE-005",
+    "area": "Poisons and medicines",
+    "ages": "all",
+    "text": "Lock away medicines, cleaning products, kerosene, pesticides and cosmetics. Use only non-toxic, food-safe materials for toddler art. Never call medicine sweets.",
+    "refs": [
+      "REF-BRIGHT-FUTURES-4"
+    ]
+  },
+  {
+    "id": "SAFE-006",
+    "area": "Falls and furniture",
+    "ages": "1-8",
+    "text": "Anchor heavy furniture and TVs, block stairs and balconies, keep climbing activities low with soft landing areas, and check playground equipment.",
+    "refs": [
+      "REF-BRIGHT-FUTURES-4"
+    ]
+  },
+  {
+    "id": "SAFE-007",
+    "area": "Strings and cords",
+    "ages": "1-5",
+    "text": "Cords and strings longer than about 30 cm are a strangulation risk for young children. Tie up blind cords and remove strings from play items after use.",
+    "refs": []
+  },
+  {
+    "id": "SAFE-008",
+    "area": "Heat, sun and hydration",
+    "ages": "all",
+    "text": "In Indian summers, avoid strenuous outdoor activity in the hottest hours, provide shade and water, use light clothing and sun protection, and watch for heat exhaustion (dizziness, headache, nausea).",
+    "refs": []
+  },
+  {
+    "id": "SAFE-009",
+    "area": "Road and wheels",
+    "ages": "3-18",
+    "text": "Helmets for cycles, skates and two-wheelers; seatbelts and child seats in cars; practise cycling away from traffic; teach road crossing with an adult until children can judge traffic, usually not before about 10 years.",
+    "refs": []
+  },
+  {
+    "id": "SAFE-010",
+    "area": "Sports injuries and concussion",
+    "ages": "5-18",
+    "text": "Use qualified coaches and protective gear, include rest days and off-seasons, avoid early single-sport specialisation, and remove a child from play with any suspected head injury until a doctor clears them.",
+    "refs": [
+      "REF-CDC-HEADSUP",
+      "REF-AAP-SPECIALIZATION-2016"
+    ]
+  },
+  {
+    "id": "SAFE-011",
+    "area": "Strength training",
+    "ages": "9-18",
+    "text": "Bodyweight training is suitable for children; weights only with correct technique under qualified supervision. No performance-enhancing supplements or steroids.",
+    "refs": [
+      "REF-WHO-PA-2020"
+    ]
+  },
+  {
+    "id": "SAFE-012",
+    "area": "Electricity and science",
+    "ages": "6-18",
+    "text": "Use only low-voltage AA or AAA batteries for circuits, never mains power. Adults handle heat, flames and chemicals; older teens only with teacher supervision. Never use coin batteries in projects where younger children live.",
+    "refs": [
+      "REF-AAP-BATTERY"
+    ]
+  },
+  {
+    "id": "SAFE-013",
+    "area": "Tools and crafts",
+    "ages": "3-18",
+    "text": "Round-tip scissors for young children; craft knives, hot glue and power tools only with adult supervision, introduced with training as children grow.",
+    "refs": []
+  },
+  {
+    "id": "SAFE-014",
+    "area": "Body safety and abuse prevention",
+    "ages": "3-18",
+    "text": "Teach correct names for body parts, the right to say no, safe and unsafe secrets, and trusted adults. If a child discloses abuse: stay calm, believe them, do not question in detail, keep them safe and contact CHILDLINE 1098 or the police on 112.",
+    "refs": [
+      "REF-UNESCO-ITGSE-2018"
+    ]
+  },
+  {
+    "id": "SAFE-015",
+    "area": "Online safety",
+    "ages": "6-18",
+    "text": "Devices in shared spaces for younger children; no personal device under 10 (IAP); respect platform minimum ages (usually 13); teach privacy, never sharing OTPs, PINs or personal details; recognise grooming, sextortion and scams; report cybercrime on 1930 or cybercrime.gov.in in India.",
+    "refs": [
+      "REF-IAP-SCREEN-2022"
+    ]
+  },
+  {
+    "id": "SAFE-016",
+    "area": "Screen time and sleep",
+    "ages": "all",
+    "text": "No screens under 2; at most 1 hour from 2-5; under 2 hours from 5-10; for teens, screens must not displace sleep, exercise, study or family time. No screens at meals or in the hour before bed; devices charge outside bedrooms.",
+    "refs": [
+      "REF-IAP-SCREEN-2022",
+      "REF-WHO-U5-2019"
+    ]
+  },
+  {
+    "id": "SAFE-017",
+    "area": "Generative AI",
+    "ages": "9-18",
+    "text": "Independent use of generative AI tools is not recommended under 13 (UNESCO). Teens should follow each tool's age rules and school policies, never share personal data, and check outputs.",
+    "refs": [
+      "REF-UNESCO-GENAI-2023"
+    ]
+  },
+  {
+    "id": "SAFE-018",
+    "area": "Food allergies and diet",
+    "ages": "all",
+    "text": "Check allergies before food activities. Never put children on weight-loss diets or comment on body size; consult a doctor or registered dietitian for concerns.",
+    "refs": [
+      "REF-ICMR-NIN-DGI-2024"
+    ]
+  },
+  {
+    "id": "SAFE-019",
+    "area": "Mental health crisis",
+    "ages": "9-18",
+    "text": "Talk of suicide, self-harm or hopelessness is an emergency. Stay with the young person, remove means of harm, and get help the same day: Tele-MANAS 14416 in India, emergency 112, or a local doctor or hospital.",
+    "refs": []
+  },
+  {
+    "id": "SAFE-020",
+    "area": "Festivals and fire",
+    "ages": "all",
+    "text": "Keep children away from firecrackers, diyas, candles and kite string (manja); adults handle all fire; keep water and sand nearby.",
+    "refs": []
+  },
+  {
+    "id": "SAFE-021",
+    "area": "Animals and nature",
+    "ages": "all",
+    "text": "Teach children not to touch stray animals, snakes, unknown insects, mushrooms or berries; wash hands after outdoor play; seek care for animal bites (rabies risk).",
+    "refs": []
+  },
+  {
+    "id": "SAFE-022",
+    "area": "Independent travel",
+    "ages": "9-18",
+    "text": "Build independence gradually: known routes, daytime, check-ins, a charged phone, emergency contacts and a no-questions-asked pickup arrangement.",
+    "refs": []
+  }
+]

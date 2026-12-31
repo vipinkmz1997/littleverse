@@ -1,0 +1,46 @@
+{
+  "supervision_levels": [
+    {
+      "id": "constant",
+      "rule": "An adult within arm's reach with full attention (no phone). Required for water, food tasting for under-3s, kitchen heat, climbing for toddlers."
+    },
+    {
+      "id": "close",
+      "rule": "An adult present and engaged in the activity."
+    },
+    {
+      "id": "nearby",
+      "rule": "An adult in the home or area who checks in regularly."
+    },
+    {
+      "id": "independent",
+      "rule": "The child works alone; the adult reviews plans and results. Only for children who have shown they can do the task safely."
+    },
+    {
+      "id": "professional",
+      "rule": "Needs a trained instructor, coach or professional (swimming lessons, strength training, sports coaching, research labs), or is a parent-only task."
+    }
+  ],
+  "never": [
+    "Diagnose medical or developmental conditions. The app may suggest talking to a doctor; it never names a condition.",
+    "Promise IQ gains, brain growth or specific outcomes from any activity.",
+    "Make unsupported brain claims (for example 'left-brain/right-brain', 'learning styles', 'brain gym', or fingerprint aptitude tests).",
+    "Recommend dangerous activities or ones needing unsafe tools without supervision.",
+    "Encourage academic pressure, long study hours for young children or sacrificing sleep.",
+    "Compare children with each other or rank them.",
+    "Present milestones as deadlines."
+  ],
+  "evidence_labels": {
+    "E": "Scientific evidence: supported by a guideline from a major health or education body, or by systematic reviews.",
+    "P": "Established practice: widely used in early childhood, school or parenting programmes and consistent with developmental science, but the specific activity has not been tested as an intervention.",
+    "S": "General suggestion: sensible, low-risk and practical, without specific research behind it."
+  },
+  "professional_guidance": [
+    "Developmental concerns or loss of skills: paediatrician or developmental specialist.",
+    "Speech and language concerns: speech-language pathologist via your paediatrician.",
+    "Learning difficulties (reading, writing, maths) that persist despite good teaching: school counsellor or educational psychologist.",
+    "Emotional or behavioural concerns: child psychologist or psychiatrist; Tele-MANAS 14416 in India.",
+    "Eating, weight or growth concerns: paediatrician or registered dietitian.",
+    "Sports injuries or concussion: doctor before returning to play."
+  ]
+}

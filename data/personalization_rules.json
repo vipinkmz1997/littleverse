@@ -1,0 +1,131 @@
+{
+  "inputs": [
+    {
+      "id": "age",
+      "source": "Child's date of birth",
+      "use": "Sets the default stage and filters activities by age range (min_months to max_months, with a tolerance of 6 months below and 12 months above for ages 1-5, and 12 months each way from age 6)."
+    },
+    {
+      "id": "corrected_age",
+      "source": "Optional, for children born preterm",
+      "use": "Use corrected age (age minus weeks born early) until 24 months, as is common paediatric practice for development tracking."
+    },
+    {
+      "id": "stage_per_path",
+      "source": "Age at first; then parent feedback",
+      "use": "Each learning path has its own level 1-6. A child can be at different levels on different paths."
+    },
+    {
+      "id": "interests",
+      "source": "Parent-selected interests plus talent signal trends (Part 8)",
+      "use": "Raises the weight of matching categories, without dropping other categories."
+    },
+    {
+      "id": "completed",
+      "source": "Activity log",
+      "use": "Avoids repeating too soon; schedules planned repetitions; unlocks next activities."
+    },
+    {
+      "id": "feedback",
+      "source": "After each activity: enjoyment (1-3), difficulty felt (too easy / just right / too hard), completed (yes / partly / no), optional note and talent signals",
+      "use": "Drives progression, regression and interest trends."
+    },
+    {
+      "id": "time_available",
+      "source": "Parent sets daily minutes (for example 10, 20, 45) and weekend minutes",
+      "use": "Fits activities into the time; never exceeds it."
+    },
+    {
+      "id": "materials",
+      "source": "Parent ticks materials at home (paper, blocks, ball, kitchen access, outdoor space, internet, instrument)",
+      "use": "Filters activities to what is available; suggests low-cost substitutes."
+    },
+    {
+      "id": "setting",
+      "source": "Indoor, outdoor, weather, travel mode",
+      "use": "Filters by setting."
+    },
+    {
+      "id": "accessibility",
+      "source": "Optional notes on disability, sensory needs, mobility or developmental differences",
+      "use": "Prefers adaptable activities, shows adaptation tips, hides milestone comparisons if the parent chooses, never treats differences as failure."
+    },
+    {
+      "id": "languages",
+      "source": "Home languages",
+      "use": "Suggests books and rhymes in those languages; never treats multilingual exposure as a delay."
+    },
+    {
+      "id": "progress",
+      "source": "Progress indicators ticked by the parent (Parts 2 and 4)",
+      "use": "Moves learning-path levels."
+    }
+  ],
+  "scoring": {
+    "description": "Each candidate activity gets a score; the daily plan picks the highest-scoring activity for each plan block that fits the time and materials.",
+    "formula": "score = 0.30*category_need + 0.20*interest_match + 0.20*level_fit + 0.10*novelty + 0.10*repetition_due + 0.10*context_fit",
+    "terms": {
+      "category_need": "Higher when the category has not been covered recently (days since last activity in category / coverage target days, capped at 1).",
+      "interest_match": "0.5 by default; up to 1.0 for categories in a 'growing' interest trend or chosen by the parent or child; never below 0.3, so breadth is kept.",
+      "level_fit": "1.0 when the activity difficulty matches the child's level on that path; 0.6 one step easier; 0.4 one step harder; 0 two or more steps away.",
+      "novelty": "1.0 for activities never done; 0.2 for those done in the last 7 days.",
+      "repetition_due": "1.0 when a recent new activity is due for its planned repeat (day 3-5 and day 10-14 after first try); otherwise 0.",
+      "context_fit": "1.0 if materials, setting and time all fit; activities that do not fit are excluded rather than scored low."
+    },
+    "hard_filters": [
+      "Age range (with tolerance) must include the child's age or corrected age.",
+      "All required materials available, or a listed substitute available.",
+      "Duration fits the available time.",
+      "Setting fits (indoor/outdoor, weather).",
+      "Activities with supervision level 'constant' or 'professional' are only scheduled when the parent has confirmed the needed adult or instructor is available."
+    ]
+  },
+  "progression": [
+    {
+      "rule": "Level up",
+      "condition": "On a learning path, the child has 'just right' or 'too easy' feedback on 3 of the last 4 activities, and the parent has ticked at least half of the current level's progress indicators.",
+      "action": "Offer the 'harder' variation first; after two successful harder variations, unlock the next activity in next_activity_ids, then propose moving the path up one level with a confirmation card."
+    },
+    {
+      "rule": "Stay",
+      "condition": "Mixed feedback or fewer than 4 activities on that path.",
+      "action": "Keep the level; mix new and repeated activities."
+    },
+    {
+      "rule": "Step back",
+      "condition": "'Too hard' on 2 of the last 3 activities, or 'not completed' twice.",
+      "action": "Offer the 'easier' variation, then an earlier activity, without telling the child they moved down. Never show regression as failure to the parent; phrase it as 'building foundations'."
+    },
+    {
+      "rule": "Low enjoyment",
+      "condition": "Enjoyment 1 on 3 activities in the same category.",
+      "action": "Switch formats within the category (for example from worksheet-like to game-like, indoor to outdoor), shorten duration, and reduce frequency temporarily. Do not drop the category entirely for core areas (physical activity, reading, emotional wellbeing, safety)."
+    },
+    {
+      "rule": "Stage transition",
+      "condition": "Child reaches a stage's upper age.",
+      "action": "Move default level up one step on paths where the child is at the current stage; keep lower levels where progress indicators are not yet met; show a celebratory note and the new stage overview."
+    },
+    {
+      "rule": "Age-ahead caution",
+      "condition": "Parent tries to push activities more than one stage ahead.",
+      "action": "Allow on one or two interest paths, but show a gentle note on balance and keep play, sleep and free time protected."
+    }
+  ],
+  "planning": {
+    "daily": "Build the day from the stage's daily template (Part 9). Fill each block with the top-scoring fitting activity. Always include physical activity, reading or language, and free play. Total planned time never exceeds the parent's available minutes; free play is not counted against it.",
+    "weekly": "Ensure each category meets its coverage target (every 2 weeks for ages 1-8, monthly for 9-18), at least 3 outdoor items, 1 family item, 1 rest day, and planned repetitions.",
+    "minimum_mode": "When the parent marks a busy, sick, travel or exam day, show only the minimum plan (Part 9).",
+    "child_voice": "From about age 6 the child can pick one of three suggested activities; from about 9 they can plan part of the week; from about 13 they lead their own plan with parent support."
+  },
+  "guardrails": [
+    "Never compare a child with siblings, classmates or population averages in the interface.",
+    "Never show scores, IQ claims, rankings or labels such as gifted or behind.",
+    "Milestone checklists for ages 1-5 are shown as 'things many children do by this age'. A missed milestone triggers a kind suggestion to talk to a doctor, never a diagnosis.",
+    "Do not increase total planned time automatically; only the parent can raise it.",
+    "Protect sleep, free play and family time in every plan.",
+    "Safety notes and supervision levels are always shown before an activity starts.",
+    "Health, mental health and safety concerns always route to professional resources and helplines (Part 11).",
+    "All personalisation data stays on the device by default. Use the minimum data needed and let parents export or delete it."
+  ]
+}

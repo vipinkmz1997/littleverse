@@ -1,0 +1,2945 @@
+[
+  {
+    "id": "LP-PHY",
+    "category_id": "physical_motor",
+    "basis": "WHO 2019 and 2020 activity guidelines; CDC milestones for ages 1-5; established motor development research.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Walking, climbing, grasping and exploring with the whole body",
+        "objective_ids": [
+          "OBJ-S1-PHY-01",
+          "OBJ-S1-PHY-02",
+          "OBJ-S1-PHY-03",
+          "OBJ-S1-PHY-04"
+        ],
+        "progress_indicators": [
+          "Moves around the home and park independently",
+          "Picks up small pieces of food with thumb and finger"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Fundamental movement patterns and hand control",
+        "objective_ids": [
+          "OBJ-S2-PHY-01",
+          "OBJ-S2-PHY-02",
+          "OBJ-S2-PHY-03",
+          "OBJ-S2-PHY-04"
+        ],
+        "progress_indicators": [
+          "Hops several times on each foot",
+          "Draws a recognisable person"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Coordination, balance and controlled fine motor work",
+        "objective_ids": [
+          "OBJ-S3-PHY-01",
+          "OBJ-S3-PHY-02",
+          "OBJ-S3-PHY-03",
+          "OBJ-S3-PHY-04"
+        ],
+        "progress_indicators": [
+          "Rides a bike without support",
+          "Handwriting is readable by others"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Strength, agility and skill refinement",
+        "objective_ids": [
+          "OBJ-S4-PHY-01",
+          "OBJ-S4-PHY-02",
+          "OBJ-S4-PHY-03"
+        ],
+        "progress_indicators": [
+          "Completes a short circuit with good technique",
+          "Builds a model with small parts"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Physical literacy during growth spurts",
+        "objective_ids": [
+          "OBJ-S5-PHY-01",
+          "OBJ-S5-PHY-02",
+          "OBJ-S5-PHY-03"
+        ],
+        "progress_indicators": [
+          "Keeps a regular activity routine",
+          "Explains warm-up and recovery"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Lifelong self-directed fitness",
+        "objective_ids": [
+          "OBJ-S6-PHY-01",
+          "OBJ-S6-PHY-02",
+          "OBJ-S6-PHY-03"
+        ],
+        "progress_indicators": [
+          "Exercises without reminders most weeks",
+          "Adjusts training after illness or injury"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-NUT",
+    "category_id": "nutrition",
+    "basis": "ICMR-NIN Dietary Guidelines for Indians 2024; WHO sugar guideline 2015; AAP and CDC choking guidance.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Exploring family foods safely",
+        "objective_ids": [
+          "OBJ-S1-NUT-01",
+          "OBJ-S1-NUT-02",
+          "OBJ-S1-NUT-03"
+        ],
+        "progress_indicators": [
+          "Tries new foods offered several times",
+          "Feeds self part of each meal"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Food curiosity and mealtime routines",
+        "objective_ids": [
+          "OBJ-S2-NUT-01",
+          "OBJ-S2-NUT-02",
+          "OBJ-S2-NUT-03"
+        ],
+        "progress_indicators": [
+          "Helps prepare one simple food weekly",
+          "Names five vegetables"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Understanding food groups and simple cooking",
+        "objective_ids": [
+          "OBJ-S3-NUT-01",
+          "OBJ-S3-NUT-02",
+          "OBJ-S3-NUT-03"
+        ],
+        "progress_indicators": [
+          "Builds a balanced plate from options",
+          "Makes a sandwich or chaat with supervision"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Cooking skills and reading food labels",
+        "objective_ids": [
+          "OBJ-S4-NUT-01",
+          "OBJ-S4-NUT-02",
+          "OBJ-S4-NUT-03"
+        ],
+        "progress_indicators": [
+          "Cooks one dish start to finish",
+          "Compares two snack labels correctly"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Nutrition for growth, sport and body image",
+        "objective_ids": [
+          "OBJ-S5-NUT-01",
+          "OBJ-S5-NUT-02",
+          "OBJ-S5-NUT-03"
+        ],
+        "progress_indicators": [
+          "Explains why protein supplements are not needed for most teens",
+          "Cooks a family meal"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Independent healthy eating on a budget",
+        "objective_ids": [
+          "OBJ-S6-NUT-01",
+          "OBJ-S6-NUT-02",
+          "OBJ-S6-NUT-03"
+        ],
+        "progress_indicators": [
+          "Manages a weekly food budget",
+          "Cooks five dishes confidently"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-SLP",
+    "category_id": "sleep_routines",
+    "basis": "AASM consensus endorsed by AAP (2016); WHO 2019; IAP 2022 screen advice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Predictable sleep and daily rhythm",
+        "objective_ids": [
+          "OBJ-S1-SLP-01",
+          "OBJ-S1-SLP-02",
+          "OBJ-S1-SLP-03"
+        ],
+        "progress_indicators": [
+          "Falls asleep within a reasonable time most nights",
+          "Total sleep 11-14 hours"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Routines the child helps lead",
+        "objective_ids": [
+          "OBJ-S2-SLP-01",
+          "OBJ-S2-SLP-02",
+          "OBJ-S2-SLP-03"
+        ],
+        "progress_indicators": [
+          "Points to next step in routine chart",
+          "Bedtime routine takes under 30 minutes"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Owning the routine",
+        "objective_ids": [
+          "OBJ-S3-SLP-01",
+          "OBJ-S3-SLP-02",
+          "OBJ-S3-SLP-03"
+        ],
+        "progress_indicators": [
+          "Follows routine with one reminder",
+          "Total sleep 9-12 hours"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Sleep, screens and self-management",
+        "objective_ids": [
+          "OBJ-S4-SLP-01",
+          "OBJ-S4-SLP-02",
+          "OBJ-S4-SLP-03"
+        ],
+        "progress_indicators": [
+          "Device charging outside bedroom",
+          "Can say what helps them fall asleep"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Protecting sleep during adolescence",
+        "objective_ids": [
+          "OBJ-S5-SLP-01",
+          "OBJ-S5-SLP-02",
+          "OBJ-S5-SLP-03"
+        ],
+        "progress_indicators": [
+          "Averages 8-10 hours on school nights",
+          "Explains own sleep plan"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Self-managed sleep for adult life",
+        "objective_ids": [
+          "OBJ-S6-SLP-01",
+          "OBJ-S6-SLP-02",
+          "OBJ-S6-SLP-03"
+        ],
+        "progress_indicators": [
+          "Keeps a stable wake time most days",
+          "Does not pull all-nighters before exams"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-COG",
+    "category_id": "cognitive",
+    "basis": "Harvard Center on the Developing Child (executive function, serve and return); established developmental psychology.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Exploration, object permanence and cause and effect",
+        "objective_ids": [
+          "OBJ-S1-COG-01",
+          "OBJ-S1-COG-02",
+          "OBJ-S1-COG-03"
+        ],
+        "progress_indicators": [
+          "Searches for a toy hidden under a cloth",
+          "Puts shapes into a simple sorter"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Executive function through play",
+        "objective_ids": [
+          "OBJ-S2-COG-01",
+          "OBJ-S2-COG-02",
+          "OBJ-S2-COG-03",
+          "OBJ-S2-COG-04"
+        ],
+        "progress_indicators": [
+          "Plays freeze dance or Simon says successfully",
+          "Sorts by colour, then by size"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Concrete logic and memory strategies",
+        "objective_ids": [
+          "OBJ-S3-COG-01",
+          "OBJ-S3-COG-02",
+          "OBJ-S3-COG-03"
+        ],
+        "progress_indicators": [
+          "Explains how they remembered a list",
+          "Plans a Lego build before starting"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Strategic thinking and metacognition",
+        "objective_ids": [
+          "OBJ-S4-COG-01",
+          "OBJ-S4-COG-02",
+          "OBJ-S4-COG-03"
+        ],
+        "progress_indicators": [
+          "Describes their strategy after a game",
+          "Chooses a study method that works for them"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Abstract reasoning and self-regulation",
+        "objective_ids": [
+          "OBJ-S5-COG-01",
+          "OBJ-S5-COG-02",
+          "OBJ-S5-COG-03"
+        ],
+        "progress_indicators": [
+          "Works 30-45 minutes on a task with phone away",
+          "Uses a planner for multi-week work"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Mature independent thinking",
+        "objective_ids": [
+          "OBJ-S6-COG-01",
+          "OBJ-S6-COG-02",
+          "OBJ-S6-COG-03"
+        ],
+        "progress_indicators": [
+          "Teaches themselves a new skill from resources",
+          "Explains pros and cons of a big decision"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-CRT",
+    "category_id": "critical_thinking",
+    "basis": "Established educational practice in inquiry learning and argumentation; NCF-SE 2023 emphasis on critical thinking.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Trial and error",
+        "objective_ids": [
+          "OBJ-S1-CRT-01",
+          "OBJ-S1-CRT-02"
+        ],
+        "progress_indicators": [
+          "Tries a second way after the first fails"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Asking why and testing ideas",
+        "objective_ids": [
+          "OBJ-S2-CRT-01",
+          "OBJ-S2-CRT-02",
+          "OBJ-S2-CRT-03"
+        ],
+        "progress_indicators": [
+          "Makes a prediction before an experiment",
+          "Explains a solution in words"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Reasons and evidence",
+        "objective_ids": [
+          "OBJ-S3-CRT-01",
+          "OBJ-S3-CRT-02",
+          "OBJ-S3-CRT-03"
+        ],
+        "progress_indicators": [
+          "Uses 'because' to support opinions",
+          "Notices an impossible detail in a story"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Evaluating information and arguments",
+        "objective_ids": [
+          "OBJ-S4-CRT-01",
+          "OBJ-S4-CRT-02",
+          "OBJ-S4-CRT-03"
+        ],
+        "progress_indicators": [
+          "Fact-checks a forward or news item with an adult",
+          "Argues both sides of a simple issue"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Logic, bias and complex problems",
+        "objective_ids": [
+          "OBJ-S5-CRT-01",
+          "OBJ-S5-CRT-02",
+          "OBJ-S5-CRT-03"
+        ],
+        "progress_indicators": [
+          "Names a fallacy in an advert or post",
+          "Changes mind when given good evidence"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Independent judgement",
+        "objective_ids": [
+          "OBJ-S6-CRT-01",
+          "OBJ-S6-CRT-02",
+          "OBJ-S6-CRT-03"
+        ],
+        "progress_indicators": [
+          "Writes an argued essay citing evidence",
+          "Explains how they reached a big decision"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-MAT",
+    "category_id": "mathematics",
+    "basis": "NEP 2020 and NCF-FS 2022 foundational numeracy; NCF-SE 2023 progression; established mathematics education research.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "More, less, shapes and simple patterns in daily life",
+        "objective_ids": [
+          "OBJ-S1-MAT-01",
+          "OBJ-S1-MAT-02",
+          "OBJ-S1-MAT-03"
+        ],
+        "progress_indicators": [
+          "Asks for 'more'",
+          "Completes a 3-shape sorter"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Number sense and pre-math",
+        "objective_ids": [
+          "OBJ-S2-MAT-01",
+          "OBJ-S2-MAT-02",
+          "OBJ-S2-MAT-03",
+          "OBJ-S2-MAT-04"
+        ],
+        "progress_indicators": [
+          "Counts 10 objects accurately",
+          "Continues a red-blue pattern"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Place value and the four operations",
+        "objective_ids": [
+          "OBJ-S3-MAT-01",
+          "OBJ-S3-MAT-02",
+          "OBJ-S3-MAT-03",
+          "OBJ-S3-MAT-04"
+        ],
+        "progress_indicators": [
+          "Solves 2-digit addition mentally or on paper",
+          "Tells time to the nearest five minutes"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Multiplication, division, fractions and data",
+        "objective_ids": [
+          "OBJ-S4-MAT-01",
+          "OBJ-S4-MAT-02",
+          "OBJ-S4-MAT-03",
+          "OBJ-S4-MAT-04"
+        ],
+        "progress_indicators": [
+          "Uses fractions in cooking or sharing",
+          "Makes a graph from a survey"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Algebra, geometry and statistics",
+        "objective_ids": [
+          "OBJ-S5-MAT-01",
+          "OBJ-S5-MAT-02",
+          "OBJ-S5-MAT-03",
+          "OBJ-S5-MAT-04"
+        ],
+        "progress_indicators": [
+          "Solves a real problem with an equation",
+          "Calculates a discount or interest correctly"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Advanced and applied mathematics",
+        "objective_ids": [
+          "OBJ-S6-MAT-01",
+          "OBJ-S6-MAT-02",
+          "OBJ-S6-MAT-03",
+          "OBJ-S6-MAT-04"
+        ],
+        "progress_indicators": [
+          "Builds a budget or analysis in a spreadsheet",
+          "Explains what a statistic does and does not show"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-ART",
+    "category_id": "creativity_art",
+    "basis": "AAP Power of Play (2018); established early childhood and arts education practice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Sensory exploration of materials",
+        "objective_ids": [
+          "OBJ-S1-ART-01",
+          "OBJ-S1-ART-02",
+          "OBJ-S1-ART-03"
+        ],
+        "progress_indicators": [
+          "Enjoys messy play",
+          "Pretends to feed a doll or talk on a phone"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Pretend play and open-ended art",
+        "objective_ids": [
+          "OBJ-S2-ART-01",
+          "OBJ-S2-ART-02",
+          "OBJ-S2-ART-03"
+        ],
+        "progress_indicators": [
+          "Leads a pretend game with a storyline",
+          "Describes what they made"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Skill building and imaginative projects",
+        "objective_ids": [
+          "OBJ-S3-ART-01",
+          "OBJ-S3-ART-02",
+          "OBJ-S3-ART-03"
+        ],
+        "progress_indicators": [
+          "Mixes colours on purpose",
+          "Makes a small comic or invented game"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Personal style and design thinking",
+        "objective_ids": [
+          "OBJ-S4-ART-01",
+          "OBJ-S4-ART-02",
+          "OBJ-S4-ART-03"
+        ],
+        "progress_indicators": [
+          "Revises a project after feedback",
+          "Keeps a sketchbook or project folder"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Expression and identity",
+        "objective_ids": [
+          "OBJ-S5-ART-01",
+          "OBJ-S5-ART-02",
+          "OBJ-S5-ART-03"
+        ],
+        "progress_indicators": [
+          "Completes a portfolio piece",
+          "Discusses an artwork's meaning"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Creative mastery and contribution",
+        "objective_ids": [
+          "OBJ-S6-ART-01",
+          "OBJ-S6-ART-02",
+          "OBJ-S6-ART-03"
+        ],
+        "progress_indicators": [
+          "Exhibits, publishes or performs work",
+          "Leads a creative project"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-RDG",
+    "category_id": "reading_literature",
+    "basis": "AAP Literacy Promotion (2024); NEP 2020 foundational literacy; established reading research (phonological awareness, phonics, fluency, vocabulary, comprehension).",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Books as a loving daily habit",
+        "objective_ids": [
+          "OBJ-S1-RDG-01",
+          "OBJ-S1-RDG-02",
+          "OBJ-S1-RDG-03"
+        ],
+        "progress_indicators": [
+          "Brings a book to an adult",
+          "Points to pictures when named"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Print awareness and phonological awareness",
+        "objective_ids": [
+          "OBJ-S2-RDG-01",
+          "OBJ-S2-RDG-02",
+          "OBJ-S2-RDG-03",
+          "OBJ-S2-RDG-04"
+        ],
+        "progress_indicators": [
+          "Identifies words that rhyme",
+          "Pretend-reads a familiar book"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Decoding to fluent reading",
+        "objective_ids": [
+          "OBJ-S3-RDG-01",
+          "OBJ-S3-RDG-02",
+          "OBJ-S3-RDG-03",
+          "OBJ-S3-RDG-04"
+        ],
+        "progress_indicators": [
+          "Reads a short book aloud with few errors",
+          "Retells a story in order"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Reading for pleasure and learning",
+        "objective_ids": [
+          "OBJ-S4-RDG-01",
+          "OBJ-S4-RDG-02",
+          "OBJ-S4-RDG-03"
+        ],
+        "progress_indicators": [
+          "Reads at least one book a month by choice",
+          "Explains a character's motives"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Literary analysis and wide reading",
+        "objective_ids": [
+          "OBJ-S5-RDG-01",
+          "OBJ-S5-RDG-02",
+          "OBJ-S5-RDG-03"
+        ],
+        "progress_indicators": [
+          "Discusses a book's theme with evidence",
+          "Recommends books to others"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Lifelong reading",
+        "objective_ids": [
+          "OBJ-S6-RDG-01",
+          "OBJ-S6-RDG-02",
+          "OBJ-S6-RDG-03"
+        ],
+        "progress_indicators": [
+          "Keeps a reading list or journal",
+          "Reads beyond school requirements"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-LAN",
+    "category_id": "language_communication",
+    "basis": "Harvard serve and return; NEP 2020 home language and multilingualism; established language development research.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Serve-and-return talk",
+        "objective_ids": [
+          "OBJ-S1-LAN-01",
+          "OBJ-S1-LAN-02",
+          "OBJ-S1-LAN-03"
+        ],
+        "progress_indicators": [
+          "Uses 20 or more words by 2 years (wide variation)",
+          "Points and vocalises to share"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Conversation and storytelling",
+        "objective_ids": [
+          "OBJ-S2-LAN-01",
+          "OBJ-S2-LAN-02",
+          "OBJ-S2-LAN-03",
+          "OBJ-S2-LAN-04"
+        ],
+        "progress_indicators": [
+          "Keeps a conversation going for 3+ exchanges",
+          "Retells an event with two parts"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Expressive language and early writing",
+        "objective_ids": [
+          "OBJ-S3-LAN-01",
+          "OBJ-S3-LAN-02",
+          "OBJ-S3-LAN-03"
+        ],
+        "progress_indicators": [
+          "Writes a short story with a beginning, middle and end",
+          "Uses new words learned from books"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Structured writing and persuasive speech",
+        "objective_ids": [
+          "OBJ-S4-LAN-01",
+          "OBJ-S4-LAN-02",
+          "OBJ-S4-LAN-03"
+        ],
+        "progress_indicators": [
+          "Writes a one-page report",
+          "Gives a 2-minute talk"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Voice, debate and multilingual confidence",
+        "objective_ids": [
+          "OBJ-S5-LAN-01",
+          "OBJ-S5-LAN-02",
+          "OBJ-S5-LAN-03",
+          "OBJ-S5-LAN-04"
+        ],
+        "progress_indicators": [
+          "Takes part in a debate or discussion club",
+          "Writes for a real audience"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Professional and civic communication",
+        "objective_ids": [
+          "OBJ-S6-LAN-01",
+          "OBJ-S6-LAN-02",
+          "OBJ-S6-LAN-03"
+        ],
+        "progress_indicators": [
+          "Writes a strong application essay",
+          "Conducts an interview or meeting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-SPT",
+    "category_id": "sports_fitness",
+    "basis": "WHO 2020; AAP clinical report on sports specialisation (2016); WHO drowning prevention guideline (2021).",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Active play every day",
+        "objective_ids": [
+          "OBJ-S1-SPT-01",
+          "OBJ-S1-SPT-02"
+        ],
+        "progress_indicators": [
+          "Active many times a day"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Fun movement and fundamental skills",
+        "objective_ids": [
+          "OBJ-S2-SPT-01",
+          "OBJ-S2-SPT-02",
+          "OBJ-S2-SPT-03"
+        ],
+        "progress_indicators": [
+          "Joins chasing and ball games happily",
+          "Comfortable in shallow water with an adult"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Sampling many sports",
+        "objective_ids": [
+          "OBJ-S3-SPT-01",
+          "OBJ-S3-SPT-02",
+          "OBJ-S3-SPT-03"
+        ],
+        "progress_indicators": [
+          "Tries at least three different activities in a year",
+          "Swims a short distance with supervision"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Skill development and teamwork",
+        "objective_ids": [
+          "OBJ-S4-SPT-01",
+          "OBJ-S4-SPT-02",
+          "OBJ-S4-SPT-03"
+        ],
+        "progress_indicators": [
+          "Explains a basic tactic",
+          "Practises a skill outside training"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Training, competition and enjoyment",
+        "objective_ids": [
+          "OBJ-S5-SPT-01",
+          "OBJ-S5-SPT-02",
+          "OBJ-S5-SPT-03"
+        ],
+        "progress_indicators": [
+          "Keeps a training routine they enjoy",
+          "Takes rest when injured"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Lifelong active lifestyle",
+        "objective_ids": [
+          "OBJ-S6-SPT-01",
+          "OBJ-S6-SPT-02",
+          "OBJ-S6-SPT-03"
+        ],
+        "progress_indicators": [
+          "Stays active through exam years",
+          "Helps organise a game or event"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-MUS",
+    "category_id": "music",
+    "basis": "Established music education practice; research on early music engagement and language and attention links is promising but effects on general intelligence are not established.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Listening, moving and making sounds",
+        "objective_ids": [
+          "OBJ-S1-MUS-01",
+          "OBJ-S1-MUS-02",
+          "OBJ-S1-MUS-03"
+        ],
+        "progress_indicators": [
+          "Bounces to a beat",
+          "Asks for favourite songs"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Singing, rhythm and simple instruments",
+        "objective_ids": [
+          "OBJ-S2-MUS-01",
+          "OBJ-S2-MUS-02",
+          "OBJ-S2-MUS-03"
+        ],
+        "progress_indicators": [
+          "Claps along to a steady beat",
+          "Sings a song from memory"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Musical skills and first instrument trials",
+        "objective_ids": [
+          "OBJ-S3-MUS-01",
+          "OBJ-S3-MUS-02",
+          "OBJ-S3-MUS-03"
+        ],
+        "progress_indicators": [
+          "Plays a simple tune",
+          "Names instruments by sound"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Practice and reading music",
+        "objective_ids": [
+          "OBJ-S4-MUS-01",
+          "OBJ-S4-MUS-02",
+          "OBJ-S4-MUS-03"
+        ],
+        "progress_indicators": [
+          "Practises several times a week",
+          "Performs a piece"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Ensemble, genre and creation",
+        "objective_ids": [
+          "OBJ-S5-MUS-01",
+          "OBJ-S5-MUS-02",
+          "OBJ-S5-MUS-03"
+        ],
+        "progress_indicators": [
+          "Writes or arranges a song",
+          "Plays with others regularly"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Personal musical life",
+        "objective_ids": [
+          "OBJ-S6-MUS-01",
+          "OBJ-S6-MUS-02",
+          "OBJ-S6-MUS-03"
+        ],
+        "progress_indicators": [
+          "Performs or shares work publicly",
+          "Maintains practice by choice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-DNC",
+    "category_id": "dance_movement",
+    "basis": "Established early childhood and dance education practice; counts toward WHO activity guidance.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Free movement to music",
+        "objective_ids": [
+          "OBJ-S1-DNC-01",
+          "OBJ-S1-DNC-02"
+        ],
+        "progress_indicators": [
+          "Moves when music plays"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Rhythm and expressive movement",
+        "objective_ids": [
+          "OBJ-S2-DNC-01",
+          "OBJ-S2-DNC-02",
+          "OBJ-S2-DNC-03"
+        ],
+        "progress_indicators": [
+          "Changes movement when tempo changes"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Sequences and simple choreography",
+        "objective_ids": [
+          "OBJ-S3-DNC-01",
+          "OBJ-S3-DNC-02",
+          "OBJ-S3-DNC-03"
+        ],
+        "progress_indicators": [
+          "Remembers an 8-count sequence",
+          "Performs a short dance"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Technique and style",
+        "objective_ids": [
+          "OBJ-S4-DNC-01",
+          "OBJ-S4-DNC-02",
+          "OBJ-S4-DNC-03"
+        ],
+        "progress_indicators": [
+          "Holds positions with control",
+          "Performs at an event"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Expression and choreography",
+        "objective_ids": [
+          "OBJ-S5-DNC-01",
+          "OBJ-S5-DNC-02",
+          "OBJ-S5-DNC-03"
+        ],
+        "progress_indicators": [
+          "Choreographs a piece for friends"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Advanced or recreational dance",
+        "objective_ids": [
+          "OBJ-S6-DNC-01",
+          "OBJ-S6-DNC-02"
+        ],
+        "progress_indicators": [
+          "Leads a session or performance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-SCI",
+    "category_id": "science",
+    "basis": "NCF-SE 2023 science progression; established inquiry-based science education practice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Sensory exploration",
+        "objective_ids": [
+          "OBJ-S1-SCI-01",
+          "OBJ-S1-SCI-02"
+        ],
+        "progress_indicators": [
+          "Shows curiosity about new objects"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Observing and predicting",
+        "objective_ids": [
+          "OBJ-S2-SCI-01",
+          "OBJ-S2-SCI-02",
+          "OBJ-S2-SCI-03"
+        ],
+        "progress_indicators": [
+          "Makes a prediction and checks it",
+          "Describes changes they see"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Life, materials, forces and the body",
+        "objective_ids": [
+          "OBJ-S3-SCI-01",
+          "OBJ-S3-SCI-02",
+          "OBJ-S3-SCI-03",
+          "OBJ-S3-SCI-04"
+        ],
+        "progress_indicators": [
+          "Keeps an observation diary for two weeks",
+          "Explains why something floated"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Experiments and fair tests",
+        "objective_ids": [
+          "OBJ-S4-SCI-01",
+          "OBJ-S4-SCI-02",
+          "OBJ-S4-SCI-03"
+        ],
+        "progress_indicators": [
+          "Runs a fair test and explains the result",
+          "Builds a simple circuit"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Scientific reasoning and the big ideas",
+        "objective_ids": [
+          "OBJ-S5-SCI-01",
+          "OBJ-S5-SCI-02",
+          "OBJ-S5-SCI-03"
+        ],
+        "progress_indicators": [
+          "Completes a science fair-style project",
+          "Explains a scientific controversy fairly"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Independent research",
+        "objective_ids": [
+          "OBJ-S6-SCI-01",
+          "OBJ-S6-SCI-02",
+          "OBJ-S6-SCI-03"
+        ],
+        "progress_indicators": [
+          "Presents an investigation with data and limitations"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-TEC",
+    "category_id": "technology_engineering",
+    "basis": "Established STEM education practice; engineering design process.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Cause and effect with simple mechanisms",
+        "objective_ids": [
+          "OBJ-S1-TEC-01",
+          "OBJ-S1-TEC-02"
+        ],
+        "progress_indicators": [
+          "Explores how toys work"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Building and how everyday things work",
+        "objective_ids": [
+          "OBJ-S2-TEC-01",
+          "OBJ-S2-TEC-02",
+          "OBJ-S2-TEC-03"
+        ],
+        "progress_indicators": [
+          "Builds a stable structure",
+          "Explains what a tool is for"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Simple machines and design",
+        "objective_ids": [
+          "OBJ-S3-TEC-01",
+          "OBJ-S3-TEC-02",
+          "OBJ-S3-TEC-03"
+        ],
+        "progress_indicators": [
+          "Builds a working ramp or pulley",
+          "Improves a design after testing"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Engineering design and electronics basics",
+        "objective_ids": [
+          "OBJ-S4-TEC-01",
+          "OBJ-S4-TEC-02",
+          "OBJ-S4-TEC-03"
+        ],
+        "progress_indicators": [
+          "Completes a working build",
+          "Documents design iterations"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Robotics, making and prototyping",
+        "objective_ids": [
+          "OBJ-S5-TEC-01",
+          "OBJ-S5-TEC-02",
+          "OBJ-S5-TEC-03"
+        ],
+        "progress_indicators": [
+          "Builds a robot or device that performs a task"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Advanced projects and technology ethics",
+        "objective_ids": [
+          "OBJ-S6-TEC-01",
+          "OBJ-S6-TEC-02",
+          "OBJ-S6-TEC-03"
+        ],
+        "progress_indicators": [
+          "Presents a finished project to an audience"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-COD",
+    "category_id": "coding_ai",
+    "basis": "CSTA K-12 Computer Science Standards (2017); UNESCO AI competency framework for students (2024); UNESCO generative AI guidance (2023) minimum age 13 for independent use.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Sequence and routine (no screens)",
+        "objective_ids": [
+          "OBJ-S1-COD-01"
+        ],
+        "progress_indicators": [
+          "Anticipates the next step in a routine"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Unplugged sequencing and patterns",
+        "objective_ids": [
+          "OBJ-S2-COD-01",
+          "OBJ-S2-COD-02",
+          "OBJ-S2-COD-03"
+        ],
+        "progress_indicators": [
+          "Guides a parent 'robot' across a room with commands"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Algorithms and block coding",
+        "objective_ids": [
+          "OBJ-S3-COD-01",
+          "OBJ-S3-COD-02",
+          "OBJ-S3-COD-03",
+          "OBJ-S3-COD-04"
+        ],
+        "progress_indicators": [
+          "Makes a short animation or game",
+          "Finds and fixes a bug"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Programming concepts and data",
+        "objective_ids": [
+          "OBJ-S4-COD-01",
+          "OBJ-S4-COD-02",
+          "OBJ-S4-COD-03",
+          "OBJ-S4-COD-04"
+        ],
+        "progress_indicators": [
+          "Builds a game with score and conditions",
+          "Explains why an AI might make a mistake"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Text-based programming and responsible AI use",
+        "objective_ids": [
+          "OBJ-S5-COD-01",
+          "OBJ-S5-COD-02",
+          "OBJ-S5-COD-03",
+          "OBJ-S5-COD-04"
+        ],
+        "progress_indicators": [
+          "Writes a working program of 50+ lines",
+          "Fact-checks an AI answer"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Advanced computing and AI literacy",
+        "objective_ids": [
+          "OBJ-S6-COD-01",
+          "OBJ-S6-COD-02",
+          "OBJ-S6-COD-03",
+          "OBJ-S6-COD-04"
+        ],
+        "progress_indicators": [
+          "Publishes a project with documentation",
+          "Explains limits and risks of an AI system"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-AST",
+    "category_id": "astronomy",
+    "basis": "Established science education practice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Day, night, sun and moon",
+        "objective_ids": [
+          "OBJ-S1-AST-01",
+          "OBJ-S1-AST-02"
+        ],
+        "progress_indicators": [
+          "Points to the moon"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Sky watching and wonder",
+        "objective_ids": [
+          "OBJ-S2-AST-01",
+          "OBJ-S2-AST-02",
+          "OBJ-S2-AST-03"
+        ],
+        "progress_indicators": [
+          "Draws the moon's shape on different nights"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Our solar system",
+        "objective_ids": [
+          "OBJ-S3-AST-01",
+          "OBJ-S3-AST-02",
+          "OBJ-S3-AST-03"
+        ],
+        "progress_indicators": [
+          "Models day and night with a torch and ball"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Scale, seasons and space exploration",
+        "objective_ids": [
+          "OBJ-S4-AST-01",
+          "OBJ-S4-AST-02",
+          "OBJ-S4-AST-03"
+        ],
+        "progress_indicators": [
+          "Builds a scale model of distances",
+          "Explains moon phases"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Stars, galaxies and the universe",
+        "objective_ids": [
+          "OBJ-S5-AST-01",
+          "OBJ-S5-AST-02",
+          "OBJ-S5-AST-03"
+        ],
+        "progress_indicators": [
+          "Finds constellations independently"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Cosmology and space science",
+        "objective_ids": [
+          "OBJ-S6-AST-01",
+          "OBJ-S6-AST-02",
+          "OBJ-S6-AST-03"
+        ],
+        "progress_indicators": [
+          "Completes an astronomy project or observation log"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-WLD",
+    "category_id": "world_knowledge",
+    "basis": "NCF-SE 2023 social sciences progression; established practice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "My family and my home",
+        "objective_ids": [
+          "OBJ-S1-WLD-01"
+        ],
+        "progress_indicators": [
+          "Names family members in photos"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "My neighbourhood and community",
+        "objective_ids": [
+          "OBJ-S2-WLD-01",
+          "OBJ-S2-WLD-02",
+          "OBJ-S2-WLD-03"
+        ],
+        "progress_indicators": [
+          "Describes the way to a nearby place"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Maps, India and the world",
+        "objective_ids": [
+          "OBJ-S3-WLD-01",
+          "OBJ-S3-WLD-02",
+          "OBJ-S3-WLD-03",
+          "OBJ-S3-WLD-04"
+        ],
+        "progress_indicators": [
+          "Finds their state and city on a map",
+          "Makes a family timeline"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Civilisations and how societies work",
+        "objective_ids": [
+          "OBJ-S4-WLD-01",
+          "OBJ-S4-WLD-02",
+          "OBJ-S4-WLD-03"
+        ],
+        "progress_indicators": [
+          "Presents on a civilisation",
+          "Explains how a local government works"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Modern history, global issues and civics",
+        "objective_ids": [
+          "OBJ-S5-WLD-01",
+          "OBJ-S5-WLD-02",
+          "OBJ-S5-WLD-03"
+        ],
+        "progress_indicators": [
+          "Writes about a historical event from two perspectives"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Global citizenship",
+        "objective_ids": [
+          "OBJ-S6-WLD-01",
+          "OBJ-S6-WLD-02",
+          "OBJ-S6-WLD-03"
+        ],
+        "progress_indicators": [
+          "Discusses a policy issue using evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-FIN",
+    "category_id": "financial_literacy",
+    "basis": "Jump$tart and CEE National Standards for Personal Financial Education (2021); established practice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "None needed yet",
+        "objective_ids": [
+          "OBJ-S1-FIN-01"
+        ],
+        "progress_indicators": [
+          "Hands objects back and forth in play"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Money exists and is exchanged",
+        "objective_ids": [
+          "OBJ-S2-FIN-01",
+          "OBJ-S2-FIN-02",
+          "OBJ-S2-FIN-03"
+        ],
+        "progress_indicators": [
+          "Plays shop and 'pays' for items"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Counting money, needs and wants",
+        "objective_ids": [
+          "OBJ-S3-FIN-01",
+          "OBJ-S3-FIN-02",
+          "OBJ-S3-FIN-03"
+        ],
+        "progress_indicators": [
+          "Saves for a toy over several weeks",
+          "Sorts items into needs and wants"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Budgeting, earning and banking",
+        "objective_ids": [
+          "OBJ-S4-FIN-01",
+          "OBJ-S4-FIN-02",
+          "OBJ-S4-FIN-03",
+          "OBJ-S4-FIN-04"
+        ],
+        "progress_indicators": [
+          "Keeps a simple spending record",
+          "Compares unit prices in a shop"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Banking, digital money and scams",
+        "objective_ids": [
+          "OBJ-S5-FIN-01",
+          "OBJ-S5-FIN-02",
+          "OBJ-S5-FIN-03",
+          "OBJ-S5-FIN-04"
+        ],
+        "progress_indicators": [
+          "Spots a scam message",
+          "Calculates compound growth of savings"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Independent financial life",
+        "objective_ids": [
+          "OBJ-S6-FIN-01",
+          "OBJ-S6-FIN-02",
+          "OBJ-S6-FIN-03",
+          "OBJ-S6-FIN-04"
+        ],
+        "progress_indicators": [
+          "Tracks monthly spending",
+          "Explains the true cost of a loan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-EMO",
+    "category_id": "emotional_intelligence",
+    "basis": "CASEL framework (self-awareness, self-management); Harvard Center on the Developing Child; established practice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Co-regulation with a calm adult",
+        "objective_ids": [
+          "OBJ-S1-EMO-01",
+          "OBJ-S1-EMO-02"
+        ],
+        "progress_indicators": [
+          "Calms with a cuddle or familiar routine"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Naming feelings and early coping",
+        "objective_ids": [
+          "OBJ-S2-EMO-01",
+          "OBJ-S2-EMO-02",
+          "OBJ-S2-EMO-03"
+        ],
+        "progress_indicators": [
+          "Says 'I feel angry' sometimes instead of hitting"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Understanding and managing emotions",
+        "objective_ids": [
+          "OBJ-S3-EMO-01",
+          "OBJ-S3-EMO-02",
+          "OBJ-S3-EMO-03"
+        ],
+        "progress_indicators": [
+          "Uses a strategy with one reminder"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Self-awareness and stress",
+        "objective_ids": [
+          "OBJ-S4-EMO-01",
+          "OBJ-S4-EMO-02",
+          "OBJ-S4-EMO-03"
+        ],
+        "progress_indicators": [
+          "Describes what helps when stressed"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Identity, self-esteem and emotional regulation",
+        "objective_ids": [
+          "OBJ-S5-EMO-01",
+          "OBJ-S5-EMO-02",
+          "OBJ-S5-EMO-03"
+        ],
+        "progress_indicators": [
+          "Talks to a trusted adult when struggling"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Emotional maturity",
+        "objective_ids": [
+          "OBJ-S6-EMO-01",
+          "OBJ-S6-EMO-02",
+          "OBJ-S6-EMO-03"
+        ],
+        "progress_indicators": [
+          "Recovers from setbacks with a plan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-VAL",
+    "category_id": "morality_values",
+    "basis": "Established moral development research; CASEL responsible decision-making.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Gentle hands and simple limits",
+        "objective_ids": [
+          "OBJ-S1-VAL-01",
+          "OBJ-S1-VAL-02"
+        ],
+        "progress_indicators": [
+          "Stops when told 'gentle' most times"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Kindness, sharing and fairness",
+        "objective_ids": [
+          "OBJ-S2-VAL-01",
+          "OBJ-S2-VAL-02",
+          "OBJ-S2-VAL-03"
+        ],
+        "progress_indicators": [
+          "Offers help unprompted sometimes"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Honesty, responsibility and empathy",
+        "objective_ids": [
+          "OBJ-S3-VAL-01",
+          "OBJ-S3-VAL-02",
+          "OBJ-S3-VAL-03"
+        ],
+        "progress_indicators": [
+          "Owns up to a mistake"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Justice and personal values",
+        "objective_ids": [
+          "OBJ-S4-VAL-01",
+          "OBJ-S4-VAL-02",
+          "OBJ-S4-VAL-03"
+        ],
+        "progress_indicators": [
+          "Defends a friend or includes a left-out child"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Ethical reasoning",
+        "objective_ids": [
+          "OBJ-S5-VAL-01",
+          "OBJ-S5-VAL-02",
+          "OBJ-S5-VAL-03"
+        ],
+        "progress_indicators": [
+          "Discusses a dilemma considering several views"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Principled adulthood",
+        "objective_ids": [
+          "OBJ-S6-VAL-01",
+          "OBJ-S6-VAL-02",
+          "OBJ-S6-VAL-03"
+        ],
+        "progress_indicators": [
+          "Takes action for a cause"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-SOC",
+    "category_id": "social_skills",
+    "basis": "CASEL (social awareness, relationship skills); established developmental research.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Being near others",
+        "objective_ids": [
+          "OBJ-S1-SOC-01",
+          "OBJ-S1-SOC-02"
+        ],
+        "progress_indicators": [
+          "Watches and copies other children"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Playing together",
+        "objective_ids": [
+          "OBJ-S2-SOC-01",
+          "OBJ-S2-SOC-02",
+          "OBJ-S2-SOC-03"
+        ],
+        "progress_indicators": [
+          "Plays cooperatively for 10+ minutes"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Friendships and teamwork",
+        "objective_ids": [
+          "OBJ-S3-SOC-01",
+          "OBJ-S3-SOC-02",
+          "OBJ-S3-SOC-03"
+        ],
+        "progress_indicators": [
+          "Has one or more regular friends"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Conflict resolution and loyalty",
+        "objective_ids": [
+          "OBJ-S4-SOC-01",
+          "OBJ-S4-SOC-02",
+          "OBJ-S4-SOC-03"
+        ],
+        "progress_indicators": [
+          "Solves a conflict without adult help"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Healthy relationships",
+        "objective_ids": [
+          "OBJ-S5-SOC-01",
+          "OBJ-S5-SOC-02",
+          "OBJ-S5-SOC-03"
+        ],
+        "progress_indicators": [
+          "Says no to peers when needed"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Adult relationships and networks",
+        "objective_ids": [
+          "OBJ-S6-SOC-01",
+          "OBJ-S6-SOC-02",
+          "OBJ-S6-SOC-03"
+        ],
+        "progress_indicators": [
+          "Networks with a mentor or professional"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-PRA",
+    "category_id": "practical_life",
+    "basis": "Established Montessori-style practical life practice; Bright Futures developmental guidance.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Helping and self-feeding",
+        "objective_ids": [
+          "OBJ-S1-PRA-01",
+          "OBJ-S1-PRA-02",
+          "OBJ-S1-PRA-03"
+        ],
+        "progress_indicators": [
+          "Puts toys away with help"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Self-care and small chores",
+        "objective_ids": [
+          "OBJ-S2-PRA-01",
+          "OBJ-S2-PRA-02",
+          "OBJ-S2-PRA-03"
+        ],
+        "progress_indicators": [
+          "Does one chore daily with a reminder"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Independent routines",
+        "objective_ids": [
+          "OBJ-S3-PRA-01",
+          "OBJ-S3-PRA-02",
+          "OBJ-S3-PRA-03"
+        ],
+        "progress_indicators": [
+          "Morning routine with few reminders"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Household skills and time",
+        "objective_ids": [
+          "OBJ-S4-PRA-01",
+          "OBJ-S4-PRA-02",
+          "OBJ-S4-PRA-03",
+          "OBJ-S4-PRA-04"
+        ],
+        "progress_indicators": [
+          "Plans their week with a calendar"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Running parts of the household",
+        "objective_ids": [
+          "OBJ-S5-PRA-01",
+          "OBJ-S5-PRA-02",
+          "OBJ-S5-PRA-03"
+        ],
+        "progress_indicators": [
+          "Shops for a list within budget"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Ready to live independently",
+        "objective_ids": [
+          "OBJ-S6-PRA-01",
+          "OBJ-S6-PRA-02",
+          "OBJ-S6-PRA-03"
+        ],
+        "progress_indicators": [
+          "Runs the household for a weekend"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-NAT",
+    "category_id": "nature_environment",
+    "basis": "Established environmental education practice; NCF-SE 2023 environmental education.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Being outdoors",
+        "objective_ids": [
+          "OBJ-S1-NAT-01",
+          "OBJ-S1-NAT-02"
+        ],
+        "progress_indicators": [
+          "Enjoys time outside daily"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Noticing and caring",
+        "objective_ids": [
+          "OBJ-S2-NAT-01",
+          "OBJ-S2-NAT-02",
+          "OBJ-S2-NAT-03"
+        ],
+        "progress_indicators": [
+          "Waters a plant regularly with reminders"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Habitats and life cycles",
+        "objective_ids": [
+          "OBJ-S3-NAT-01",
+          "OBJ-S3-NAT-02",
+          "OBJ-S3-NAT-03"
+        ],
+        "progress_indicators": [
+          "Keeps a nature journal"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Ecosystems and conservation",
+        "objective_ids": [
+          "OBJ-S4-NAT-01",
+          "OBJ-S4-NAT-02",
+          "OBJ-S4-NAT-03"
+        ],
+        "progress_indicators": [
+          "Leads a home recycling or composting system"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Climate and sustainability",
+        "objective_ids": [
+          "OBJ-S5-NAT-01",
+          "OBJ-S5-NAT-02",
+          "OBJ-S5-NAT-03"
+        ],
+        "progress_indicators": [
+          "Completes a sustainability project"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Environmental citizenship",
+        "objective_ids": [
+          "OBJ-S6-NAT-01",
+          "OBJ-S6-NAT-02",
+          "OBJ-S6-NAT-03"
+        ],
+        "progress_indicators": [
+          "Takes sustained action for the environment"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-LEA",
+    "category_id": "leadership_confidence",
+    "basis": "Established practice; CASEL relationship skills and responsible decision-making.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Feeling safe to try",
+        "objective_ids": [
+          "OBJ-S1-LEA-01",
+          "OBJ-S1-LEA-02"
+        ],
+        "progress_indicators": [
+          "Explores new places when a parent is near"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Speaking up and helping",
+        "objective_ids": [
+          "OBJ-S2-LEA-01",
+          "OBJ-S2-LEA-02",
+          "OBJ-S2-LEA-03"
+        ],
+        "progress_indicators": [
+          "Shows and tells to family"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Confidence through competence",
+        "objective_ids": [
+          "OBJ-S3-LEA-01",
+          "OBJ-S3-LEA-02",
+          "OBJ-S3-LEA-03"
+        ],
+        "progress_indicators": [
+          "Volunteers to answer or present"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Initiative and responsibility",
+        "objective_ids": [
+          "OBJ-S4-LEA-01",
+          "OBJ-S4-LEA-02",
+          "OBJ-S4-LEA-03"
+        ],
+        "progress_indicators": [
+          "Organises a game, club or event"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Leadership roles",
+        "objective_ids": [
+          "OBJ-S5-LEA-01",
+          "OBJ-S5-LEA-02",
+          "OBJ-S5-LEA-03"
+        ],
+        "progress_indicators": [
+          "Holds a leadership role"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Adult leadership and self-advocacy",
+        "objective_ids": [
+          "OBJ-S6-LEA-01",
+          "OBJ-S6-LEA-02",
+          "OBJ-S6-LEA-03"
+        ],
+        "progress_indicators": [
+          "Leads a project to completion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-GEN",
+    "category_id": "general_knowledge",
+    "basis": "Established practice: curiosity-driven learning and family conversation.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Naming the world",
+        "objective_ids": [
+          "OBJ-S1-GEN-01",
+          "OBJ-S1-GEN-02"
+        ],
+        "progress_indicators": [
+          "Points and looks for names"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Why questions",
+        "objective_ids": [
+          "OBJ-S2-GEN-01",
+          "OBJ-S2-GEN-02"
+        ],
+        "progress_indicators": [
+          "Asks many why questions"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Facts and how things work",
+        "objective_ids": [
+          "OBJ-S3-GEN-01",
+          "OBJ-S3-GEN-02"
+        ],
+        "progress_indicators": [
+          "Shares a new fact each week"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Research habits",
+        "objective_ids": [
+          "OBJ-S4-GEN-01",
+          "OBJ-S4-GEN-02",
+          "OBJ-S4-GEN-03"
+        ],
+        "progress_indicators": [
+          "Researches a question independently"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Informed curiosity",
+        "objective_ids": [
+          "OBJ-S5-GEN-01",
+          "OBJ-S5-GEN-02",
+          "OBJ-S5-GEN-03"
+        ],
+        "progress_indicators": [
+          "Discusses news with context"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Broad understanding",
+        "objective_ids": [
+          "OBJ-S6-GEN-01",
+          "OBJ-S6-GEN-02",
+          "OBJ-S6-GEN-03"
+        ],
+        "progress_indicators": [
+          "Reads or listens to quality long-form content regularly"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-HLT",
+    "category_id": "health_body",
+    "basis": "AAP Bright Futures; UNESCO ITGSE (2018) for age-appropriate body and puberty education.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Body parts and hygiene routines",
+        "objective_ids": [
+          "OBJ-S1-HLT-01",
+          "OBJ-S1-HLT-02"
+        ],
+        "progress_indicators": [
+          "Points to body parts when named"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Healthy habits",
+        "objective_ids": [
+          "OBJ-S2-HLT-01",
+          "OBJ-S2-HLT-02",
+          "OBJ-S2-HLT-03"
+        ],
+        "progress_indicators": [
+          "Washes hands before eating with reminders"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "How the body works",
+        "objective_ids": [
+          "OBJ-S3-HLT-01",
+          "OBJ-S3-HLT-02",
+          "OBJ-S3-HLT-03"
+        ],
+        "progress_indicators": [
+          "Explains why we wash hands"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Puberty preparation",
+        "objective_ids": [
+          "OBJ-S4-HLT-01",
+          "OBJ-S4-HLT-02",
+          "OBJ-S4-HLT-03"
+        ],
+        "progress_indicators": [
+          "Can ask a parent or doctor about body changes"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Adolescent health",
+        "objective_ids": [
+          "OBJ-S5-HLT-01",
+          "OBJ-S5-HLT-02",
+          "OBJ-S5-HLT-03"
+        ],
+        "progress_indicators": [
+          "Makes informed health choices"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Managing own health",
+        "objective_ids": [
+          "OBJ-S6-HLT-01",
+          "OBJ-S6-HLT-02",
+          "OBJ-S6-HLT-03"
+        ],
+        "progress_indicators": [
+          "Manages own health appointments"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-SAF",
+    "category_id": "personal_safety",
+    "basis": "UNESCO ITGSE (2018); AAP safety guidance; IAP 2022 digital wellness; established child protection practice. In India, CHILDLINE 1098 (now integrated with 112) is the child helpline.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Safe environment (adult responsibility)",
+        "objective_ids": [
+          "OBJ-S1-SAF-01"
+        ],
+        "progress_indicators": [
+          "Stops at 'stop' most times"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Body safety and basic rules",
+        "objective_ids": [
+          "OBJ-S2-SAF-01",
+          "OBJ-S2-SAF-02",
+          "OBJ-S2-SAF-03",
+          "OBJ-S2-SAF-04"
+        ],
+        "progress_indicators": [
+          "Recites a parent's phone number",
+          "Names a trusted adult"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Safety rules and trusted adults",
+        "objective_ids": [
+          "OBJ-S3-SAF-01",
+          "OBJ-S3-SAF-02",
+          "OBJ-S3-SAF-03",
+          "OBJ-S3-SAF-04"
+        ],
+        "progress_indicators": [
+          "Explains what to do if lost"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Independence with safety",
+        "objective_ids": [
+          "OBJ-S4-SAF-01",
+          "OBJ-S4-SAF-02",
+          "OBJ-S4-SAF-03"
+        ],
+        "progress_indicators": [
+          "Knows when and how to call emergency number 112"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Online and social safety",
+        "objective_ids": [
+          "OBJ-S5-SAF-01",
+          "OBJ-S5-SAF-02",
+          "OBJ-S5-SAF-03"
+        ],
+        "progress_indicators": [
+          "Reviews privacy settings with a parent"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Adult safety",
+        "objective_ids": [
+          "OBJ-S6-SAF-01",
+          "OBJ-S6-SAF-02",
+          "OBJ-S6-SAF-03"
+        ],
+        "progress_indicators": [
+          "Shares travel plans and has emergency contacts"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-DIG",
+    "category_id": "digital_media",
+    "basis": "IAP 2022 screen time and digital wellness guidelines; AAP Family Media Plan; WHO 2019.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "No screens; real-world interaction",
+        "objective_ids": [
+          "OBJ-S1-DIG-01"
+        ],
+        "progress_indicators": [
+          "Screen-free days"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Limited, co-viewed quality media",
+        "objective_ids": [
+          "OBJ-S2-DIG-01",
+          "OBJ-S2-DIG-02"
+        ],
+        "progress_indicators": [
+          "Accepts screen-off transitions with a warning"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Healthy habits and first media literacy",
+        "objective_ids": [
+          "OBJ-S3-DIG-01",
+          "OBJ-S3-DIG-02",
+          "OBJ-S3-DIG-03"
+        ],
+        "progress_indicators": [
+          "Spots an advert in a show"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Digital citizenship",
+        "objective_ids": [
+          "OBJ-S4-DIG-01",
+          "OBJ-S4-DIG-02",
+          "OBJ-S4-DIG-03"
+        ],
+        "progress_indicators": [
+          "Tells a parent about a worrying online experience"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Social media and self-regulation",
+        "objective_ids": [
+          "OBJ-S5-DIG-01",
+          "OBJ-S5-DIG-02",
+          "OBJ-S5-DIG-03"
+        ],
+        "progress_indicators": [
+          "Uses app timers or do-not-disturb by choice"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Self-managed digital life",
+        "objective_ids": [
+          "OBJ-S6-DIG-01",
+          "OBJ-S6-DIG-02",
+          "OBJ-S6-DIG-03"
+        ],
+        "progress_indicators": [
+          "Takes breaks from devices without prompting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-MWB",
+    "category_id": "mental_wellbeing",
+    "basis": "Harvard Center on the Developing Child (resilience); CASEL; established clinical practice. Not a substitute for professional care.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Secure attachment",
+        "objective_ids": [
+          "OBJ-S1-MWB-01"
+        ],
+        "progress_indicators": [
+          "Seeks parent for comfort"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Feeling safe and soothed",
+        "objective_ids": [
+          "OBJ-S2-MWB-01",
+          "OBJ-S2-MWB-02"
+        ],
+        "progress_indicators": [
+          "Uses breathing with an adult"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Coping skills",
+        "objective_ids": [
+          "OBJ-S3-MWB-01",
+          "OBJ-S3-MWB-02",
+          "OBJ-S3-MWB-03"
+        ],
+        "progress_indicators": [
+          "Names something good each day"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Stress awareness",
+        "objective_ids": [
+          "OBJ-S4-MWB-01",
+          "OBJ-S4-MWB-02",
+          "OBJ-S4-MWB-03"
+        ],
+        "progress_indicators": [
+          "Asks for a break when overwhelmed"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Mental health literacy",
+        "objective_ids": [
+          "OBJ-S5-MWB-01",
+          "OBJ-S5-MWB-02",
+          "OBJ-S5-MWB-03"
+        ],
+        "progress_indicators": [
+          "Knows a helpline and trusted adults"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Self-care and help-seeking",
+        "objective_ids": [
+          "OBJ-S6-MWB-01",
+          "OBJ-S6-MWB-02",
+          "OBJ-S6-MWB-03"
+        ],
+        "progress_indicators": [
+          "Has a personal wellbeing plan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-LRN",
+    "category_id": "learning_skills",
+    "basis": "Established learning science: retrieval practice, spaced practice and metacognition; growth mindset research shows modest effects.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Exploration",
+        "objective_ids": [
+          "OBJ-S1-LRN-01"
+        ],
+        "progress_indicators": [
+          "Focuses on a toy for a few minutes"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Attention and persistence in play",
+        "objective_ids": [
+          "OBJ-S2-LRN-01",
+          "OBJ-S2-LRN-02"
+        ],
+        "progress_indicators": [
+          "Completes a puzzle after struggling"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "School habits",
+        "objective_ids": [
+          "OBJ-S3-LRN-01",
+          "OBJ-S3-LRN-02",
+          "OBJ-S3-LRN-03"
+        ],
+        "progress_indicators": [
+          "Starts homework with one reminder"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Study skills",
+        "objective_ids": [
+          "OBJ-S4-LRN-01",
+          "OBJ-S4-LRN-02",
+          "OBJ-S4-LRN-03"
+        ],
+        "progress_indicators": [
+          "Uses flashcards or quizzes for revision"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Independent learning",
+        "objective_ids": [
+          "OBJ-S5-LRN-01",
+          "OBJ-S5-LRN-02",
+          "OBJ-S5-LRN-03"
+        ],
+        "progress_indicators": [
+          "Keeps a revision timetable"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Lifelong learning",
+        "objective_ids": [
+          "OBJ-S6-LRN-01",
+          "OBJ-S6-LRN-02",
+          "OBJ-S6-LRN-03"
+        ],
+        "progress_indicators": [
+          "Completes a self-chosen course"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-PLY",
+    "category_id": "free_play",
+    "basis": "AAP Power of Play (2018); WHO 2019; NCF-FS 2022 play-based learning.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Child-led exploration",
+        "objective_ids": [
+          "OBJ-S1-PLY-01"
+        ],
+        "progress_indicators": [
+          "Explores without constant direction"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Imaginative and outdoor play",
+        "objective_ids": [
+          "OBJ-S2-PLY-01",
+          "OBJ-S2-PLY-02"
+        ],
+        "progress_indicators": [
+          "Invents games alone or with others"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Games, adventure and boredom",
+        "objective_ids": [
+          "OBJ-S3-PLY-01",
+          "OBJ-S3-PLY-02",
+          "OBJ-S3-PLY-03"
+        ],
+        "progress_indicators": [
+          "Finds something to do when bored"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Hobbies and independent play",
+        "objective_ids": [
+          "OBJ-S4-PLY-01",
+          "OBJ-S4-PLY-02"
+        ],
+        "progress_indicators": [
+          "Spends free time on hobbies, not only screens"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Leisure and downtime",
+        "objective_ids": [
+          "OBJ-S5-PLY-01",
+          "OBJ-S5-PLY-02"
+        ],
+        "progress_indicators": [
+          "Has regular downtime"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Rest and recreation",
+        "objective_ids": [
+          "OBJ-S6-PLY-01"
+        ],
+        "progress_indicators": [
+          "Takes real breaks during busy periods"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-CUL",
+    "category_id": "culture_heritage",
+    "basis": "NEP 2020 multilingualism and Indian knowledge systems; established practice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Home language and family rituals",
+        "objective_ids": [
+          "OBJ-S1-CUL-01"
+        ],
+        "progress_indicators": [
+          "Responds to home-language songs"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Festivals and stories",
+        "objective_ids": [
+          "OBJ-S2-CUL-01",
+          "OBJ-S2-CUL-02"
+        ],
+        "progress_indicators": [
+          "Sings rhymes in more than one language"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Heritage and diversity",
+        "objective_ids": [
+          "OBJ-S3-CUL-01",
+          "OBJ-S3-CUL-02",
+          "OBJ-S3-CUL-03"
+        ],
+        "progress_indicators": [
+          "Interviews a grandparent"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Cultures of India and the world",
+        "objective_ids": [
+          "OBJ-S4-CUL-01",
+          "OBJ-S4-CUL-02"
+        ],
+        "progress_indicators": [
+          "Presents on a culture"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Identity and pluralism",
+        "objective_ids": [
+          "OBJ-S5-CUL-01",
+          "OBJ-S5-CUL-02"
+        ],
+        "progress_indicators": [
+          "Discusses identity respectfully"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Cultural citizenship",
+        "objective_ids": [
+          "OBJ-S6-CUL-01",
+          "OBJ-S6-CUL-02"
+        ],
+        "progress_indicators": [
+          "Takes part in cultural activities by choice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-CIT",
+    "category_id": "citizenship_service",
+    "basis": "NCF-SE 2023 social sciences and values; established service-learning practice.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Helping at home",
+        "objective_ids": [
+          "OBJ-S1-CIT-01"
+        ],
+        "progress_indicators": [
+          "Copies helping behaviour"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Community helpers",
+        "objective_ids": [
+          "OBJ-S2-CIT-01",
+          "OBJ-S2-CIT-02"
+        ],
+        "progress_indicators": [
+          "Makes a thank-you card"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Rules and community",
+        "objective_ids": [
+          "OBJ-S3-CIT-01",
+          "OBJ-S3-CIT-02"
+        ],
+        "progress_indicators": [
+          "Takes part in a family service act"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Rights and responsibilities",
+        "objective_ids": [
+          "OBJ-S4-CIT-01",
+          "OBJ-S4-CIT-02",
+          "OBJ-S4-CIT-03"
+        ],
+        "progress_indicators": [
+          "Volunteers in a project"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Democracy and action",
+        "objective_ids": [
+          "OBJ-S5-CIT-01",
+          "OBJ-S5-CIT-02"
+        ],
+        "progress_indicators": [
+          "Completes a service project"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Active citizenship",
+        "objective_ids": [
+          "OBJ-S6-CIT-01",
+          "OBJ-S6-CIT-02"
+        ],
+        "progress_indicators": [
+          "Registers to vote",
+          "Volunteers regularly"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-CAR",
+    "category_id": "career_purpose",
+    "basis": "Established career development practice; NEP 2020 vocational exposure from Class 6.",
+    "steps": [
+      {
+        "level": 1,
+        "stage_id": "S1",
+        "focus": "Not applicable; play is the work",
+        "objective_ids": [
+          "OBJ-S1-CAR-01"
+        ],
+        "progress_indicators": [
+          "Plays daily"
+        ]
+      },
+      {
+        "level": 2,
+        "stage_id": "S2",
+        "focus": "Pretend jobs",
+        "objective_ids": [
+          "OBJ-S2-CAR-01"
+        ],
+        "progress_indicators": [
+          "Pretends different jobs"
+        ]
+      },
+      {
+        "level": 3,
+        "stage_id": "S3",
+        "focus": "Jobs around us",
+        "objective_ids": [
+          "OBJ-S3-CAR-01",
+          "OBJ-S3-CAR-02"
+        ],
+        "progress_indicators": [
+          "Describes three jobs"
+        ]
+      },
+      {
+        "level": 4,
+        "stage_id": "S4",
+        "focus": "Interests and strengths",
+        "objective_ids": [
+          "OBJ-S4-CAR-01",
+          "OBJ-S4-CAR-02"
+        ],
+        "progress_indicators": [
+          "Names interests and possible related jobs"
+        ]
+      },
+      {
+        "level": 5,
+        "stage_id": "S5",
+        "focus": "Exploring paths",
+        "objective_ids": [
+          "OBJ-S5-CAR-01",
+          "OBJ-S5-CAR-02",
+          "OBJ-S5-CAR-03"
+        ],
+        "progress_indicators": [
+          "Shadows a professional for a day"
+        ]
+      },
+      {
+        "level": 6,
+        "stage_id": "S6",
+        "focus": "Planning the next step",
+        "objective_ids": [
+          "OBJ-S6-CAR-01",
+          "OBJ-S6-CAR-02",
+          "OBJ-S6-CAR-03"
+        ],
+        "progress_indicators": [
+          "Has a plan with a backup"
+        ]
+      }
+    ]
+  }
+]

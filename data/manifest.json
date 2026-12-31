@@ -1,0 +1,73 @@
+{
+ "synced": "2026-12-31T09:03Z",
+ "files": {
+  "activities": {
+   "file": "activities.json",
+   "count": 239
+  },
+  "books": {
+   "file": "books.json",
+   "count": 56
+  },
+  "categories": {
+   "file": "categories.json",
+   "count": 34
+  },
+  "curiosity_paths": {
+   "file": "curiosity_paths.json",
+   "count": 9
+  },
+  "daily_plans": {
+   "file": "daily_plans.json",
+   "count": 6
+  },
+  "learning_paths": {
+   "file": "learning_paths.json",
+   "count": 34
+  },
+  "objectives": {
+   "file": "objectives.json",
+   "count": 579
+  },
+  "personalization_rules": {
+   "file": "personalization_rules.json",
+   "count": 5
+  },
+  "planning_rules": {
+   "file": "planning_rules.json",
+   "count": 4
+  },
+  "reading_goals": {
+   "file": "reading_goals.json",
+   "count": 6
+  },
+  "references": {
+   "file": "references.json",
+   "count": 35
+  },
+  "safety_guidelines": {
+   "file": "safety_guidelines.json",
+   "count": 22
+  },
+  "safety_standards": {
+   "file": "safety_standards.json",
+   "count": 4
+  },
+  "sel_modules": {
+   "file": "sel_modules.json",
+   "count": 2
+  },
+  "stages": {
+   "file": "stages.json",
+   "count": 6
+  },
+  "talent_discovery": {
+   "file": "talent_discovery.json",
+   "count": 8
+  },
+  "weekly_plans": {
+   "file": "weekly_plans.json",
+   "count": 6
+  }
+ }
+}

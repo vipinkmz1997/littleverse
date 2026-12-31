@@ -1,0 +1,332 @@
+[
+  {
+    "id": "WP-S1",
+    "stage_id": "S1",
+    "days": [
+      {
+        "day": "Monday",
+        "focus": "Movement and senses",
+        "outdoor": true,
+        "family": false,
+        "examples": "Pillow mountain, treasure basket"
+      },
+      {
+        "day": "Tuesday",
+        "focus": "Language and books",
+        "outdoor": false,
+        "family": false,
+        "examples": "Family photo book, songs"
+      },
+      {
+        "day": "Wednesday",
+        "focus": "Nature walk",
+        "outdoor": true,
+        "family": false,
+        "examples": "Nature walk name game, light and shadow"
+      },
+      {
+        "day": "Thursday",
+        "focus": "Art and music",
+        "outdoor": false,
+        "family": false,
+        "examples": "Finger paint, pots and pans band"
+      },
+      {
+        "day": "Friday",
+        "focus": "Repeat favourites",
+        "outdoor": true,
+        "family": false,
+        "examples": "Repeat the week's best-loved activities (repetition is how toddlers learn)"
+      },
+      {
+        "day": "Saturday",
+        "focus": "Family outing",
+        "outdoor": true,
+        "family": true,
+        "examples": "Park, market, visiting grandparents"
+      },
+      {
+        "day": "Sunday",
+        "focus": "Rest and free play",
+        "outdoor": false,
+        "family": true,
+        "examples": "No planned activities"
+      }
+    ]
+  },
+  {
+    "id": "WP-S2",
+    "stage_id": "S2",
+    "days": [
+      {
+        "day": "Monday",
+        "focus": "Maths and building",
+        "outdoor": false,
+        "family": false,
+        "examples": "Count and touch, block bridges"
+      },
+      {
+        "day": "Tuesday",
+        "focus": "Science and nature",
+        "outdoor": true,
+        "family": false,
+        "examples": "Sink or float, nature collection"
+      },
+      {
+        "day": "Wednesday",
+        "focus": "Art and pretend play",
+        "outdoor": false,
+        "family": false,
+        "examples": "Play dough, role-play corner"
+      },
+      {
+        "day": "Thursday",
+        "focus": "Movement and music",
+        "outdoor": true,
+        "family": false,
+        "examples": "Obstacle course, keep the beat"
+      },
+      {
+        "day": "Friday",
+        "focus": "Review and choice day",
+        "outdoor": false,
+        "family": false,
+        "examples": "Child chooses favourite activities from the week; emotions check-in"
+      },
+      {
+        "day": "Saturday",
+        "focus": "Family adventure and helping",
+        "outdoor": true,
+        "family": true,
+        "examples": "Kitchen helper, play shop, outing"
+      },
+      {
+        "day": "Sunday",
+        "focus": "Rest and free play",
+        "outdoor": true,
+        "family": true,
+        "examples": "Unstructured play, festival or family time"
+      }
+    ]
+  },
+  {
+    "id": "WP-S3",
+    "stage_id": "S3",
+    "days": [
+      {
+        "day": "Monday",
+        "focus": "Reading and writing",
+        "outdoor": false,
+        "family": false,
+        "examples": "Story dice, your page my page"
+      },
+      {
+        "day": "Tuesday",
+        "focus": "Science and making",
+        "outdoor": false,
+        "family": false,
+        "examples": "Kitchen fair test, simple machines"
+      },
+      {
+        "day": "Wednesday",
+        "focus": "Sport and active play",
+        "outdoor": true,
+        "family": false,
+        "examples": "Sports sampler, cycling"
+      },
+      {
+        "day": "Thursday",
+        "focus": "Maths and logic games",
+        "outdoor": false,
+        "family": false,
+        "examples": "Logic puzzle box, measure the house"
+      },
+      {
+        "day": "Friday",
+        "focus": "Family games night and review",
+        "outdoor": false,
+        "family": true,
+        "examples": "Board games; revisit a skill from earlier in the week"
+      },
+      {
+        "day": "Saturday",
+        "focus": "Outdoor exploration and service",
+        "outdoor": true,
+        "family": true,
+        "examples": "Nature journal, adventure play, small acts of service"
+      },
+      {
+        "day": "Sunday",
+        "focus": "Rest, creativity and planning",
+        "outdoor": false,
+        "family": true,
+        "examples": "Free play; plan next week together"
+      }
+    ]
+  },
+  {
+    "id": "WP-S4",
+    "stage_id": "S4",
+    "days": [
+      {
+        "day": "Monday",
+        "focus": "Project day",
+        "outdoor": false,
+        "family": false,
+        "examples": "Ongoing build, comic or experiment"
+      },
+      {
+        "day": "Tuesday",
+        "focus": "Sport and fitness",
+        "outdoor": true,
+        "family": false,
+        "examples": "Team practice, strength circuit"
+      },
+      {
+        "day": "Wednesday",
+        "focus": "Coding and technology",
+        "outdoor": false,
+        "family": false,
+        "examples": "Scratch game, circuits, how AI learns"
+      },
+      {
+        "day": "Thursday",
+        "focus": "Music or art practice",
+        "outdoor": false,
+        "family": false,
+        "examples": "Instrument practice plan, sketchbook"
+      },
+      {
+        "day": "Friday",
+        "focus": "Family book club and debate",
+        "outdoor": false,
+        "family": true,
+        "examples": "Book club, two sides debate"
+      },
+      {
+        "day": "Saturday",
+        "focus": "Outdoor, community and money",
+        "outdoor": true,
+        "family": true,
+        "examples": "Neighbourhood project, pocket money budget, cooking"
+      },
+      {
+        "day": "Sunday",
+        "focus": "Rest and weekly review",
+        "outdoor": true,
+        "family": true,
+        "examples": "Hobby time; weekly planner for next week"
+      }
+    ]
+  },
+  {
+    "id": "WP-S5",
+    "stage_id": "S5",
+    "days": [
+      {
+        "day": "Monday",
+        "focus": "Self-chosen deep work",
+        "outdoor": false,
+        "family": false,
+        "examples": "Investigation, coding, portfolio"
+      },
+      {
+        "day": "Tuesday",
+        "focus": "Sport and fitness",
+        "outdoor": true,
+        "family": false,
+        "examples": "Training plan"
+      },
+      {
+        "day": "Wednesday",
+        "focus": "Creative or leadership",
+        "outdoor": false,
+        "family": false,
+        "examples": "Band, club leadership"
+      },
+      {
+        "day": "Thursday",
+        "focus": "Life skills",
+        "outdoor": false,
+        "family": true,
+        "examples": "Teen chef night, budget review"
+      },
+      {
+        "day": "Friday",
+        "focus": "Connection and downtime",
+        "outdoor": false,
+        "family": true,
+        "examples": "Debate night, films, friends"
+      },
+      {
+        "day": "Saturday",
+        "focus": "Outdoor, service or work experience",
+        "outdoor": true,
+        "family": false,
+        "examples": "Environment project, volunteering, job shadow"
+      },
+      {
+        "day": "Sunday",
+        "focus": "Rest and planning",
+        "outdoor": true,
+        "family": true,
+        "examples": "Protected downtime; teen plans next week"
+      }
+    ]
+  },
+  {
+    "id": "WP-S6",
+    "stage_id": "S6",
+    "days": [
+      {
+        "day": "Monday",
+        "focus": "Study and skills",
+        "outdoor": false,
+        "family": false,
+        "examples": "Spaced revision, teach yourself a skill"
+      },
+      {
+        "day": "Tuesday",
+        "focus": "Fitness",
+        "outdoor": true,
+        "family": false,
+        "examples": "Personal fitness plan"
+      },
+      {
+        "day": "Wednesday",
+        "focus": "Projects and portfolio",
+        "outdoor": false,
+        "family": false,
+        "examples": "Software project, research"
+      },
+      {
+        "day": "Thursday",
+        "focus": "Independent living",
+        "outdoor": false,
+        "family": true,
+        "examples": "Cook a meal, bank account check"
+      },
+      {
+        "day": "Friday",
+        "focus": "Friends and rest",
+        "outdoor": false,
+        "family": false,
+        "examples": "Real breaks"
+      },
+      {
+        "day": "Saturday",
+        "focus": "Work experience, service or civic life",
+        "outdoor": true,
+        "family": false,
+        "examples": "Internship, volunteering, policy brief"
+      },
+      {
+        "day": "Sunday",
+        "focus": "Family time and the week ahead",
+        "outdoor": true,
+        "family": true,
+        "examples": "Family meal; next-step planning check-in"
+      }
+    ]
+  }
+]

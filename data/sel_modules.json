@@ -1,0 +1,493 @@
+{
+  "principles": [
+    "Connection first: children learn emotional skills from warm, predictable relationships (co-regulation before self-regulation).",
+    "Use real moments. A sibling fight or a lost match teaches more than any lesson; talk after the storm, not during it.",
+    "Model it. Children copy how adults handle anger, apologies and disagreement, including saying sorry to children.",
+    "Ask more than tell. Questions like 'How do you think she felt?' build reasoning; lectures build resistance.",
+    "Accept all feelings, limit harmful actions: 'You can be angry. You cannot hit.'",
+    "Notice and name the good: describe specific kind, brave or honest acts rather than praising the child as 'good'.",
+    "No shaming, threats or physical punishment. They damage trust and do not teach the skill."
+  ],
+  "modules": [
+    {
+      "id": "SEL-EMOTIONS-S1",
+      "theme": "Recognising and expressing emotions",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S1",
+      "situation": "Toddler screams when the bath ends.",
+      "exercise": "Name the feeling ('You're sad bath time is over'), comfort, then move on with a song."
+    },
+    {
+      "id": "SEL-EMOTIONS-S2",
+      "theme": "Recognising and expressing emotions",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S2",
+      "situation": "Child is upset when a friend leaves the park.",
+      "exercise": "Feelings faces game; at bedtime ask 'What made you happy and sad today?'"
+    },
+    {
+      "id": "SEL-EMOTIONS-S3",
+      "theme": "Recognising and expressing emotions",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S3",
+      "situation": "Child comes home quiet after school.",
+      "exercise": "Feelings thermometer (LV-S3-EMO-001); share your own feeling first."
+    },
+    {
+      "id": "SEL-EMOTIONS-S4",
+      "theme": "Recognising and expressing emotions",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S4",
+      "situation": "Pre-teen snaps at a sibling after a bad test.",
+      "exercise": "Later, map the chain: event, thought, feeling, action. What could change the chain?"
+    },
+    {
+      "id": "SEL-EMOTIONS-S5",
+      "theme": "Recognising and expressing emotions",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S5",
+      "situation": "Teen says 'I'm fine' but seems low.",
+      "exercise": "Side-by-side chat on a walk; offer the name-it-to-tame-it journal (LV-S5-EMO-001)."
+    },
+    {
+      "id": "SEL-EMOTIONS-S6",
+      "theme": "Recognising and expressing emotions",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S6",
+      "situation": "Teen feels overwhelmed before board exams.",
+      "exercise": "Pressure plan (LV-S6-EMO-001); normalise asking for help."
+    },
+    {
+      "id": "SEL-FRUSTRATION-S1",
+      "theme": "Managing frustration and disappointment",
+      "casel_competency": "Self-management",
+      "stage_id": "S1",
+      "situation": "Blocks keep falling over.",
+      "exercise": "Stay close, say 'It's tricky. Let's try once more,' and help just enough."
+    },
+    {
+      "id": "SEL-FRUSTRATION-S2",
+      "theme": "Managing frustration and disappointment",
+      "casel_competency": "Self-management",
+      "stage_id": "S2",
+      "situation": "Child loses a board game and cries.",
+      "exercise": "Before games, practise 'good game' and a breath; play cooperative games too."
+    },
+    {
+      "id": "SEL-FRUSTRATION-S3",
+      "theme": "Managing frustration and disappointment",
+      "casel_competency": "Self-management",
+      "stage_id": "S3",
+      "situation": "Child rips up a drawing that is 'not perfect'.",
+      "exercise": "Read The Most Magnificent Thing; talk about drafts; display a 'first try' and 'second try' together."
+    },
+    {
+      "id": "SEL-FRUSTRATION-S4",
+      "theme": "Managing frustration and disappointment",
+      "casel_competency": "Self-management",
+      "stage_id": "S4",
+      "situation": "Not selected for the school team.",
+      "exercise": "Setback story (LV-S4-EMO-001): what's in my control, next step."
+    },
+    {
+      "id": "SEL-FRUSTRATION-S5",
+      "theme": "Managing frustration and disappointment",
+      "casel_competency": "Self-management",
+      "stage_id": "S5",
+      "situation": "Lower marks than expected.",
+      "exercise": "Separate the result from their worth; make a specific plan; share your own setback."
+    },
+    {
+      "id": "SEL-FRUSTRATION-S6",
+      "theme": "Managing frustration and disappointment",
+      "casel_competency": "Self-management",
+      "stage_id": "S6",
+      "situation": "Rejection from a college or job.",
+      "exercise": "Plan B conversation; list what they learned; celebrate the effort of applying."
+    },
+    {
+      "id": "SEL-CONFIDENCE-S1",
+      "theme": "Building confidence",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S1",
+      "situation": "Toddler hesitates at a new playground.",
+      "exercise": "Stay nearby as a safe base and let them explore at their own pace."
+    },
+    {
+      "id": "SEL-CONFIDENCE-S2",
+      "theme": "Building confidence",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S2",
+      "situation": "Child is shy with visitors.",
+      "exercise": "Do not label them shy; give a small job such as offering water; show and tell to family."
+    },
+    {
+      "id": "SEL-CONFIDENCE-S3",
+      "theme": "Building confidence",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S3",
+      "situation": "Child says 'I'm bad at maths.'",
+      "exercise": "Add 'yet'; point to concrete progress; praise strategies and effort."
+    },
+    {
+      "id": "SEL-CONFIDENCE-S4",
+      "theme": "Building confidence",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S4",
+      "situation": "Pre-teen afraid of speaking in class.",
+      "exercise": "Practise a two-minute talk at home (LV-S4-LAN-002), then with a small audience."
+    },
+    {
+      "id": "SEL-CONFIDENCE-S5",
+      "theme": "Building confidence",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S5",
+      "situation": "Teen compares themselves with peers on social media.",
+      "exercise": "Talk about curated feeds; list personal strengths and values; find a confidence-building activity."
+    },
+    {
+      "id": "SEL-CONFIDENCE-S6",
+      "theme": "Building confidence",
+      "casel_competency": "Self-awareness",
+      "stage_id": "S6",
+      "situation": "Teen doubts readiness for college or work.",
+      "exercise": "Review a portfolio of past achievements; mock interview."
+    },
+    {
+      "id": "SEL-EMPATHY-S1",
+      "theme": "Empathy and kindness",
+      "casel_competency": "Social awareness",
+      "stage_id": "S1",
+      "situation": "Another baby cries at the clinic.",
+      "exercise": "'He's sad. Maybe he wants his mummy.' Model gentle concern."
+    },
+    {
+      "id": "SEL-EMPATHY-S2",
+      "theme": "Empathy and kindness",
+      "casel_competency": "Social awareness",
+      "stage_id": "S2",
+      "situation": "Child grabs a toy and the other child cries.",
+      "exercise": "'Look at her face. How does she feel? What could help?' Kindness jar (LV-S2-VAL-001)."
+    },
+    {
+      "id": "SEL-EMPATHY-S3",
+      "theme": "Empathy and kindness",
+      "casel_competency": "Social awareness",
+      "stage_id": "S3",
+      "situation": "Classmate is left out at lunch.",
+      "exercise": "Role-play inviting someone; read Wonder or Charlotte's Web aloud and discuss."
+    },
+    {
+      "id": "SEL-EMPATHY-S4",
+      "theme": "Empathy and kindness",
+      "casel_competency": "Social awareness",
+      "stage_id": "S4",
+      "situation": "Friend's grandparent has died.",
+      "exercise": "Write a card together; talk about how grief feels and what helps."
+    },
+    {
+      "id": "SEL-EMPATHY-S5",
+      "theme": "Empathy and kindness",
+      "casel_competency": "Social awareness",
+      "stage_id": "S5",
+      "situation": "A group chat mocks a classmate.",
+      "exercise": "Discuss upstander options: not joining, private support, reporting."
+    },
+    {
+      "id": "SEL-EMPATHY-S6",
+      "theme": "Empathy and kindness",
+      "casel_competency": "Social awareness",
+      "stage_id": "S6",
+      "situation": "Disagreement with someone from a very different background.",
+      "exercise": "Listen-to-understand exercise: summarise their view before replying."
+    },
+    {
+      "id": "SEL-RESPONSIBILITY-S1",
+      "theme": "Respect and responsibility",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S1",
+      "situation": "Toddler throws food.",
+      "exercise": "Calmly set the limit ('Food stays on the plate'); involve them in wiping up."
+    },
+    {
+      "id": "SEL-RESPONSIBILITY-S2",
+      "theme": "Respect and responsibility",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S2",
+      "situation": "Toys left everywhere.",
+      "exercise": "Helper chart (LV-S2-PRA-002); tidy-up together with a song."
+    },
+    {
+      "id": "SEL-RESPONSIBILITY-S3",
+      "theme": "Respect and responsibility",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S3",
+      "situation": "Forgot homework at home.",
+      "exercise": "Let small natural consequences happen; build a checklist together."
+    },
+    {
+      "id": "SEL-RESPONSIBILITY-S4",
+      "theme": "Respect and responsibility",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S4",
+      "situation": "Pet care is skipped.",
+      "exercise": "Family meeting to agree jobs and what happens if they are missed."
+    },
+    {
+      "id": "SEL-RESPONSIBILITY-S5",
+      "theme": "Respect and responsibility",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S5",
+      "situation": "Teen breaks curfew.",
+      "exercise": "Calm conversation on reasons; repair trust with a plan, not a lecture."
+    },
+    {
+      "id": "SEL-RESPONSIBILITY-S6",
+      "theme": "Respect and responsibility",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S6",
+      "situation": "Teen borrows the family scooter or car.",
+      "exercise": "Agree written rules on safety, fuel and costs, with a licence and training."
+    },
+    {
+      "id": "SEL-HONESTY-S1",
+      "theme": "Honesty and integrity",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S1",
+      "situation": "Not applicable at this age; toddlers do not yet understand lying.",
+      "exercise": null
+    },
+    {
+      "id": "SEL-HONESTY-S2",
+      "theme": "Honesty and integrity",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S2",
+      "situation": "Child says 'the dog spilled the milk.'",
+      "exercise": "Do not trap or shame; say 'I wonder if it was an accident. Let's clean up together.'"
+    },
+    {
+      "id": "SEL-HONESTY-S3",
+      "theme": "Honesty and integrity",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S3",
+      "situation": "Child admits breaking a vase.",
+      "exercise": "Thank them for telling the truth first; repair plan (LV-S3-VAL-001)."
+    },
+    {
+      "id": "SEL-HONESTY-S4",
+      "theme": "Honesty and integrity",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S4",
+      "situation": "Friend asks to copy homework.",
+      "exercise": "Fairness dilemmas (LV-S4-VAL-001); practise a kind way to say no."
+    },
+    {
+      "id": "SEL-HONESTY-S5",
+      "theme": "Honesty and integrity",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S5",
+      "situation": "Temptation to use AI to write an assignment against school rules.",
+      "exercise": "Responsible AI agreement (LV-S5-COD-002); discuss why integrity matters to future self."
+    },
+    {
+      "id": "SEL-HONESTY-S6",
+      "theme": "Honesty and integrity",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S6",
+      "situation": "Pressure to exaggerate on an application.",
+      "exercise": "Talk about long-term reputation; help them present true strengths well."
+    },
+    {
+      "id": "SEL-DISAGREEMENTS-S1",
+      "theme": "Handling disagreements",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S1",
+      "situation": "Two toddlers pull the same toy.",
+      "exercise": "Adult steps in, offers a second toy or a short turn."
+    },
+    {
+      "id": "SEL-DISAGREEMENTS-S2",
+      "theme": "Handling disagreements",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S2",
+      "situation": "Siblings fight over the swing.",
+      "exercise": "Coach words: 'Can I have a turn when you're done?'; use a timer."
+    },
+    {
+      "id": "SEL-DISAGREEMENTS-S3",
+      "theme": "Handling disagreements",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S3",
+      "situation": "Disagreement over game rules.",
+      "exercise": "Let children agree rules before playing (LV-S3-SOC-001); ask 'What's a fair way?'"
+    },
+    {
+      "id": "SEL-DISAGREEMENTS-S4",
+      "theme": "Handling disagreements",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S4",
+      "situation": "Friends fall out.",
+      "exercise": "Conflict fix-it steps (LV-S4-SOC-001)."
+    },
+    {
+      "id": "SEL-DISAGREEMENTS-S5",
+      "theme": "Handling disagreements",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S5",
+      "situation": "Teen argues with parents about rules.",
+      "exercise": "Family negotiation: each side states needs, brainstorm, agree a trial period."
+    },
+    {
+      "id": "SEL-DISAGREEMENTS-S6",
+      "theme": "Handling disagreements",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S6",
+      "situation": "Disagreement with a roommate or colleague.",
+      "exercise": "Practise 'I' statements and a calm follow-up conversation."
+    },
+    {
+      "id": "SEL-FRIENDSHIPS-S1",
+      "theme": "Developing friendships",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S1",
+      "situation": "Toddler watches other children at the park.",
+      "exercise": "Go regularly; allow parallel play without pressure."
+    },
+    {
+      "id": "SEL-FRIENDSHIPS-S2",
+      "theme": "Developing friendships",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S2",
+      "situation": "Child wants to join a game but doesn't know how.",
+      "exercise": "Practise joining: watch, then do what they are doing, then ask."
+    },
+    {
+      "id": "SEL-FRIENDSHIPS-S3",
+      "theme": "Developing friendships",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S3",
+      "situation": "Best friend plays with someone else.",
+      "exercise": "Talk about having many friends; arrange playdates."
+    },
+    {
+      "id": "SEL-FRIENDSHIPS-S4",
+      "theme": "Developing friendships",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S4",
+      "situation": "Group dynamics and exclusion.",
+      "exercise": "Discuss what makes a good friend; inclusion challenge for a week."
+    },
+    {
+      "id": "SEL-FRIENDSHIPS-S5",
+      "theme": "Developing friendships",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S5",
+      "situation": "A friendship becomes controlling or unkind.",
+      "exercise": "Healthy versus unhealthy friendship checklist; assertive, not aggressive (LV-S5-SOC-001)."
+    },
+    {
+      "id": "SEL-FRIENDSHIPS-S6",
+      "theme": "Developing friendships",
+      "casel_competency": "Relationship skills",
+      "stage_id": "S6",
+      "situation": "Friends scatter to different colleges.",
+      "exercise": "Plan ways to stay connected; build new networks."
+    },
+    {
+      "id": "SEL-BOUNDARIES_SAFETY-S1",
+      "theme": "Boundaries and personal safety",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S1",
+      "situation": "Relative insists on a kiss when the toddler pulls away.",
+      "exercise": "Model respecting their no: offer a wave instead."
+    },
+    {
+      "id": "SEL-BOUNDARIES_SAFETY-S2",
+      "theme": "Boundaries and personal safety",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S2",
+      "situation": "Learning body safety.",
+      "exercise": "My body belongs to me (LV-S2-SAF-001); trusted adults list."
+    },
+    {
+      "id": "SEL-BOUNDARIES_SAFETY-S3",
+      "theme": "Boundaries and personal safety",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S3",
+      "situation": "A friend's older sibling says 'it's our secret.'",
+      "exercise": "Safe and unsafe secrets (LV-S3-SAF-001); practise telling."
+    },
+    {
+      "id": "SEL-BOUNDARIES_SAFETY-S4",
+      "theme": "Boundaries and personal safety",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S4",
+      "situation": "An online stranger asks for photos.",
+      "exercise": "Online safety plan: stop, block, tell, report (LV-S4-DIG-001)."
+    },
+    {
+      "id": "SEL-BOUNDARIES_SAFETY-S5",
+      "theme": "Boundaries and personal safety",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S5",
+      "situation": "Pressure to send intimate images or meet someone.",
+      "exercise": "Privacy check-up (LV-S5-SAF-001); exit code word; consent conversation."
+    },
+    {
+      "id": "SEL-BOUNDARIES_SAFETY-S6",
+      "theme": "Boundaries and personal safety",
+      "casel_competency": "Responsible decision-making",
+      "stage_id": "S6",
+      "situation": "Nights out and dating.",
+      "exercise": "Safe travel plan (LV-S6-SAF-001); discuss consent, alcohol and looking out for friends."
+    },
+    {
+      "id": "SEL-RESILIENCE_DECISIONS-S1",
+      "theme": "Resilience and independent decision-making",
+      "casel_competency": "Self-management and responsible decision-making",
+      "stage_id": "S1",
+      "situation": "Choosing between two snacks.",
+      "exercise": "Offer simple choices daily."
+    },
+    {
+      "id": "SEL-RESILIENCE_DECISIONS-S2",
+      "theme": "Resilience and independent decision-making",
+      "casel_competency": "Self-management and responsible decision-making",
+      "stage_id": "S2",
+      "situation": "Child wants to wear mismatched clothes.",
+      "exercise": "Allow safe choices; let them feel the results (for example, being cold, then choosing a jumper)."
+    },
+    {
+      "id": "SEL-RESILIENCE_DECISIONS-S3",
+      "theme": "Resilience and independent decision-making",
+      "casel_competency": "Self-management and responsible decision-making",
+      "stage_id": "S3",
+      "situation": "Choosing how to spend pocket money.",
+      "exercise": "Save-spend-share jars (LV-S3-FIN-001); discuss results without rescuing."
+    },
+    {
+      "id": "SEL-RESILIENCE_DECISIONS-S4",
+      "theme": "Resilience and independent decision-making",
+      "casel_competency": "Self-management and responsible decision-making",
+      "stage_id": "S4",
+      "situation": "Choosing an activity for the term.",
+      "exercise": "Decision grid: options, pros, cons, gut feeling; commit for one term."
+    },
+    {
+      "id": "SEL-RESILIENCE_DECISIONS-S5",
+      "theme": "Resilience and independent decision-making",
+      "casel_competency": "Self-management and responsible decision-making",
+      "stage_id": "S5",
+      "situation": "Choosing a stream or elective.",
+      "exercise": "Research options together; let them lead the decision with your input."
+    },
+    {
+      "id": "SEL-RESILIENCE_DECISIONS-S6",
+      "theme": "Resilience and independent decision-making",
+      "casel_competency": "Self-management and responsible decision-making",
+      "stage_id": "S6",
+      "situation": "Choosing a college, course or job.",
+      "exercise": "Next-step plan (LV-S6-CAR-001); you act as a consultant, they decide."
+    }
+  ]
+}

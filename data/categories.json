@@ -1,0 +1,864 @@
+[
+  {
+    "id": "physical_motor",
+    "code": "PHY",
+    "name": "Physical growth and motor skills",
+    "order": 1,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "physical_motor.gross_motor",
+        "name": "gross motor"
+      },
+      {
+        "id": "physical_motor.fine_motor",
+        "name": "fine motor"
+      },
+      {
+        "id": "physical_motor.balance_coordination",
+        "name": "balance coordination"
+      },
+      {
+        "id": "physical_motor.body_awareness",
+        "name": "body awareness"
+      }
+    ]
+  },
+  {
+    "id": "nutrition",
+    "code": "NUT",
+    "name": "Nutrition and healthy eating habits",
+    "order": 2,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "nutrition.food_exploration",
+        "name": "food exploration"
+      },
+      {
+        "id": "nutrition.mealtime_skills",
+        "name": "mealtime skills"
+      },
+      {
+        "id": "nutrition.food_knowledge",
+        "name": "food knowledge"
+      },
+      {
+        "id": "nutrition.cooking",
+        "name": "cooking"
+      }
+    ]
+  },
+  {
+    "id": "sleep_routines",
+    "code": "SLP",
+    "name": "Sleep and healthy routines",
+    "order": 3,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "sleep_routines.sleep_hygiene",
+        "name": "sleep hygiene"
+      },
+      {
+        "id": "sleep_routines.daily_rhythm",
+        "name": "daily rhythm"
+      },
+      {
+        "id": "sleep_routines.hygiene_routines",
+        "name": "hygiene routines"
+      }
+    ]
+  },
+  {
+    "id": "cognitive",
+    "code": "COG",
+    "name": "Cognitive and brain development",
+    "order": 4,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "cognitive.attention",
+        "name": "attention"
+      },
+      {
+        "id": "cognitive.memory",
+        "name": "memory"
+      },
+      {
+        "id": "cognitive.executive_function",
+        "name": "executive function"
+      },
+      {
+        "id": "cognitive.classification",
+        "name": "classification"
+      }
+    ]
+  },
+  {
+    "id": "critical_thinking",
+    "code": "CRT",
+    "name": "Critical thinking and problem-solving",
+    "order": 5,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "critical_thinking.reasoning",
+        "name": "reasoning"
+      },
+      {
+        "id": "critical_thinking.problem_solving",
+        "name": "problem solving"
+      },
+      {
+        "id": "critical_thinking.evaluating_claims",
+        "name": "evaluating claims"
+      },
+      {
+        "id": "critical_thinking.decision_making",
+        "name": "decision making"
+      }
+    ]
+  },
+  {
+    "id": "mathematics",
+    "code": "MAT",
+    "name": "Mathematics and academic foundations",
+    "order": 6,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "mathematics.number_sense",
+        "name": "number sense"
+      },
+      {
+        "id": "mathematics.operations",
+        "name": "operations"
+      },
+      {
+        "id": "mathematics.geometry_measurement",
+        "name": "geometry measurement"
+      },
+      {
+        "id": "mathematics.patterns_algebra",
+        "name": "patterns algebra"
+      },
+      {
+        "id": "mathematics.data_probability",
+        "name": "data probability"
+      }
+    ]
+  },
+  {
+    "id": "creativity_art",
+    "code": "ART",
+    "name": "Creativity, imagination and art",
+    "order": 7,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "creativity_art.visual_art",
+        "name": "visual art"
+      },
+      {
+        "id": "creativity_art.pretend_play",
+        "name": "pretend play"
+      },
+      {
+        "id": "creativity_art.design_thinking",
+        "name": "design thinking"
+      },
+      {
+        "id": "creativity_art.crafts",
+        "name": "crafts"
+      }
+    ]
+  },
+  {
+    "id": "reading_literature",
+    "code": "RDG",
+    "name": "Reading habits and literature",
+    "order": 8,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "reading_literature.shared_reading",
+        "name": "shared reading"
+      },
+      {
+        "id": "reading_literature.phonics_decoding",
+        "name": "phonics decoding"
+      },
+      {
+        "id": "reading_literature.comprehension",
+        "name": "comprehension"
+      },
+      {
+        "id": "reading_literature.literary_appreciation",
+        "name": "literary appreciation"
+      }
+    ]
+  },
+  {
+    "id": "language_communication",
+    "code": "LAN",
+    "name": "Language development and communication",
+    "order": 9,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "language_communication.vocabulary",
+        "name": "vocabulary"
+      },
+      {
+        "id": "language_communication.conversation",
+        "name": "conversation"
+      },
+      {
+        "id": "language_communication.writing",
+        "name": "writing"
+      },
+      {
+        "id": "language_communication.multilingualism",
+        "name": "multilingualism"
+      }
+    ]
+  },
+  {
+    "id": "sports_fitness",
+    "code": "SPT",
+    "name": "Sports, fitness and physical activities",
+    "order": 10,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "sports_fitness.fundamental_movement",
+        "name": "fundamental movement"
+      },
+      {
+        "id": "sports_fitness.ball_skills",
+        "name": "ball skills"
+      },
+      {
+        "id": "sports_fitness.team_sports",
+        "name": "team sports"
+      },
+      {
+        "id": "sports_fitness.fitness",
+        "name": "fitness"
+      },
+      {
+        "id": "sports_fitness.swimming_water",
+        "name": "swimming water"
+      }
+    ]
+  },
+  {
+    "id": "music",
+    "code": "MUS",
+    "name": "Music and musical abilities",
+    "order": 11,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "music.listening",
+        "name": "listening"
+      },
+      {
+        "id": "music.singing",
+        "name": "singing"
+      },
+      {
+        "id": "music.rhythm_instruments",
+        "name": "rhythm instruments"
+      },
+      {
+        "id": "music.composition",
+        "name": "composition"
+      }
+    ]
+  },
+  {
+    "id": "dance_movement",
+    "code": "DNC",
+    "name": "Dance, rhythm and movement",
+    "order": 12,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "dance_movement.free_movement",
+        "name": "free movement"
+      },
+      {
+        "id": "dance_movement.rhythm",
+        "name": "rhythm"
+      },
+      {
+        "id": "dance_movement.choreography",
+        "name": "choreography"
+      },
+      {
+        "id": "dance_movement.cultural_dance",
+        "name": "cultural dance"
+      }
+    ]
+  },
+  {
+    "id": "science",
+    "code": "SCI",
+    "name": "Science and scientific thinking",
+    "order": 13,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "science.observation",
+        "name": "observation"
+      },
+      {
+        "id": "science.life_science",
+        "name": "life science"
+      },
+      {
+        "id": "science.physical_science",
+        "name": "physical science"
+      },
+      {
+        "id": "science.earth_science",
+        "name": "earth science"
+      },
+      {
+        "id": "science.scientific_method",
+        "name": "scientific method"
+      }
+    ]
+  },
+  {
+    "id": "technology_engineering",
+    "code": "TEC",
+    "name": "Technology, engineering and robotics",
+    "order": 14,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "technology_engineering.how_things_work",
+        "name": "how things work"
+      },
+      {
+        "id": "technology_engineering.building",
+        "name": "building"
+      },
+      {
+        "id": "technology_engineering.engineering_design",
+        "name": "engineering design"
+      },
+      {
+        "id": "technology_engineering.robotics_electronics",
+        "name": "robotics electronics"
+      }
+    ]
+  },
+  {
+    "id": "coding_ai",
+    "code": "COD",
+    "name": "Coding, computational thinking and AI literacy",
+    "order": 15,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "coding_ai.sequencing",
+        "name": "sequencing"
+      },
+      {
+        "id": "coding_ai.algorithms",
+        "name": "algorithms"
+      },
+      {
+        "id": "coding_ai.programming",
+        "name": "programming"
+      },
+      {
+        "id": "coding_ai.data",
+        "name": "data"
+      },
+      {
+        "id": "coding_ai.ai_literacy",
+        "name": "ai literacy"
+      }
+    ]
+  },
+  {
+    "id": "astronomy",
+    "code": "AST",
+    "name": "Astronomy, space and the cosmos",
+    "order": 16,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "astronomy.sky_watching",
+        "name": "sky watching"
+      },
+      {
+        "id": "astronomy.solar_system",
+        "name": "solar system"
+      },
+      {
+        "id": "astronomy.stars_galaxies",
+        "name": "stars galaxies"
+      },
+      {
+        "id": "astronomy.space_exploration",
+        "name": "space exploration"
+      }
+    ]
+  },
+  {
+    "id": "world_knowledge",
+    "code": "WLD",
+    "name": "Geography, history and world knowledge",
+    "order": 17,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "world_knowledge.maps_places",
+        "name": "maps places"
+      },
+      {
+        "id": "world_knowledge.cultures",
+        "name": "cultures"
+      },
+      {
+        "id": "world_knowledge.history",
+        "name": "history"
+      },
+      {
+        "id": "world_knowledge.civics",
+        "name": "civics"
+      }
+    ]
+  },
+  {
+    "id": "financial_literacy",
+    "code": "FIN",
+    "name": "Financial literacy and economics",
+    "order": 18,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "financial_literacy.money_basics",
+        "name": "money basics"
+      },
+      {
+        "id": "financial_literacy.saving_spending",
+        "name": "saving spending"
+      },
+      {
+        "id": "financial_literacy.earning",
+        "name": "earning"
+      },
+      {
+        "id": "financial_literacy.investing_risk",
+        "name": "investing risk"
+      },
+      {
+        "id": "financial_literacy.economics",
+        "name": "economics"
+      }
+    ]
+  },
+  {
+    "id": "emotional_intelligence",
+    "code": "EMO",
+    "name": "Emotional intelligence and self-awareness",
+    "order": 19,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "emotional_intelligence.emotion_naming",
+        "name": "emotion naming"
+      },
+      {
+        "id": "emotional_intelligence.self_regulation",
+        "name": "self regulation"
+      },
+      {
+        "id": "emotional_intelligence.self_awareness",
+        "name": "self awareness"
+      },
+      {
+        "id": "emotional_intelligence.coping",
+        "name": "coping"
+      }
+    ]
+  },
+  {
+    "id": "morality_values",
+    "code": "VAL",
+    "name": "Morality, empathy, kindness and values",
+    "order": 20,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "morality_values.empathy",
+        "name": "empathy"
+      },
+      {
+        "id": "morality_values.honesty",
+        "name": "honesty"
+      },
+      {
+        "id": "morality_values.fairness",
+        "name": "fairness"
+      },
+      {
+        "id": "morality_values.responsibility",
+        "name": "responsibility"
+      }
+    ]
+  },
+  {
+    "id": "social_skills",
+    "code": "SOC",
+    "name": "Social skills, friendships and relationships",
+    "order": 21,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "social_skills.sharing_turn_taking",
+        "name": "sharing turn taking"
+      },
+      {
+        "id": "social_skills.friendship",
+        "name": "friendship"
+      },
+      {
+        "id": "social_skills.conflict_resolution",
+        "name": "conflict resolution"
+      },
+      {
+        "id": "social_skills.cooperation",
+        "name": "cooperation"
+      }
+    ]
+  },
+  {
+    "id": "practical_life",
+    "code": "PRA",
+    "name": "Independence and practical life skills",
+    "order": 22,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "practical_life.self_care",
+        "name": "self care"
+      },
+      {
+        "id": "practical_life.household",
+        "name": "household"
+      },
+      {
+        "id": "practical_life.time_management",
+        "name": "time management"
+      },
+      {
+        "id": "practical_life.navigation_travel",
+        "name": "navigation travel"
+      }
+    ]
+  },
+  {
+    "id": "nature_environment",
+    "code": "NAT",
+    "name": "Nature, environment and wildlife",
+    "order": 23,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "nature_environment.outdoor_exploration",
+        "name": "outdoor exploration"
+      },
+      {
+        "id": "nature_environment.wildlife",
+        "name": "wildlife"
+      },
+      {
+        "id": "nature_environment.ecology",
+        "name": "ecology"
+      },
+      {
+        "id": "nature_environment.sustainability",
+        "name": "sustainability"
+      }
+    ]
+  },
+  {
+    "id": "leadership_confidence",
+    "code": "LEA",
+    "name": "Communication, leadership and confidence",
+    "order": 24,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "leadership_confidence.public_speaking",
+        "name": "public speaking"
+      },
+      {
+        "id": "leadership_confidence.initiative",
+        "name": "initiative"
+      },
+      {
+        "id": "leadership_confidence.teamwork_leading",
+        "name": "teamwork leading"
+      },
+      {
+        "id": "leadership_confidence.self_advocacy",
+        "name": "self advocacy"
+      }
+    ]
+  },
+  {
+    "id": "general_knowledge",
+    "code": "GEN",
+    "name": "General knowledge and curiosity about the world",
+    "order": 25,
+    "added_by_curriculum": false,
+    "subcategories": [
+      {
+        "id": "general_knowledge.questions",
+        "name": "questions"
+      },
+      {
+        "id": "general_knowledge.how_things_work",
+        "name": "how things work"
+      },
+      {
+        "id": "general_knowledge.people_discoveries",
+        "name": "people discoveries"
+      },
+      {
+        "id": "general_knowledge.current_affairs",
+        "name": "current affairs"
+      }
+    ]
+  },
+  {
+    "id": "health_body",
+    "code": "HLT",
+    "name": "Health, hygiene and the human body",
+    "order": 26,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "health_body.hygiene",
+        "name": "hygiene"
+      },
+      {
+        "id": "health_body.body_knowledge",
+        "name": "body knowledge"
+      },
+      {
+        "id": "health_body.puberty",
+        "name": "puberty"
+      },
+      {
+        "id": "health_body.medical_literacy",
+        "name": "medical literacy"
+      }
+    ]
+  },
+  {
+    "id": "personal_safety",
+    "code": "SAF",
+    "name": "Personal safety and body autonomy",
+    "order": 27,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "personal_safety.body_safety",
+        "name": "body safety"
+      },
+      {
+        "id": "personal_safety.road_home_safety",
+        "name": "road home safety"
+      },
+      {
+        "id": "personal_safety.first_aid",
+        "name": "first aid"
+      },
+      {
+        "id": "personal_safety.online_safety",
+        "name": "online safety"
+      }
+    ]
+  },
+  {
+    "id": "digital_media",
+    "code": "DIG",
+    "name": "Digital wellbeing and media literacy",
+    "order": 28,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "digital_media.healthy_screen_use",
+        "name": "healthy screen use"
+      },
+      {
+        "id": "digital_media.media_literacy",
+        "name": "media literacy"
+      },
+      {
+        "id": "digital_media.digital_citizenship",
+        "name": "digital citizenship"
+      },
+      {
+        "id": "digital_media.privacy",
+        "name": "privacy"
+      }
+    ]
+  },
+  {
+    "id": "mental_wellbeing",
+    "code": "MWB",
+    "name": "Mental health, stress and wellbeing",
+    "order": 29,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "mental_wellbeing.stress_management",
+        "name": "stress management"
+      },
+      {
+        "id": "mental_wellbeing.mindfulness",
+        "name": "mindfulness"
+      },
+      {
+        "id": "mental_wellbeing.help_seeking",
+        "name": "help seeking"
+      },
+      {
+        "id": "mental_wellbeing.self_compassion",
+        "name": "self compassion"
+      }
+    ]
+  },
+  {
+    "id": "learning_skills",
+    "code": "LRN",
+    "name": "Learning how to learn and study skills",
+    "order": 30,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "learning_skills.focus",
+        "name": "focus"
+      },
+      {
+        "id": "learning_skills.planning",
+        "name": "planning"
+      },
+      {
+        "id": "learning_skills.study_methods",
+        "name": "study methods"
+      },
+      {
+        "id": "learning_skills.growth_mindset",
+        "name": "growth mindset"
+      }
+    ]
+  },
+  {
+    "id": "free_play",
+    "code": "PLY",
+    "name": "Free play and unstructured exploration",
+    "order": 31,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "free_play.child_led_play",
+        "name": "child led play"
+      },
+      {
+        "id": "free_play.risky_play",
+        "name": "risky play"
+      },
+      {
+        "id": "free_play.boredom_tolerance",
+        "name": "boredom tolerance"
+      }
+    ]
+  },
+  {
+    "id": "culture_heritage",
+    "code": "CUL",
+    "name": "Culture, heritage, languages and festivals",
+    "order": 32,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "culture_heritage.family_heritage",
+        "name": "family heritage"
+      },
+      {
+        "id": "culture_heritage.festivals",
+        "name": "festivals"
+      },
+      {
+        "id": "culture_heritage.languages",
+        "name": "languages"
+      },
+      {
+        "id": "culture_heritage.arts_traditions",
+        "name": "arts traditions"
+      }
+    ]
+  },
+  {
+    "id": "citizenship_service",
+    "code": "CIT",
+    "name": "Citizenship, community and service",
+    "order": 33,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "citizenship_service.community_helpers",
+        "name": "community helpers"
+      },
+      {
+        "id": "citizenship_service.volunteering",
+        "name": "volunteering"
+      },
+      {
+        "id": "citizenship_service.rights_responsibilities",
+        "name": "rights responsibilities"
+      },
+      {
+        "id": "citizenship_service.democracy",
+        "name": "democracy"
+      }
+    ]
+  },
+  {
+    "id": "career_purpose",
+    "code": "CAR",
+    "name": "Career exploration, purpose and future planning",
+    "order": 34,
+    "added_by_curriculum": true,
+    "subcategories": [
+      {
+        "id": "career_purpose.exploring_work",
+        "name": "exploring work"
+      },
+      {
+        "id": "career_purpose.strengths_values",
+        "name": "strengths values"
+      },
+      {
+        "id": "career_purpose.skills_portfolio",
+        "name": "skills portfolio"
+      },
+      {
+        "id": "career_purpose.higher_education",
+        "name": "higher education"
+      }
+    ]
+  }
+]

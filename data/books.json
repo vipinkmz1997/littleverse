@@ -1,0 +1,507 @@
+[
+  {
+    "id": "BK-001",
+    "title": "Dear Zoo",
+    "author": "Rod Campbell",
+    "type": "lift-the-flap",
+    "why": "Flaps and repetition invite toddlers to join in.",
+    "stage_id": "S1",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-002",
+    "title": "Brown Bear, Brown Bear, What Do You See?",
+    "author": "Bill Martin Jr. and Eric Carle",
+    "type": "picture book",
+    "why": "Rhythm, colours and animals; easy to predict.",
+    "stage_id": "S1",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-003",
+    "title": "Goodnight Moon",
+    "author": "Margaret Wise Brown",
+    "type": "bedtime picture book",
+    "why": "Calm, repetitive bedtime routine book.",
+    "stage_id": "S1",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-004",
+    "title": "Where's Spot?",
+    "author": "Eric Hill",
+    "type": "lift-the-flap",
+    "why": "Hide-and-seek supports object permanence and pointing.",
+    "stage_id": "S1",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-005",
+    "title": "The Very Hungry Caterpillar",
+    "author": "Eric Carle",
+    "type": "picture book",
+    "why": "Counting, days and food in a simple story (board edition for toddlers).",
+    "stage_id": "S1",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-006",
+    "title": "StoryWeaver board-level stories in your home language",
+    "author": "Pratham Books (various)",
+    "type": "free digital library",
+    "why": "Free, openly licensed stories in many Indian languages to print or read together (print for toddlers rather than using screens).",
+    "note": "storyweaver.org.in",
+    "stage_id": "S1",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-007",
+    "title": "The Gruffalo",
+    "author": "Julia Donaldson and Axel Scheffler",
+    "type": "rhyming picture book",
+    "why": "Rhyme, repetition and a clever hero.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-008",
+    "title": "Where the Wild Things Are",
+    "author": "Maurice Sendak",
+    "type": "picture book",
+    "why": "Big feelings and imagination; good for talking about anger.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-009",
+    "title": "Gajapati Kulapati",
+    "author": "Ashok Rajagopalan",
+    "type": "picture book (Tulika Books)",
+    "why": "Funny Indian elephant story with sound words; available in several Indian languages.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-010",
+    "title": "Tiger on a Tree",
+    "author": "Anushka Ravishankar",
+    "type": "picture book (Tara Books)",
+    "why": "Playful rhyming text and striking Indian folk-style art.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-011",
+    "title": "The Very Busy Spider",
+    "author": "Eric Carle",
+    "type": "picture book",
+    "why": "Repetition, animal sounds and persistence.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-012",
+    "title": "Guess How Much I Love You",
+    "author": "Sam McBratney",
+    "type": "picture book",
+    "why": "Comparisons of size and affection; good for maths words.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-013",
+    "title": "Panchatantra and Jataka tales (picture-book retellings)",
+    "author": "Various publishers",
+    "type": "folk tales",
+    "why": "Short animal fables for discussion of choices and consequences.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-014",
+    "title": "Press Here",
+    "author": "Herve Tullet",
+    "type": "interactive picture book",
+    "why": "Cause and effect without a screen.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-015",
+    "title": "The Day the Crayons Quit",
+    "author": "Drew Daywalt and Oliver Jeffers",
+    "type": "picture book",
+    "why": "Humour, colours and seeing other points of view.",
+    "stage_id": "S2",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-016",
+    "title": "Frog and Toad Are Friends",
+    "author": "Arnold Lobel",
+    "type": "early reader",
+    "why": "Gentle friendship stories children can read alone.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-017",
+    "title": "Grandma's Bag of Stories",
+    "author": "Sudha Murty",
+    "type": "story collection",
+    "why": "Indian tales told by a grandmother; great read-aloud and early independent reading.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-018",
+    "title": "Magic Tree House series",
+    "author": "Mary Pope Osborne",
+    "type": "early chapter books",
+    "why": "Adventure plus history and science facts; builds reading stamina.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-019",
+    "title": "Rosie Revere, Engineer / Ada Twist, Scientist",
+    "author": "Andrea Beaty and David Roberts",
+    "type": "picture books",
+    "why": "Celebrates curiosity, failure and persistence in STEM.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-020",
+    "title": "The Most Magnificent Thing",
+    "author": "Ashley Spires",
+    "type": "picture book",
+    "why": "Frustration, iteration and design thinking.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-021",
+    "title": "Tenali Raman and Akbar-Birbal stories",
+    "author": "Various (for example Amar Chitra Katha)",
+    "type": "stories and comics",
+    "why": "Wit and problem solving in classic Indian tales.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-022",
+    "title": "Tinkle comics",
+    "author": "Tinkle (Amar Chitra Katha)",
+    "type": "comics magazine",
+    "why": "Popular Indian comics that motivate reluctant readers.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-023",
+    "title": "Hello Ruby: Adventures in Coding",
+    "author": "Linda Liukas",
+    "type": "picture book",
+    "why": "Introduces computational thinking through story and unplugged activities.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-024",
+    "title": "Little People, Big Dreams series",
+    "author": "Maria Isabel Sanchez Vegara and others",
+    "type": "picture biographies",
+    "why": "Short biographies of scientists, artists and leaders.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-025",
+    "title": "Charlotte's Web",
+    "author": "E. B. White",
+    "type": "read-aloud chapter book",
+    "why": "Friendship, loss and kindness; best read aloud at this age.",
+    "stage_id": "S3",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-026",
+    "title": "Matilda",
+    "author": "Roald Dahl",
+    "type": "middle-grade novel",
+    "why": "Love of reading, courage and humour.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-027",
+    "title": "Wonder",
+    "author": "R. J. Palacio",
+    "type": "middle-grade novel",
+    "why": "Empathy, kindness and difference; great for family discussion.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-028",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J. K. Rowling",
+    "type": "fantasy",
+    "why": "Hugely motivating series that builds reading stamina.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-029",
+    "title": "The Blue Umbrella",
+    "author": "Ruskin Bond",
+    "type": "novella",
+    "why": "Short Indian classic about envy, kindness and village life.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-030",
+    "title": "Swami and Friends",
+    "author": "R. K. Narayan",
+    "type": "classic novel",
+    "why": "School life in fictional Malgudi; humour and friendship.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-031",
+    "title": "The Wild Robot",
+    "author": "Peter Brown",
+    "type": "middle-grade novel",
+    "why": "Nature, technology and belonging.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-032",
+    "title": "The Phantom Tollbooth",
+    "author": "Norton Juster",
+    "type": "fantasy",
+    "why": "Wordplay, numbers and the joy of learning.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-033",
+    "title": "Holes",
+    "author": "Louis Sachar",
+    "type": "novel",
+    "why": "Clever plot, justice and friendship.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-034",
+    "title": "The Adventures of Tintin",
+    "author": "Herge",
+    "type": "graphic novels",
+    "why": "World geography and adventure; strong reading motivation.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-035",
+    "title": "How I Taught My Grandmother to Read and Other Stories",
+    "author": "Sudha Murty",
+    "type": "story collection",
+    "why": "Short, warm stories about values and everyday life in India.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-036",
+    "title": "Diary of a Wimpy Kid",
+    "author": "Jeff Kinney",
+    "type": "illustrated novel",
+    "why": "Humour that hooks reluctant readers; talk about friendships and honesty.",
+    "stage_id": "S4",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-037",
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "type": "memoir",
+    "why": "History, identity and courage in a teenager's voice.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-038",
+    "title": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam with Arun Tiwari",
+    "type": "autobiography",
+    "why": "Persistence and science from a modest background; widely read in India.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-039",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "type": "classic novel",
+    "why": "Justice, prejudice and moral courage.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-040",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "type": "fantasy classic",
+    "why": "Adventure, courage and rich language.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-041",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "type": "classic novella",
+    "why": "Power, propaganda and political thinking.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-042",
+    "title": "The Feluda stories",
+    "author": "Satyajit Ray (translated)",
+    "type": "detective fiction",
+    "why": "Logic and observation in classic Bengali mysteries.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-043",
+    "title": "I Am Malala (Young Readers Edition)",
+    "author": "Malala Yousafzai with Patricia McCormick",
+    "type": "memoir",
+    "why": "Education, courage and activism.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-044",
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "type": "young adult novel",
+    "why": "War, words and humanity (some mature themes; best 14+).",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-045",
+    "title": "The Boy Who Harnessed the Wind (Young Readers Edition)",
+    "author": "William Kamkwamba and Bryan Mealer",
+    "type": "memoir",
+    "why": "Engineering and resilience in Malawi.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-046",
+    "title": "Malgudi Days",
+    "author": "R. K. Narayan",
+    "type": "short stories",
+    "why": "Classic Indian short stories rich in character.",
+    "stage_id": "S5",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-047",
+    "title": "Factfulness",
+    "author": "Hans Rosling",
+    "type": "non-fiction",
+    "why": "Data, global trends and resisting misconceptions.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-048",
+    "title": "Sophie's World",
+    "author": "Jostein Gaarder",
+    "type": "philosophy novel",
+    "why": "A readable tour of the history of philosophy.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-049",
+    "title": "1984",
+    "author": "George Orwell",
+    "type": "classic novel",
+    "why": "Surveillance, truth and freedom.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-050",
+    "title": "The Story of My Experiments with Truth",
+    "author": "M. K. Gandhi",
+    "type": "autobiography",
+    "why": "Ethics, self-examination and India's history.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-051",
+    "title": "A Short History of Nearly Everything",
+    "author": "Bill Bryson",
+    "type": "popular science",
+    "why": "Science as a story of discovery.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-052",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "type": "personal finance",
+    "why": "Behaviour and long-term thinking about money.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-053",
+    "title": "Long Walk to Freedom",
+    "author": "Nelson Mandela",
+    "type": "autobiography",
+    "why": "Leadership, justice and perseverance.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-054",
+    "title": "The Discovery of India",
+    "author": "Jawaharlal Nehru",
+    "type": "history",
+    "why": "A classic view of India's past; good for discussing perspective.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-055",
+    "title": "Surely You're Joking, Mr. Feynman!",
+    "author": "Richard P. Feynman",
+    "type": "memoir",
+    "why": "Curiosity and playful scientific thinking.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  },
+  {
+    "id": "BK-056",
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "type": "classic novel",
+    "why": "Colonialism and culture from an African perspective.",
+    "stage_id": "S6",
+    "availability": "India and international"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "principles": [
+    "Childhood is not a classroom. Planned activities should take a small part of the day; ordinary routines and free play carry most of the learning.",
+    "Short and often beats long and rare: 5-15 minute moments for under-5s, 15-45 minutes for older children.",
+    "Follow the child: skip, shorten or swap an activity if the child is tired, ill or uninterested.",
+    "Protect sleep, meals together, outdoor time and free play first; fit activities around them.",
+    "Weekends and holidays are for family, rest and exploration, with lighter plans.",
+    "On busy or hard days, the minimum plan is enough: one shared book, some active play, one warm conversation."
+  ],
+  "weekly_rules": [
+    "Cover every development category at least once every two weeks for ages 1-8 and once a month for ages 9-18, with physical activity, reading and free play every day.",
+    "Include at least 3 outdoor experiences a week and at least 1 family activity.",
+    "Repeat each new activity 2-3 times within two weeks before moving on (revision and repetition).",
+    "Keep at least one day a week with no planned activities.",
+    "In exam weeks, festivals, illness or travel, switch to the minimum plan."
+  ],
+  "minimum_plan": [
+    "One shared book or reading time",
+    "Some active play or movement",
+    "One warm conversation or cuddle",
+    "Enough sleep"
+  ],
+  "blocks": [
+    {
+      "id": "physical",
+      "name": "Physical activity"
+    },
+    {
+      "id": "intellectual",
+      "name": "Intellectual development"
+    },
+    {
+      "id": "creative",
+      "name": "Creative activity"
+    },
+    {
+      "id": "reading_language",
+      "name": "Reading or language"
+    },
+    {
+      "id": "emotional_social",
+      "name": "Emotional or social development"
+    },
+    {
+      "id": "practical_life",
+      "name": "Practical life skills"
+    },
+    {
+      "id": "free_play",
+      "name": "Free play and exploration"
+    }
+  ]
+}

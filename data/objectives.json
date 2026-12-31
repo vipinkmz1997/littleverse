@@ -1,0 +1,3476 @@
+[
+  {
+    "id": "OBJ-S1-PHY-01",
+    "stage_id": "S1",
+    "category_id": "physical_motor",
+    "text": "Walk, then run, on varied surfaces"
+  },
+  {
+    "id": "OBJ-S1-PHY-02",
+    "stage_id": "S1",
+    "category_id": "physical_motor",
+    "text": "Climb onto low furniture and back down safely"
+  },
+  {
+    "id": "OBJ-S1-PHY-03",
+    "stage_id": "S1",
+    "category_id": "physical_motor",
+    "text": "Use a pincer grasp to pick up small safe foods"
+  },
+  {
+    "id": "OBJ-S1-PHY-04",
+    "stage_id": "S1",
+    "category_id": "physical_motor",
+    "text": "Stack 2-4 blocks and scribble with a chunky crayon"
+  },
+  {
+    "id": "OBJ-S2-PHY-01",
+    "stage_id": "S2",
+    "category_id": "physical_motor",
+    "text": "Jump with two feet, hop on one foot, gallop"
+  },
+  {
+    "id": "OBJ-S2-PHY-02",
+    "stage_id": "S2",
+    "category_id": "physical_motor",
+    "text": "Catch a large ball and throw overhand"
+  },
+  {
+    "id": "OBJ-S2-PHY-03",
+    "stage_id": "S2",
+    "category_id": "physical_motor",
+    "text": "Use a tripod grip to draw shapes and a person"
+  },
+  {
+    "id": "OBJ-S2-PHY-04",
+    "stage_id": "S2",
+    "category_id": "physical_motor",
+    "text": "Cut along a line with child-safe scissors"
+  },
+  {
+    "id": "OBJ-S3-PHY-01",
+    "stage_id": "S3",
+    "category_id": "physical_motor",
+    "text": "Ride a bicycle and balance on a beam or kerb line"
+  },
+  {
+    "id": "OBJ-S3-PHY-02",
+    "stage_id": "S3",
+    "category_id": "physical_motor",
+    "text": "Skip with a rope"
+  },
+  {
+    "id": "OBJ-S3-PHY-03",
+    "stage_id": "S3",
+    "category_id": "physical_motor",
+    "text": "Write legibly with consistent letter size"
+  },
+  {
+    "id": "OBJ-S3-PHY-04",
+    "stage_id": "S3",
+    "category_id": "physical_motor",
+    "text": "Tie shoelaces and use tools like a ruler"
+  },
+  {
+    "id": "OBJ-S4-PHY-01",
+    "stage_id": "S4",
+    "category_id": "physical_motor",
+    "text": "Perform bodyweight strength moves with good form"
+  },
+  {
+    "id": "OBJ-S4-PHY-02",
+    "stage_id": "S4",
+    "category_id": "physical_motor",
+    "text": "Combine running, dodging and changing direction"
+  },
+  {
+    "id": "OBJ-S4-PHY-03",
+    "stage_id": "S4",
+    "category_id": "physical_motor",
+    "text": "Use fine motor skills for crafts, instruments or models"
+  },
+  {
+    "id": "OBJ-S5-PHY-01",
+    "stage_id": "S5",
+    "category_id": "physical_motor",
+    "text": "Maintain flexibility and coordination through growth spurts"
+  },
+  {
+    "id": "OBJ-S5-PHY-02",
+    "stage_id": "S5",
+    "category_id": "physical_motor",
+    "text": "Learn safe technique for strength training with supervision"
+  },
+  {
+    "id": "OBJ-S5-PHY-03",
+    "stage_id": "S5",
+    "category_id": "physical_motor",
+    "text": "Understand how the body adapts to training"
+  },
+  {
+    "id": "OBJ-S6-PHY-01",
+    "stage_id": "S6",
+    "category_id": "physical_motor",
+    "text": "Design and follow a personal fitness plan"
+  },
+  {
+    "id": "OBJ-S6-PHY-02",
+    "stage_id": "S6",
+    "category_id": "physical_motor",
+    "text": "Recognise overtraining and injury warning signs"
+  },
+  {
+    "id": "OBJ-S6-PHY-03",
+    "stage_id": "S6",
+    "category_id": "physical_motor",
+    "text": "Keep activity during stressful periods"
+  },
+  {
+    "id": "OBJ-S1-NUT-01",
+    "stage_id": "S1",
+    "category_id": "nutrition",
+    "text": "Eat a variety of textures from family meals, cut to safe sizes"
+  },
+  {
+    "id": "OBJ-S1-NUT-02",
+    "stage_id": "S1",
+    "category_id": "nutrition",
+    "text": "Self-feed with fingers and begin with a spoon"
+  },
+  {
+    "id": "OBJ-S1-NUT-03",
+    "stage_id": "S1",
+    "category_id": "nutrition",
+    "text": "Drink from an open cup"
+  },
+  {
+    "id": "OBJ-S2-NUT-01",
+    "stage_id": "S2",
+    "category_id": "nutrition",
+    "text": "Name common fruits, vegetables, grains and pulses"
+  },
+  {
+    "id": "OBJ-S2-NUT-02",
+    "stage_id": "S2",
+    "category_id": "nutrition",
+    "text": "Help wash, sort and mix food"
+  },
+  {
+    "id": "OBJ-S2-NUT-03",
+    "stage_id": "S2",
+    "category_id": "nutrition",
+    "text": "Serve self small portions and recognise fullness"
+  },
+  {
+    "id": "OBJ-S3-NUT-01",
+    "stage_id": "S3",
+    "category_id": "nutrition",
+    "text": "Describe what makes a balanced plate"
+  },
+  {
+    "id": "OBJ-S3-NUT-02",
+    "stage_id": "S3",
+    "category_id": "nutrition",
+    "text": "Prepare a simple cold snack with supervision"
+  },
+  {
+    "id": "OBJ-S3-NUT-03",
+    "stage_id": "S3",
+    "category_id": "nutrition",
+    "text": "Understand why water is the best everyday drink"
+  },
+  {
+    "id": "OBJ-S4-NUT-01",
+    "stage_id": "S4",
+    "category_id": "nutrition",
+    "text": "Cook a simple hot dish with supervision"
+  },
+  {
+    "id": "OBJ-S4-NUT-02",
+    "stage_id": "S4",
+    "category_id": "nutrition",
+    "text": "Read a food label for sugar and salt"
+  },
+  {
+    "id": "OBJ-S4-NUT-03",
+    "stage_id": "S4",
+    "category_id": "nutrition",
+    "text": "Plan a day of balanced meals"
+  },
+  {
+    "id": "OBJ-S5-NUT-01",
+    "stage_id": "S5",
+    "category_id": "nutrition",
+    "text": "Understand energy and protein needs during growth"
+  },
+  {
+    "id": "OBJ-S5-NUT-02",
+    "stage_id": "S5",
+    "category_id": "nutrition",
+    "text": "Spot unhelpful diet trends and supplement marketing"
+  },
+  {
+    "id": "OBJ-S5-NUT-03",
+    "stage_id": "S5",
+    "category_id": "nutrition",
+    "text": "Cook several meals independently"
+  },
+  {
+    "id": "OBJ-S6-NUT-01",
+    "stage_id": "S6",
+    "category_id": "nutrition",
+    "text": "Plan and shop for a week of meals on a budget"
+  },
+  {
+    "id": "OBJ-S6-NUT-02",
+    "stage_id": "S6",
+    "category_id": "nutrition",
+    "text": "Store and handle food safely"
+  },
+  {
+    "id": "OBJ-S6-NUT-03",
+    "stage_id": "S6",
+    "category_id": "nutrition",
+    "text": "Eat well during exams, travel or hostel life"
+  },
+  {
+    "id": "OBJ-S1-SLP-01",
+    "stage_id": "S1",
+    "category_id": "sleep_routines",
+    "text": "Follow a simple bedtime routine (bath, book, song, bed)"
+  },
+  {
+    "id": "OBJ-S1-SLP-02",
+    "stage_id": "S1",
+    "category_id": "sleep_routines",
+    "text": "Nap at regular times"
+  },
+  {
+    "id": "OBJ-S1-SLP-03",
+    "stage_id": "S1",
+    "category_id": "sleep_routines",
+    "text": "Settle with a comfort object"
+  },
+  {
+    "id": "OBJ-S2-SLP-01",
+    "stage_id": "S2",
+    "category_id": "sleep_routines",
+    "text": "Follow a picture routine chart for morning and bedtime"
+  },
+  {
+    "id": "OBJ-S2-SLP-02",
+    "stage_id": "S2",
+    "category_id": "sleep_routines",
+    "text": "Brush teeth with help twice a day"
+  },
+  {
+    "id": "OBJ-S2-SLP-03",
+    "stage_id": "S2",
+    "category_id": "sleep_routines",
+    "text": "Wind down without screens in the hour before bed"
+  },
+  {
+    "id": "OBJ-S3-SLP-01",
+    "stage_id": "S3",
+    "category_id": "sleep_routines",
+    "text": "Complete the bedtime routine with few reminders"
+  },
+  {
+    "id": "OBJ-S3-SLP-02",
+    "stage_id": "S3",
+    "category_id": "sleep_routines",
+    "text": "Understand why sleep helps learning and mood"
+  },
+  {
+    "id": "OBJ-S3-SLP-03",
+    "stage_id": "S3",
+    "category_id": "sleep_routines",
+    "text": "Keep weekday and weekend sleep times similar"
+  },
+  {
+    "id": "OBJ-S4-SLP-01",
+    "stage_id": "S4",
+    "category_id": "sleep_routines",
+    "text": "Keep devices out of the bedroom at night"
+  },
+  {
+    "id": "OBJ-S4-SLP-02",
+    "stage_id": "S4",
+    "category_id": "sleep_routines",
+    "text": "Plan homework and activities to protect sleep"
+  },
+  {
+    "id": "OBJ-S4-SLP-03",
+    "stage_id": "S4",
+    "category_id": "sleep_routines",
+    "text": "Recognise how tiredness affects mood and focus"
+  },
+  {
+    "id": "OBJ-S5-SLP-01",
+    "stage_id": "S5",
+    "category_id": "sleep_routines",
+    "text": "Understand the natural shift to later sleep in teens"
+  },
+  {
+    "id": "OBJ-S5-SLP-02",
+    "stage_id": "S5",
+    "category_id": "sleep_routines",
+    "text": "Use strategies like morning light and a fixed wake time"
+  },
+  {
+    "id": "OBJ-S5-SLP-03",
+    "stage_id": "S5",
+    "category_id": "sleep_routines",
+    "text": "Avoid caffeine and late-night screens"
+  },
+  {
+    "id": "OBJ-S6-SLP-01",
+    "stage_id": "S6",
+    "category_id": "sleep_routines",
+    "text": "Balance study, social life and sleep independently"
+  },
+  {
+    "id": "OBJ-S6-SLP-02",
+    "stage_id": "S6",
+    "category_id": "sleep_routines",
+    "text": "Recognise and seek help for persistent sleep problems"
+  },
+  {
+    "id": "OBJ-S6-SLP-03",
+    "stage_id": "S6",
+    "category_id": "sleep_routines",
+    "text": "Plan sleep around exams, travel and shift changes"
+  },
+  {
+    "id": "OBJ-S1-COG-01",
+    "stage_id": "S1",
+    "category_id": "cognitive",
+    "text": "Find hidden objects"
+  },
+  {
+    "id": "OBJ-S1-COG-02",
+    "stage_id": "S1",
+    "category_id": "cognitive",
+    "text": "Repeat actions to see what happens"
+  },
+  {
+    "id": "OBJ-S1-COG-03",
+    "stage_id": "S1",
+    "category_id": "cognitive",
+    "text": "Match simple shapes and sort by one feature"
+  },
+  {
+    "id": "OBJ-S2-COG-01",
+    "stage_id": "S2",
+    "category_id": "cognitive",
+    "text": "Hold simple rules in mind during games"
+  },
+  {
+    "id": "OBJ-S2-COG-02",
+    "stage_id": "S2",
+    "category_id": "cognitive",
+    "text": "Stop and start on a signal (impulse control)"
+  },
+  {
+    "id": "OBJ-S2-COG-03",
+    "stage_id": "S2",
+    "category_id": "cognitive",
+    "text": "Switch between two sorting rules"
+  },
+  {
+    "id": "OBJ-S2-COG-04",
+    "stage_id": "S2",
+    "category_id": "cognitive",
+    "text": "Remember and retell a short sequence"
+  },
+  {
+    "id": "OBJ-S3-COG-01",
+    "stage_id": "S3",
+    "category_id": "cognitive",
+    "text": "Classify and order objects by several features"
+  },
+  {
+    "id": "OBJ-S3-COG-02",
+    "stage_id": "S3",
+    "category_id": "cognitive",
+    "text": "Use simple memory strategies (repeating, grouping)"
+  },
+  {
+    "id": "OBJ-S3-COG-03",
+    "stage_id": "S3",
+    "category_id": "cognitive",
+    "text": "Plan steps before starting a task"
+  },
+  {
+    "id": "OBJ-S4-COG-01",
+    "stage_id": "S4",
+    "category_id": "cognitive",
+    "text": "Use strategy in games like chess, carrom or Uno"
+  },
+  {
+    "id": "OBJ-S4-COG-02",
+    "stage_id": "S4",
+    "category_id": "cognitive",
+    "text": "Reflect on what helps them learn"
+  },
+  {
+    "id": "OBJ-S4-COG-03",
+    "stage_id": "S4",
+    "category_id": "cognitive",
+    "text": "Hold and manipulate several pieces of information"
+  },
+  {
+    "id": "OBJ-S5-COG-01",
+    "stage_id": "S5",
+    "category_id": "cognitive",
+    "text": "Reason about hypotheticals and abstractions"
+  },
+  {
+    "id": "OBJ-S5-COG-02",
+    "stage_id": "S5",
+    "category_id": "cognitive",
+    "text": "Manage attention despite distractions"
+  },
+  {
+    "id": "OBJ-S5-COG-03",
+    "stage_id": "S5",
+    "category_id": "cognitive",
+    "text": "Break large goals into steps"
+  },
+  {
+    "id": "OBJ-S6-COG-01",
+    "stage_id": "S6",
+    "category_id": "cognitive",
+    "text": "Learn complex topics independently"
+  },
+  {
+    "id": "OBJ-S6-COG-02",
+    "stage_id": "S6",
+    "category_id": "cognitive",
+    "text": "Evaluate own reasoning for bias"
+  },
+  {
+    "id": "OBJ-S6-COG-03",
+    "stage_id": "S6",
+    "category_id": "cognitive",
+    "text": "Make decisions weighing long-term consequences"
+  },
+  {
+    "id": "OBJ-S1-CRT-01",
+    "stage_id": "S1",
+    "category_id": "critical_thinking",
+    "text": "Try different ways to reach or open something"
+  },
+  {
+    "id": "OBJ-S1-CRT-02",
+    "stage_id": "S1",
+    "category_id": "critical_thinking",
+    "text": "Notice when something is different or missing"
+  },
+  {
+    "id": "OBJ-S2-CRT-01",
+    "stage_id": "S2",
+    "category_id": "critical_thinking",
+    "text": "Ask and answer why and what-if questions"
+  },
+  {
+    "id": "OBJ-S2-CRT-02",
+    "stage_id": "S2",
+    "category_id": "critical_thinking",
+    "text": "Predict what will happen and check"
+  },
+  {
+    "id": "OBJ-S2-CRT-03",
+    "stage_id": "S2",
+    "category_id": "critical_thinking",
+    "text": "Solve simple puzzles with 6-24 pieces"
+  },
+  {
+    "id": "OBJ-S3-CRT-01",
+    "stage_id": "S3",
+    "category_id": "critical_thinking",
+    "text": "Give a reason for an opinion"
+  },
+  {
+    "id": "OBJ-S3-CRT-02",
+    "stage_id": "S3",
+    "category_id": "critical_thinking",
+    "text": "Spot when something does not make sense in a story or claim"
+  },
+  {
+    "id": "OBJ-S3-CRT-03",
+    "stage_id": "S3",
+    "category_id": "critical_thinking",
+    "text": "Try several solutions to a problem and compare"
+  },
+  {
+    "id": "OBJ-S4-CRT-01",
+    "stage_id": "S4",
+    "category_id": "critical_thinking",
+    "text": "Tell fact from opinion"
+  },
+  {
+    "id": "OBJ-S4-CRT-02",
+    "stage_id": "S4",
+    "category_id": "critical_thinking",
+    "text": "Check a claim using two sources"
+  },
+  {
+    "id": "OBJ-S4-CRT-03",
+    "stage_id": "S4",
+    "category_id": "critical_thinking",
+    "text": "Identify assumptions in an argument"
+  },
+  {
+    "id": "OBJ-S5-CRT-01",
+    "stage_id": "S5",
+    "category_id": "critical_thinking",
+    "text": "Recognise common logical fallacies"
+  },
+  {
+    "id": "OBJ-S5-CRT-02",
+    "stage_id": "S5",
+    "category_id": "critical_thinking",
+    "text": "Notice confirmation bias in self and media"
+  },
+  {
+    "id": "OBJ-S5-CRT-03",
+    "stage_id": "S5",
+    "category_id": "critical_thinking",
+    "text": "Solve open-ended problems with no single answer"
+  },
+  {
+    "id": "OBJ-S6-CRT-01",
+    "stage_id": "S6",
+    "category_id": "critical_thinking",
+    "text": "Evaluate research, statistics and expert claims"
+  },
+  {
+    "id": "OBJ-S6-CRT-02",
+    "stage_id": "S6",
+    "category_id": "critical_thinking",
+    "text": "Make reasoned decisions under uncertainty"
+  },
+  {
+    "id": "OBJ-S6-CRT-03",
+    "stage_id": "S6",
+    "category_id": "critical_thinking",
+    "text": "Construct and defend a well-reasoned position"
+  },
+  {
+    "id": "OBJ-S1-MAT-01",
+    "stage_id": "S1",
+    "category_id": "mathematics",
+    "text": "Understand 'more' and 'all gone'"
+  },
+  {
+    "id": "OBJ-S1-MAT-02",
+    "stage_id": "S1",
+    "category_id": "mathematics",
+    "text": "Fit shapes into matching holes"
+  },
+  {
+    "id": "OBJ-S1-MAT-03",
+    "stage_id": "S1",
+    "category_id": "mathematics",
+    "text": "Notice simple repeating patterns in songs and routines"
+  },
+  {
+    "id": "OBJ-S2-MAT-01",
+    "stage_id": "S2",
+    "category_id": "mathematics",
+    "text": "Count objects to 10, then 20, with one-to-one correspondence"
+  },
+  {
+    "id": "OBJ-S2-MAT-02",
+    "stage_id": "S2",
+    "category_id": "mathematics",
+    "text": "Recognise numerals 1-10"
+  },
+  {
+    "id": "OBJ-S2-MAT-03",
+    "stage_id": "S2",
+    "category_id": "mathematics",
+    "text": "Compare sizes and quantities"
+  },
+  {
+    "id": "OBJ-S2-MAT-04",
+    "stage_id": "S2",
+    "category_id": "mathematics",
+    "text": "Name basic 2D shapes and create AB patterns"
+  },
+  {
+    "id": "OBJ-S3-MAT-01",
+    "stage_id": "S3",
+    "category_id": "mathematics",
+    "text": "Add and subtract within 100 using strategies"
+  },
+  {
+    "id": "OBJ-S3-MAT-02",
+    "stage_id": "S3",
+    "category_id": "mathematics",
+    "text": "Understand place value to 1,000"
+  },
+  {
+    "id": "OBJ-S3-MAT-03",
+    "stage_id": "S3",
+    "category_id": "mathematics",
+    "text": "Begin multiplication as repeated addition"
+  },
+  {
+    "id": "OBJ-S3-MAT-04",
+    "stage_id": "S3",
+    "category_id": "mathematics",
+    "text": "Measure length, weight and time with simple tools"
+  },
+  {
+    "id": "OBJ-S4-MAT-01",
+    "stage_id": "S4",
+    "category_id": "mathematics",
+    "text": "Know multiplication facts to 10 x 10"
+  },
+  {
+    "id": "OBJ-S4-MAT-02",
+    "stage_id": "S4",
+    "category_id": "mathematics",
+    "text": "Work with fractions, decimals and percentages"
+  },
+  {
+    "id": "OBJ-S4-MAT-03",
+    "stage_id": "S4",
+    "category_id": "mathematics",
+    "text": "Calculate area, perimeter and angles"
+  },
+  {
+    "id": "OBJ-S4-MAT-04",
+    "stage_id": "S4",
+    "category_id": "mathematics",
+    "text": "Read and make bar graphs and simple averages"
+  },
+  {
+    "id": "OBJ-S5-MAT-01",
+    "stage_id": "S5",
+    "category_id": "mathematics",
+    "text": "Solve linear equations and work with variables"
+  },
+  {
+    "id": "OBJ-S5-MAT-02",
+    "stage_id": "S5",
+    "category_id": "mathematics",
+    "text": "Use ratios, proportions and percentages in real life"
+  },
+  {
+    "id": "OBJ-S5-MAT-03",
+    "stage_id": "S5",
+    "category_id": "mathematics",
+    "text": "Apply geometry (Pythagoras, similarity)"
+  },
+  {
+    "id": "OBJ-S5-MAT-04",
+    "stage_id": "S5",
+    "category_id": "mathematics",
+    "text": "Understand probability and basic statistics"
+  },
+  {
+    "id": "OBJ-S6-MAT-01",
+    "stage_id": "S6",
+    "category_id": "mathematics",
+    "text": "Apply functions, calculus or statistics as chosen in school"
+  },
+  {
+    "id": "OBJ-S6-MAT-02",
+    "stage_id": "S6",
+    "category_id": "mathematics",
+    "text": "Model real problems mathematically"
+  },
+  {
+    "id": "OBJ-S6-MAT-03",
+    "stage_id": "S6",
+    "category_id": "mathematics",
+    "text": "Interpret data and statistical claims critically"
+  },
+  {
+    "id": "OBJ-S6-MAT-04",
+    "stage_id": "S6",
+    "category_id": "mathematics",
+    "text": "Use spreadsheets for analysis"
+  },
+  {
+    "id": "OBJ-S1-ART-01",
+    "stage_id": "S1",
+    "category_id": "creativity_art",
+    "text": "Explore paint, dough, water and sand freely"
+  },
+  {
+    "id": "OBJ-S1-ART-02",
+    "stage_id": "S1",
+    "category_id": "creativity_art",
+    "text": "Make marks with crayons"
+  },
+  {
+    "id": "OBJ-S1-ART-03",
+    "stage_id": "S1",
+    "category_id": "creativity_art",
+    "text": "Begin simple pretend actions"
+  },
+  {
+    "id": "OBJ-S2-ART-01",
+    "stage_id": "S2",
+    "category_id": "creativity_art",
+    "text": "Create role-play scenarios with others"
+  },
+  {
+    "id": "OBJ-S2-ART-02",
+    "stage_id": "S2",
+    "category_id": "creativity_art",
+    "text": "Use many materials to make pictures and models"
+  },
+  {
+    "id": "OBJ-S2-ART-03",
+    "stage_id": "S2",
+    "category_id": "creativity_art",
+    "text": "Tell stories about their art"
+  },
+  {
+    "id": "OBJ-S3-ART-01",
+    "stage_id": "S3",
+    "category_id": "creativity_art",
+    "text": "Learn basic art techniques (mixing colours, shading, collage)"
+  },
+  {
+    "id": "OBJ-S3-ART-02",
+    "stage_id": "S3",
+    "category_id": "creativity_art",
+    "text": "Plan and build an imaginative project"
+  },
+  {
+    "id": "OBJ-S3-ART-03",
+    "stage_id": "S3",
+    "category_id": "creativity_art",
+    "text": "Invent stories, games or characters"
+  },
+  {
+    "id": "OBJ-S4-ART-01",
+    "stage_id": "S4",
+    "category_id": "creativity_art",
+    "text": "Develop skill in one or more art forms"
+  },
+  {
+    "id": "OBJ-S4-ART-02",
+    "stage_id": "S4",
+    "category_id": "creativity_art",
+    "text": "Use the design cycle: idea, prototype, test, improve"
+  },
+  {
+    "id": "OBJ-S4-ART-03",
+    "stage_id": "S4",
+    "category_id": "creativity_art",
+    "text": "Give and receive feedback kindly"
+  },
+  {
+    "id": "OBJ-S5-ART-01",
+    "stage_id": "S5",
+    "category_id": "creativity_art",
+    "text": "Use art to express ideas and feelings"
+  },
+  {
+    "id": "OBJ-S5-ART-02",
+    "stage_id": "S5",
+    "category_id": "creativity_art",
+    "text": "Study artists and styles from different cultures"
+  },
+  {
+    "id": "OBJ-S5-ART-03",
+    "stage_id": "S5",
+    "category_id": "creativity_art",
+    "text": "Complete a substantial creative project"
+  },
+  {
+    "id": "OBJ-S6-ART-01",
+    "stage_id": "S6",
+    "category_id": "creativity_art",
+    "text": "Build a portfolio in a chosen medium"
+  },
+  {
+    "id": "OBJ-S6-ART-02",
+    "stage_id": "S6",
+    "category_id": "creativity_art",
+    "text": "Use creativity to solve real problems"
+  },
+  {
+    "id": "OBJ-S6-ART-03",
+    "stage_id": "S6",
+    "category_id": "creativity_art",
+    "text": "Collaborate on creative work for an audience"
+  },
+  {
+    "id": "OBJ-S1-RDG-01",
+    "stage_id": "S1",
+    "category_id": "reading_literature",
+    "text": "Look at board books and point to pictures"
+  },
+  {
+    "id": "OBJ-S1-RDG-02",
+    "stage_id": "S1",
+    "category_id": "reading_literature",
+    "text": "Turn pages and lift flaps"
+  },
+  {
+    "id": "OBJ-S1-RDG-03",
+    "stage_id": "S1",
+    "category_id": "reading_literature",
+    "text": "Enjoy repeated favourite books"
+  },
+  {
+    "id": "OBJ-S2-RDG-01",
+    "stage_id": "S2",
+    "category_id": "reading_literature",
+    "text": "Hear rhymes and first sounds in words"
+  },
+  {
+    "id": "OBJ-S2-RDG-02",
+    "stage_id": "S2",
+    "category_id": "reading_literature",
+    "text": "Know that print carries meaning and reads left to right (in English, Hindi and most Indian scripts)"
+  },
+  {
+    "id": "OBJ-S2-RDG-03",
+    "stage_id": "S2",
+    "category_id": "reading_literature",
+    "text": "Retell familiar stories"
+  },
+  {
+    "id": "OBJ-S2-RDG-04",
+    "stage_id": "S2",
+    "category_id": "reading_literature",
+    "text": "Recognise some letters, especially in their name"
+  },
+  {
+    "id": "OBJ-S3-RDG-01",
+    "stage_id": "S3",
+    "category_id": "reading_literature",
+    "text": "Blend sounds to read simple words, then sentences"
+  },
+  {
+    "id": "OBJ-S3-RDG-02",
+    "stage_id": "S3",
+    "category_id": "reading_literature",
+    "text": "Read early chapter books with growing fluency"
+  },
+  {
+    "id": "OBJ-S3-RDG-03",
+    "stage_id": "S3",
+    "category_id": "reading_literature",
+    "text": "Answer who, what, why questions about a text"
+  },
+  {
+    "id": "OBJ-S3-RDG-04",
+    "stage_id": "S3",
+    "category_id": "reading_literature",
+    "text": "Choose books by interest"
+  },
+  {
+    "id": "OBJ-S4-RDG-01",
+    "stage_id": "S4",
+    "category_id": "reading_literature",
+    "text": "Read longer novels and non-fiction independently"
+  },
+  {
+    "id": "OBJ-S4-RDG-02",
+    "stage_id": "S4",
+    "category_id": "reading_literature",
+    "text": "Summarise, infer and compare texts"
+  },
+  {
+    "id": "OBJ-S4-RDG-03",
+    "stage_id": "S4",
+    "category_id": "reading_literature",
+    "text": "Explore genres: mystery, fantasy, biography, science"
+  },
+  {
+    "id": "OBJ-S5-RDG-01",
+    "stage_id": "S5",
+    "category_id": "reading_literature",
+    "text": "Analyse themes, symbols and author purpose"
+  },
+  {
+    "id": "OBJ-S5-RDG-02",
+    "stage_id": "S5",
+    "category_id": "reading_literature",
+    "text": "Read classics and contemporary literature from many cultures"
+  },
+  {
+    "id": "OBJ-S5-RDG-03",
+    "stage_id": "S5",
+    "category_id": "reading_literature",
+    "text": "Read critically across news and long-form articles"
+  },
+  {
+    "id": "OBJ-S6-RDG-01",
+    "stage_id": "S6",
+    "category_id": "reading_literature",
+    "text": "Read complex literature and non-fiction independently"
+  },
+  {
+    "id": "OBJ-S6-RDG-02",
+    "stage_id": "S6",
+    "category_id": "reading_literature",
+    "text": "Synthesise ideas across books"
+  },
+  {
+    "id": "OBJ-S6-RDG-03",
+    "stage_id": "S6",
+    "category_id": "reading_literature",
+    "text": "Keep reading habits despite exam pressure"
+  },
+  {
+    "id": "OBJ-S1-LAN-01",
+    "stage_id": "S1",
+    "category_id": "language_communication",
+    "text": "Respond to name and simple words"
+  },
+  {
+    "id": "OBJ-S1-LAN-02",
+    "stage_id": "S1",
+    "category_id": "language_communication",
+    "text": "Use gestures, sounds and first words"
+  },
+  {
+    "id": "OBJ-S1-LAN-03",
+    "stage_id": "S1",
+    "category_id": "language_communication",
+    "text": "Combine two words by about two years"
+  },
+  {
+    "id": "OBJ-S2-LAN-01",
+    "stage_id": "S2",
+    "category_id": "language_communication",
+    "text": "Hold back-and-forth conversations"
+  },
+  {
+    "id": "OBJ-S2-LAN-02",
+    "stage_id": "S2",
+    "category_id": "language_communication",
+    "text": "Use full sentences and ask questions"
+  },
+  {
+    "id": "OBJ-S2-LAN-03",
+    "stage_id": "S2",
+    "category_id": "language_communication",
+    "text": "Tell what happened in their day"
+  },
+  {
+    "id": "OBJ-S2-LAN-04",
+    "stage_id": "S2",
+    "category_id": "language_communication",
+    "text": "Learn songs and rhymes in home and other languages"
+  },
+  {
+    "id": "OBJ-S3-LAN-01",
+    "stage_id": "S3",
+    "category_id": "language_communication",
+    "text": "Explain ideas clearly and listen to others"
+  },
+  {
+    "id": "OBJ-S3-LAN-02",
+    "stage_id": "S3",
+    "category_id": "language_communication",
+    "text": "Write sentences and short stories"
+  },
+  {
+    "id": "OBJ-S3-LAN-03",
+    "stage_id": "S3",
+    "category_id": "language_communication",
+    "text": "Build vocabulary from books and talk"
+  },
+  {
+    "id": "OBJ-S4-LAN-01",
+    "stage_id": "S4",
+    "category_id": "language_communication",
+    "text": "Write organised paragraphs, letters and reports"
+  },
+  {
+    "id": "OBJ-S4-LAN-02",
+    "stage_id": "S4",
+    "category_id": "language_communication",
+    "text": "Present to a small audience"
+  },
+  {
+    "id": "OBJ-S4-LAN-03",
+    "stage_id": "S4",
+    "category_id": "language_communication",
+    "text": "Persuade with reasons and examples"
+  },
+  {
+    "id": "OBJ-S5-LAN-01",
+    "stage_id": "S5",
+    "category_id": "language_communication",
+    "text": "Write essays and creative pieces with a personal voice"
+  },
+  {
+    "id": "OBJ-S5-LAN-02",
+    "stage_id": "S5",
+    "category_id": "language_communication",
+    "text": "Debate respectfully"
+  },
+  {
+    "id": "OBJ-S5-LAN-03",
+    "stage_id": "S5",
+    "category_id": "language_communication",
+    "text": "Adapt language for audience and purpose"
+  },
+  {
+    "id": "OBJ-S5-LAN-04",
+    "stage_id": "S5",
+    "category_id": "language_communication",
+    "text": "Strengthen a second or third language"
+  },
+  {
+    "id": "OBJ-S6-LAN-01",
+    "stage_id": "S6",
+    "category_id": "language_communication",
+    "text": "Write applications, CVs and formal emails"
+  },
+  {
+    "id": "OBJ-S6-LAN-02",
+    "stage_id": "S6",
+    "category_id": "language_communication",
+    "text": "Negotiate and resolve disagreements in words"
+  },
+  {
+    "id": "OBJ-S6-LAN-03",
+    "stage_id": "S6",
+    "category_id": "language_communication",
+    "text": "Communicate across cultures"
+  },
+  {
+    "id": "OBJ-S1-SPT-01",
+    "stage_id": "S1",
+    "category_id": "sports_fitness",
+    "text": "Push, pull, carry, roll and chase"
+  },
+  {
+    "id": "OBJ-S1-SPT-02",
+    "stage_id": "S1",
+    "category_id": "sports_fitness",
+    "text": "Enjoy water play with an adult within arm's reach"
+  },
+  {
+    "id": "OBJ-S2-SPT-01",
+    "stage_id": "S2",
+    "category_id": "sports_fitness",
+    "text": "Run, jump, throw, catch, kick and balance in games"
+  },
+  {
+    "id": "OBJ-S2-SPT-02",
+    "stage_id": "S2",
+    "category_id": "sports_fitness",
+    "text": "Ride a tricycle or balance bike"
+  },
+  {
+    "id": "OBJ-S2-SPT-03",
+    "stage_id": "S2",
+    "category_id": "sports_fitness",
+    "text": "Begin water confidence with a trained instructor where available"
+  },
+  {
+    "id": "OBJ-S3-SPT-01",
+    "stage_id": "S3",
+    "category_id": "sports_fitness",
+    "text": "Try several sports and games"
+  },
+  {
+    "id": "OBJ-S3-SPT-02",
+    "stage_id": "S3",
+    "category_id": "sports_fitness",
+    "text": "Learn basic swimming and water safety skills"
+  },
+  {
+    "id": "OBJ-S3-SPT-03",
+    "stage_id": "S3",
+    "category_id": "sports_fitness",
+    "text": "Understand rules and fair play"
+  },
+  {
+    "id": "OBJ-S4-SPT-01",
+    "stage_id": "S4",
+    "category_id": "sports_fitness",
+    "text": "Develop technique in chosen sports"
+  },
+  {
+    "id": "OBJ-S4-SPT-02",
+    "stage_id": "S4",
+    "category_id": "sports_fitness",
+    "text": "Play in a team with roles and tactics"
+  },
+  {
+    "id": "OBJ-S4-SPT-03",
+    "stage_id": "S4",
+    "category_id": "sports_fitness",
+    "text": "Warm up and cool down properly"
+  },
+  {
+    "id": "OBJ-S5-SPT-01",
+    "stage_id": "S5",
+    "category_id": "sports_fitness",
+    "text": "Train progressively with rest days"
+  },
+  {
+    "id": "OBJ-S5-SPT-02",
+    "stage_id": "S5",
+    "category_id": "sports_fitness",
+    "text": "Handle winning and losing"
+  },
+  {
+    "id": "OBJ-S5-SPT-03",
+    "stage_id": "S5",
+    "category_id": "sports_fitness",
+    "text": "Know concussion signs and safe practice"
+  },
+  {
+    "id": "OBJ-S6-SPT-01",
+    "stage_id": "S6",
+    "category_id": "sports_fitness",
+    "text": "Choose activities they can continue as adults"
+  },
+  {
+    "id": "OBJ-S6-SPT-02",
+    "stage_id": "S6",
+    "category_id": "sports_fitness",
+    "text": "Lead or coach younger players"
+  },
+  {
+    "id": "OBJ-S6-SPT-03",
+    "stage_id": "S6",
+    "category_id": "sports_fitness",
+    "text": "Combine fitness with busy schedules"
+  },
+  {
+    "id": "OBJ-S1-MUS-01",
+    "stage_id": "S1",
+    "category_id": "music",
+    "text": "Respond to music by bouncing and swaying"
+  },
+  {
+    "id": "OBJ-S1-MUS-02",
+    "stage_id": "S1",
+    "category_id": "music",
+    "text": "Make sounds with shakers and pots"
+  },
+  {
+    "id": "OBJ-S1-MUS-03",
+    "stage_id": "S1",
+    "category_id": "music",
+    "text": "Enjoy lullabies and action songs"
+  },
+  {
+    "id": "OBJ-S2-MUS-01",
+    "stage_id": "S2",
+    "category_id": "music",
+    "text": "Sing simple songs and rhymes"
+  },
+  {
+    "id": "OBJ-S2-MUS-02",
+    "stage_id": "S2",
+    "category_id": "music",
+    "text": "Keep a steady beat with claps or a drum"
+  },
+  {
+    "id": "OBJ-S2-MUS-03",
+    "stage_id": "S2",
+    "category_id": "music",
+    "text": "Explore loud/soft and fast/slow"
+  },
+  {
+    "id": "OBJ-S3-MUS-01",
+    "stage_id": "S3",
+    "category_id": "music",
+    "text": "Copy rhythms and melodies"
+  },
+  {
+    "id": "OBJ-S3-MUS-02",
+    "stage_id": "S3",
+    "category_id": "music",
+    "text": "Try a simple instrument (recorder, keyboard, ukulele, tabla, harmonium)"
+  },
+  {
+    "id": "OBJ-S3-MUS-03",
+    "stage_id": "S3",
+    "category_id": "music",
+    "text": "Listen to music from different cultures"
+  },
+  {
+    "id": "OBJ-S4-MUS-01",
+    "stage_id": "S4",
+    "category_id": "music",
+    "text": "Practise an instrument or voice regularly"
+  },
+  {
+    "id": "OBJ-S4-MUS-02",
+    "stage_id": "S4",
+    "category_id": "music",
+    "text": "Learn notation (staff, sargam or tabs)"
+  },
+  {
+    "id": "OBJ-S4-MUS-03",
+    "stage_id": "S4",
+    "category_id": "music",
+    "text": "Play or sing with others"
+  },
+  {
+    "id": "OBJ-S5-MUS-01",
+    "stage_id": "S5",
+    "category_id": "music",
+    "text": "Join a band, choir or ensemble"
+  },
+  {
+    "id": "OBJ-S5-MUS-02",
+    "stage_id": "S5",
+    "category_id": "music",
+    "text": "Explore genres and music history"
+  },
+  {
+    "id": "OBJ-S5-MUS-03",
+    "stage_id": "S5",
+    "category_id": "music",
+    "text": "Compose or arrange music"
+  },
+  {
+    "id": "OBJ-S6-MUS-01",
+    "stage_id": "S6",
+    "category_id": "music",
+    "text": "Pursue music for joy or as a serious discipline"
+  },
+  {
+    "id": "OBJ-S6-MUS-02",
+    "stage_id": "S6",
+    "category_id": "music",
+    "text": "Record, produce or perform"
+  },
+  {
+    "id": "OBJ-S6-MUS-03",
+    "stage_id": "S6",
+    "category_id": "music",
+    "text": "Teach or mentor younger musicians"
+  },
+  {
+    "id": "OBJ-S1-DNC-01",
+    "stage_id": "S1",
+    "category_id": "dance_movement",
+    "text": "Bounce, sway and turn to music"
+  },
+  {
+    "id": "OBJ-S1-DNC-02",
+    "stage_id": "S1",
+    "category_id": "dance_movement",
+    "text": "Copy simple actions in songs"
+  },
+  {
+    "id": "OBJ-S2-DNC-01",
+    "stage_id": "S2",
+    "category_id": "dance_movement",
+    "text": "Move to different tempos"
+  },
+  {
+    "id": "OBJ-S2-DNC-02",
+    "stage_id": "S2",
+    "category_id": "dance_movement",
+    "text": "Freeze and start on cue"
+  },
+  {
+    "id": "OBJ-S2-DNC-03",
+    "stage_id": "S2",
+    "category_id": "dance_movement",
+    "text": "Act out stories with movement"
+  },
+  {
+    "id": "OBJ-S3-DNC-01",
+    "stage_id": "S3",
+    "category_id": "dance_movement",
+    "text": "Learn short dance sequences"
+  },
+  {
+    "id": "OBJ-S3-DNC-02",
+    "stage_id": "S3",
+    "category_id": "dance_movement",
+    "text": "Create a short dance with a friend"
+  },
+  {
+    "id": "OBJ-S3-DNC-03",
+    "stage_id": "S3",
+    "category_id": "dance_movement",
+    "text": "Try folk and classical dance forms"
+  },
+  {
+    "id": "OBJ-S4-DNC-01",
+    "stage_id": "S4",
+    "category_id": "dance_movement",
+    "text": "Learn technique in a chosen style"
+  },
+  {
+    "id": "OBJ-S4-DNC-02",
+    "stage_id": "S4",
+    "category_id": "dance_movement",
+    "text": "Improve flexibility and posture"
+  },
+  {
+    "id": "OBJ-S4-DNC-03",
+    "stage_id": "S4",
+    "category_id": "dance_movement",
+    "text": "Perform in a group"
+  },
+  {
+    "id": "OBJ-S5-DNC-01",
+    "stage_id": "S5",
+    "category_id": "dance_movement",
+    "text": "Choreograph a piece"
+  },
+  {
+    "id": "OBJ-S5-DNC-02",
+    "stage_id": "S5",
+    "category_id": "dance_movement",
+    "text": "Study dance from different cultures"
+  },
+  {
+    "id": "OBJ-S5-DNC-03",
+    "stage_id": "S5",
+    "category_id": "dance_movement",
+    "text": "Use dance for fitness and expression"
+  },
+  {
+    "id": "OBJ-S6-DNC-01",
+    "stage_id": "S6",
+    "category_id": "dance_movement",
+    "text": "Pursue advanced training or recreational dance"
+  },
+  {
+    "id": "OBJ-S6-DNC-02",
+    "stage_id": "S6",
+    "category_id": "dance_movement",
+    "text": "Teach or lead dance sessions"
+  },
+  {
+    "id": "OBJ-S1-SCI-01",
+    "stage_id": "S1",
+    "category_id": "science",
+    "text": "Explore textures, temperatures (safe), sounds and light"
+  },
+  {
+    "id": "OBJ-S1-SCI-02",
+    "stage_id": "S1",
+    "category_id": "science",
+    "text": "Watch animals, plants, water and sky"
+  },
+  {
+    "id": "OBJ-S2-SCI-01",
+    "stage_id": "S2",
+    "category_id": "science",
+    "text": "Observe plants, animals, weather and materials"
+  },
+  {
+    "id": "OBJ-S2-SCI-02",
+    "stage_id": "S2",
+    "category_id": "science",
+    "text": "Predict and test (sink or float, melt or not)"
+  },
+  {
+    "id": "OBJ-S2-SCI-03",
+    "stage_id": "S2",
+    "category_id": "science",
+    "text": "Name body parts and senses"
+  },
+  {
+    "id": "OBJ-S3-SCI-01",
+    "stage_id": "S3",
+    "category_id": "science",
+    "text": "Grow a plant and record changes"
+  },
+  {
+    "id": "OBJ-S3-SCI-02",
+    "stage_id": "S3",
+    "category_id": "science",
+    "text": "Understand states of matter, magnets, light and sound"
+  },
+  {
+    "id": "OBJ-S3-SCI-03",
+    "stage_id": "S3",
+    "category_id": "science",
+    "text": "Learn basic human body systems"
+  },
+  {
+    "id": "OBJ-S3-SCI-04",
+    "stage_id": "S3",
+    "category_id": "science",
+    "text": "Record observations with drawings and charts"
+  },
+  {
+    "id": "OBJ-S4-SCI-01",
+    "stage_id": "S4",
+    "category_id": "science",
+    "text": "Design a fair test, changing one variable"
+  },
+  {
+    "id": "OBJ-S4-SCI-02",
+    "stage_id": "S4",
+    "category_id": "science",
+    "text": "Learn ecosystems, cells, energy, electricity basics"
+  },
+  {
+    "id": "OBJ-S4-SCI-03",
+    "stage_id": "S4",
+    "category_id": "science",
+    "text": "Use measurement and graphs to analyse results"
+  },
+  {
+    "id": "OBJ-S5-SCI-01",
+    "stage_id": "S5",
+    "category_id": "science",
+    "text": "Study physics, chemistry and biology concepts in depth"
+  },
+  {
+    "id": "OBJ-S5-SCI-02",
+    "stage_id": "S5",
+    "category_id": "science",
+    "text": "Evaluate scientific claims in media"
+  },
+  {
+    "id": "OBJ-S5-SCI-03",
+    "stage_id": "S5",
+    "category_id": "science",
+    "text": "Carry out an independent investigation"
+  },
+  {
+    "id": "OBJ-S6-SCI-01",
+    "stage_id": "S6",
+    "category_id": "science",
+    "text": "Read and interpret scientific papers at an introductory level"
+  },
+  {
+    "id": "OBJ-S6-SCI-02",
+    "stage_id": "S6",
+    "category_id": "science",
+    "text": "Conduct a research project with a mentor"
+  },
+  {
+    "id": "OBJ-S6-SCI-03",
+    "stage_id": "S6",
+    "category_id": "science",
+    "text": "Understand the ethics and limits of science"
+  },
+  {
+    "id": "OBJ-S1-TEC-01",
+    "stage_id": "S1",
+    "category_id": "technology_engineering",
+    "text": "Push buttons, open lids and use switches on toys"
+  },
+  {
+    "id": "OBJ-S1-TEC-02",
+    "stage_id": "S1",
+    "category_id": "technology_engineering",
+    "text": "Stack and knock down"
+  },
+  {
+    "id": "OBJ-S2-TEC-01",
+    "stage_id": "S2",
+    "category_id": "technology_engineering",
+    "text": "Build towers, bridges and ramps from blocks"
+  },
+  {
+    "id": "OBJ-S2-TEC-02",
+    "stage_id": "S2",
+    "category_id": "technology_engineering",
+    "text": "Name everyday machines and what they do"
+  },
+  {
+    "id": "OBJ-S2-TEC-03",
+    "stage_id": "S2",
+    "category_id": "technology_engineering",
+    "text": "Use simple tools with supervision"
+  },
+  {
+    "id": "OBJ-S3-TEC-01",
+    "stage_id": "S3",
+    "category_id": "technology_engineering",
+    "text": "Explore levers, wheels, pulleys and ramps"
+  },
+  {
+    "id": "OBJ-S3-TEC-02",
+    "stage_id": "S3",
+    "category_id": "technology_engineering",
+    "text": "Design and build to solve a simple problem"
+  },
+  {
+    "id": "OBJ-S3-TEC-03",
+    "stage_id": "S3",
+    "category_id": "technology_engineering",
+    "text": "Take apart an old safe device with an adult"
+  },
+  {
+    "id": "OBJ-S4-TEC-01",
+    "stage_id": "S4",
+    "category_id": "technology_engineering",
+    "text": "Follow the design cycle on a project"
+  },
+  {
+    "id": "OBJ-S4-TEC-02",
+    "stage_id": "S4",
+    "category_id": "technology_engineering",
+    "text": "Build simple circuits"
+  },
+  {
+    "id": "OBJ-S4-TEC-03",
+    "stage_id": "S4",
+    "category_id": "technology_engineering",
+    "text": "Try beginner robotics kits or cardboard automata"
+  },
+  {
+    "id": "OBJ-S5-TEC-01",
+    "stage_id": "S5",
+    "category_id": "technology_engineering",
+    "text": "Program a robot or microcontroller"
+  },
+  {
+    "id": "OBJ-S5-TEC-02",
+    "stage_id": "S5",
+    "category_id": "technology_engineering",
+    "text": "Prototype a solution to a real problem"
+  },
+  {
+    "id": "OBJ-S5-TEC-03",
+    "stage_id": "S5",
+    "category_id": "technology_engineering",
+    "text": "Understand how major technologies work"
+  },
+  {
+    "id": "OBJ-S6-TEC-01",
+    "stage_id": "S6",
+    "category_id": "technology_engineering",
+    "text": "Lead an engineering or tech project"
+  },
+  {
+    "id": "OBJ-S6-TEC-02",
+    "stage_id": "S6",
+    "category_id": "technology_engineering",
+    "text": "Understand the social impact of technology"
+  },
+  {
+    "id": "OBJ-S6-TEC-03",
+    "stage_id": "S6",
+    "category_id": "technology_engineering",
+    "text": "Explore engineering careers"
+  },
+  {
+    "id": "OBJ-S1-COD-01",
+    "stage_id": "S1",
+    "category_id": "coding_ai",
+    "text": "Experience predictable sequences in routines and songs"
+  },
+  {
+    "id": "OBJ-S2-COD-01",
+    "stage_id": "S2",
+    "category_id": "coding_ai",
+    "text": "Give and follow step-by-step directions"
+  },
+  {
+    "id": "OBJ-S2-COD-02",
+    "stage_id": "S2",
+    "category_id": "coding_ai",
+    "text": "Sort and spot patterns"
+  },
+  {
+    "id": "OBJ-S2-COD-03",
+    "stage_id": "S2",
+    "category_id": "coding_ai",
+    "text": "Talk about what machines and devices can and cannot do"
+  },
+  {
+    "id": "OBJ-S3-COD-01",
+    "stage_id": "S3",
+    "category_id": "coding_ai",
+    "text": "Create algorithms for everyday tasks"
+  },
+  {
+    "id": "OBJ-S3-COD-02",
+    "stage_id": "S3",
+    "category_id": "coding_ai",
+    "text": "Debug instructions that do not work"
+  },
+  {
+    "id": "OBJ-S3-COD-03",
+    "stage_id": "S3",
+    "category_id": "coding_ai",
+    "text": "Make simple programs in a block-based tool such as ScratchJr or Scratch"
+  },
+  {
+    "id": "OBJ-S3-COD-04",
+    "stage_id": "S3",
+    "category_id": "coding_ai",
+    "text": "Understand that computers follow instructions people write"
+  },
+  {
+    "id": "OBJ-S4-COD-01",
+    "stage_id": "S4",
+    "category_id": "coding_ai",
+    "text": "Use loops, conditions, variables and events"
+  },
+  {
+    "id": "OBJ-S4-COD-02",
+    "stage_id": "S4",
+    "category_id": "coding_ai",
+    "text": "Collect and visualise data"
+  },
+  {
+    "id": "OBJ-S4-COD-03",
+    "stage_id": "S4",
+    "category_id": "coding_ai",
+    "text": "Understand how AI learns from examples (training data) and can be wrong"
+  },
+  {
+    "id": "OBJ-S4-COD-04",
+    "stage_id": "S4",
+    "category_id": "coding_ai",
+    "text": "Practise online safety and privacy"
+  },
+  {
+    "id": "OBJ-S5-COD-01",
+    "stage_id": "S5",
+    "category_id": "coding_ai",
+    "text": "Program in a text language such as Python"
+  },
+  {
+    "id": "OBJ-S5-COD-02",
+    "stage_id": "S5",
+    "category_id": "coding_ai",
+    "text": "Understand algorithms, bias and data privacy"
+  },
+  {
+    "id": "OBJ-S5-COD-03",
+    "stage_id": "S5",
+    "category_id": "coding_ai",
+    "text": "Use generative AI tools responsibly with guidance (13+), checking outputs"
+  },
+  {
+    "id": "OBJ-S5-COD-04",
+    "stage_id": "S5",
+    "category_id": "coding_ai",
+    "text": "Build a project that solves a real problem"
+  },
+  {
+    "id": "OBJ-S6-COD-01",
+    "stage_id": "S6",
+    "category_id": "coding_ai",
+    "text": "Build substantial software or data projects"
+  },
+  {
+    "id": "OBJ-S6-COD-02",
+    "stage_id": "S6",
+    "category_id": "coding_ai",
+    "text": "Understand how machine learning models are trained and evaluated"
+  },
+  {
+    "id": "OBJ-S6-COD-03",
+    "stage_id": "S6",
+    "category_id": "coding_ai",
+    "text": "Discuss AI ethics, jobs and society"
+  },
+  {
+    "id": "OBJ-S6-COD-04",
+    "stage_id": "S6",
+    "category_id": "coding_ai",
+    "text": "Use AI tools as a critical, transparent collaborator"
+  },
+  {
+    "id": "OBJ-S1-AST-01",
+    "stage_id": "S1",
+    "category_id": "astronomy",
+    "text": "Notice the moon, sun and stars"
+  },
+  {
+    "id": "OBJ-S1-AST-02",
+    "stage_id": "S1",
+    "category_id": "astronomy",
+    "text": "Associate night with sleep and sky changes"
+  },
+  {
+    "id": "OBJ-S2-AST-01",
+    "stage_id": "S2",
+    "category_id": "astronomy",
+    "text": "Observe moon shapes over a month"
+  },
+  {
+    "id": "OBJ-S2-AST-02",
+    "stage_id": "S2",
+    "category_id": "astronomy",
+    "text": "Learn that the sun is a star"
+  },
+  {
+    "id": "OBJ-S2-AST-03",
+    "stage_id": "S2",
+    "category_id": "astronomy",
+    "text": "Name planets through songs and books"
+  },
+  {
+    "id": "OBJ-S3-AST-01",
+    "stage_id": "S3",
+    "category_id": "astronomy",
+    "text": "Know the planets and their order"
+  },
+  {
+    "id": "OBJ-S3-AST-02",
+    "stage_id": "S3",
+    "category_id": "astronomy",
+    "text": "Understand day and night from Earth's rotation"
+  },
+  {
+    "id": "OBJ-S3-AST-03",
+    "stage_id": "S3",
+    "category_id": "astronomy",
+    "text": "Identify a few bright stars or constellations"
+  },
+  {
+    "id": "OBJ-S4-AST-01",
+    "stage_id": "S4",
+    "category_id": "astronomy",
+    "text": "Understand seasons, eclipses and moon phases"
+  },
+  {
+    "id": "OBJ-S4-AST-02",
+    "stage_id": "S4",
+    "category_id": "astronomy",
+    "text": "Grasp the scale of the solar system"
+  },
+  {
+    "id": "OBJ-S4-AST-03",
+    "stage_id": "S4",
+    "category_id": "astronomy",
+    "text": "Learn about space missions including ISRO's"
+  },
+  {
+    "id": "OBJ-S5-AST-01",
+    "stage_id": "S5",
+    "category_id": "astronomy",
+    "text": "Understand star life cycles, galaxies and light-years"
+  },
+  {
+    "id": "OBJ-S5-AST-02",
+    "stage_id": "S5",
+    "category_id": "astronomy",
+    "text": "Use a star map or app for observation"
+  },
+  {
+    "id": "OBJ-S5-AST-03",
+    "stage_id": "S5",
+    "category_id": "astronomy",
+    "text": "Explore the physics of gravity and orbits"
+  },
+  {
+    "id": "OBJ-S6-AST-01",
+    "stage_id": "S6",
+    "category_id": "astronomy",
+    "text": "Explore cosmology, exoplanets and astrophysics"
+  },
+  {
+    "id": "OBJ-S6-AST-02",
+    "stage_id": "S6",
+    "category_id": "astronomy",
+    "text": "Analyse real astronomy data"
+  },
+  {
+    "id": "OBJ-S6-AST-03",
+    "stage_id": "S6",
+    "category_id": "astronomy",
+    "text": "Discuss space policy and the future of exploration"
+  },
+  {
+    "id": "OBJ-S1-WLD-01",
+    "stage_id": "S1",
+    "category_id": "world_knowledge",
+    "text": "Recognise family members and familiar places"
+  },
+  {
+    "id": "OBJ-S2-WLD-01",
+    "stage_id": "S2",
+    "category_id": "world_knowledge",
+    "text": "Name places in the neighbourhood and people who help us"
+  },
+  {
+    "id": "OBJ-S2-WLD-02",
+    "stage_id": "S2",
+    "category_id": "world_knowledge",
+    "text": "Learn about festivals and traditions"
+  },
+  {
+    "id": "OBJ-S2-WLD-03",
+    "stage_id": "S2",
+    "category_id": "world_knowledge",
+    "text": "Look at simple picture maps"
+  },
+  {
+    "id": "OBJ-S3-WLD-01",
+    "stage_id": "S3",
+    "category_id": "world_knowledge",
+    "text": "Read simple maps and use directions"
+  },
+  {
+    "id": "OBJ-S3-WLD-02",
+    "stage_id": "S3",
+    "category_id": "world_knowledge",
+    "text": "Learn India's states, rivers and landmarks"
+  },
+  {
+    "id": "OBJ-S3-WLD-03",
+    "stage_id": "S3",
+    "category_id": "world_knowledge",
+    "text": "Learn about continents and oceans"
+  },
+  {
+    "id": "OBJ-S3-WLD-04",
+    "stage_id": "S3",
+    "category_id": "world_knowledge",
+    "text": "Understand past and present through family history"
+  },
+  {
+    "id": "OBJ-S4-WLD-01",
+    "stage_id": "S4",
+    "category_id": "world_knowledge",
+    "text": "Learn ancient civilisations including the Indus Valley"
+  },
+  {
+    "id": "OBJ-S4-WLD-02",
+    "stage_id": "S4",
+    "category_id": "world_knowledge",
+    "text": "Understand government, rights and responsibilities"
+  },
+  {
+    "id": "OBJ-S4-WLD-03",
+    "stage_id": "S4",
+    "category_id": "world_knowledge",
+    "text": "Compare cultures and geographies"
+  },
+  {
+    "id": "OBJ-S5-WLD-01",
+    "stage_id": "S5",
+    "category_id": "world_knowledge",
+    "text": "Understand world wars, independence movements and the Indian Constitution"
+  },
+  {
+    "id": "OBJ-S5-WLD-02",
+    "stage_id": "S5",
+    "category_id": "world_knowledge",
+    "text": "Analyse causes and consequences"
+  },
+  {
+    "id": "OBJ-S5-WLD-03",
+    "stage_id": "S5",
+    "category_id": "world_knowledge",
+    "text": "Discuss current global issues"
+  },
+  {
+    "id": "OBJ-S6-WLD-01",
+    "stage_id": "S6",
+    "category_id": "world_knowledge",
+    "text": "Understand economics, politics and international relations"
+  },
+  {
+    "id": "OBJ-S6-WLD-02",
+    "stage_id": "S6",
+    "category_id": "world_knowledge",
+    "text": "Engage with current affairs from multiple sources"
+  },
+  {
+    "id": "OBJ-S6-WLD-03",
+    "stage_id": "S6",
+    "category_id": "world_knowledge",
+    "text": "Prepare to vote and participate as a citizen"
+  },
+  {
+    "id": "OBJ-S1-FIN-01",
+    "stage_id": "S1",
+    "category_id": "financial_literacy",
+    "text": "Experience exchange in play (giving and receiving objects)"
+  },
+  {
+    "id": "OBJ-S2-FIN-01",
+    "stage_id": "S2",
+    "category_id": "financial_literacy",
+    "text": "Recognise coins and notes"
+  },
+  {
+    "id": "OBJ-S2-FIN-02",
+    "stage_id": "S2",
+    "category_id": "financial_literacy",
+    "text": "Play shop with pretend money"
+  },
+  {
+    "id": "OBJ-S2-FIN-03",
+    "stage_id": "S2",
+    "category_id": "financial_literacy",
+    "text": "Understand waiting for something"
+  },
+  {
+    "id": "OBJ-S3-FIN-01",
+    "stage_id": "S3",
+    "category_id": "financial_literacy",
+    "text": "Count coins and notes and make change in play"
+  },
+  {
+    "id": "OBJ-S3-FIN-02",
+    "stage_id": "S3",
+    "category_id": "financial_literacy",
+    "text": "Tell needs from wants"
+  },
+  {
+    "id": "OBJ-S3-FIN-03",
+    "stage_id": "S3",
+    "category_id": "financial_literacy",
+    "text": "Save toward a small goal with a jar"
+  },
+  {
+    "id": "OBJ-S4-FIN-01",
+    "stage_id": "S4",
+    "category_id": "financial_literacy",
+    "text": "Manage pocket money with save-spend-share jars"
+  },
+  {
+    "id": "OBJ-S4-FIN-02",
+    "stage_id": "S4",
+    "category_id": "financial_literacy",
+    "text": "Compare prices and value for money"
+  },
+  {
+    "id": "OBJ-S4-FIN-03",
+    "stage_id": "S4",
+    "category_id": "financial_literacy",
+    "text": "Understand banks, interest and digital payments (UPI) safely"
+  },
+  {
+    "id": "OBJ-S4-FIN-04",
+    "stage_id": "S4",
+    "category_id": "financial_literacy",
+    "text": "Earn through extra tasks or a small project"
+  },
+  {
+    "id": "OBJ-S5-FIN-01",
+    "stage_id": "S5",
+    "category_id": "financial_literacy",
+    "text": "Plan a monthly budget"
+  },
+  {
+    "id": "OBJ-S5-FIN-02",
+    "stage_id": "S5",
+    "category_id": "financial_literacy",
+    "text": "Understand compound interest, inflation and simple investing"
+  },
+  {
+    "id": "OBJ-S5-FIN-03",
+    "stage_id": "S5",
+    "category_id": "financial_literacy",
+    "text": "Recognise online scams and fraud"
+  },
+  {
+    "id": "OBJ-S5-FIN-04",
+    "stage_id": "S5",
+    "category_id": "financial_literacy",
+    "text": "Understand earning, taxes and opportunity cost"
+  },
+  {
+    "id": "OBJ-S6-FIN-01",
+    "stage_id": "S6",
+    "category_id": "financial_literacy",
+    "text": "Open and manage a bank account (with guardian where required)"
+  },
+  {
+    "id": "OBJ-S6-FIN-02",
+    "stage_id": "S6",
+    "category_id": "financial_literacy",
+    "text": "Understand credit, loans and EMIs"
+  },
+  {
+    "id": "OBJ-S6-FIN-03",
+    "stage_id": "S6",
+    "category_id": "financial_literacy",
+    "text": "Learn about investing, insurance and risk"
+  },
+  {
+    "id": "OBJ-S6-FIN-04",
+    "stage_id": "S6",
+    "category_id": "financial_literacy",
+    "text": "Plan costs of higher education or living away"
+  },
+  {
+    "id": "OBJ-S1-EMO-01",
+    "stage_id": "S1",
+    "category_id": "emotional_intelligence",
+    "text": "Accept comfort when upset"
+  },
+  {
+    "id": "OBJ-S1-EMO-02",
+    "stage_id": "S1",
+    "category_id": "emotional_intelligence",
+    "text": "Hear simple feeling words for their emotions"
+  },
+  {
+    "id": "OBJ-S2-EMO-01",
+    "stage_id": "S2",
+    "category_id": "emotional_intelligence",
+    "text": "Name happy, sad, angry, scared and more"
+  },
+  {
+    "id": "OBJ-S2-EMO-02",
+    "stage_id": "S2",
+    "category_id": "emotional_intelligence",
+    "text": "Use a calm-down strategy with help (breathing, hugging a toy)"
+  },
+  {
+    "id": "OBJ-S2-EMO-03",
+    "stage_id": "S2",
+    "category_id": "emotional_intelligence",
+    "text": "Notice feelings in faces and stories"
+  },
+  {
+    "id": "OBJ-S3-EMO-01",
+    "stage_id": "S3",
+    "category_id": "emotional_intelligence",
+    "text": "Name a wider range of feelings (frustrated, embarrassed, proud)"
+  },
+  {
+    "id": "OBJ-S3-EMO-02",
+    "stage_id": "S3",
+    "category_id": "emotional_intelligence",
+    "text": "Use two or three strategies to calm down"
+  },
+  {
+    "id": "OBJ-S3-EMO-03",
+    "stage_id": "S3",
+    "category_id": "emotional_intelligence",
+    "text": "Understand that feelings can be mixed and change"
+  },
+  {
+    "id": "OBJ-S4-EMO-01",
+    "stage_id": "S4",
+    "category_id": "emotional_intelligence",
+    "text": "Recognise triggers and early body signals"
+  },
+  {
+    "id": "OBJ-S4-EMO-02",
+    "stage_id": "S4",
+    "category_id": "emotional_intelligence",
+    "text": "Handle disappointment and setbacks"
+  },
+  {
+    "id": "OBJ-S4-EMO-03",
+    "stage_id": "S4",
+    "category_id": "emotional_intelligence",
+    "text": "Reflect on strengths and areas to grow"
+  },
+  {
+    "id": "OBJ-S5-EMO-01",
+    "stage_id": "S5",
+    "category_id": "emotional_intelligence",
+    "text": "Manage intense emotions and mood changes"
+  },
+  {
+    "id": "OBJ-S5-EMO-02",
+    "stage_id": "S5",
+    "category_id": "emotional_intelligence",
+    "text": "Build a realistic, kind self-image"
+  },
+  {
+    "id": "OBJ-S5-EMO-03",
+    "stage_id": "S5",
+    "category_id": "emotional_intelligence",
+    "text": "Recognise when to ask for help"
+  },
+  {
+    "id": "OBJ-S6-EMO-01",
+    "stage_id": "S6",
+    "category_id": "emotional_intelligence",
+    "text": "Manage stress during high-stakes periods"
+  },
+  {
+    "id": "OBJ-S6-EMO-02",
+    "stage_id": "S6",
+    "category_id": "emotional_intelligence",
+    "text": "Understand emotions in relationships"
+  },
+  {
+    "id": "OBJ-S6-EMO-03",
+    "stage_id": "S6",
+    "category_id": "emotional_intelligence",
+    "text": "Practise self-compassion and resilience"
+  },
+  {
+    "id": "OBJ-S1-VAL-01",
+    "stage_id": "S1",
+    "category_id": "morality_values",
+    "text": "Respond to clear, consistent limits"
+  },
+  {
+    "id": "OBJ-S1-VAL-02",
+    "stage_id": "S1",
+    "category_id": "morality_values",
+    "text": "See adults model kindness"
+  },
+  {
+    "id": "OBJ-S2-VAL-01",
+    "stage_id": "S2",
+    "category_id": "morality_values",
+    "text": "Take turns with support"
+  },
+  {
+    "id": "OBJ-S2-VAL-02",
+    "stage_id": "S2",
+    "category_id": "morality_values",
+    "text": "Help others in small ways"
+  },
+  {
+    "id": "OBJ-S2-VAL-03",
+    "stage_id": "S2",
+    "category_id": "morality_values",
+    "text": "Understand simple rules of fairness"
+  },
+  {
+    "id": "OBJ-S3-VAL-01",
+    "stage_id": "S3",
+    "category_id": "morality_values",
+    "text": "Tell the truth when it is hard, with support"
+  },
+  {
+    "id": "OBJ-S3-VAL-02",
+    "stage_id": "S3",
+    "category_id": "morality_values",
+    "text": "Take responsibility for mistakes and repair"
+  },
+  {
+    "id": "OBJ-S3-VAL-03",
+    "stage_id": "S3",
+    "category_id": "morality_values",
+    "text": "Understand another person's feelings"
+  },
+  {
+    "id": "OBJ-S4-VAL-01",
+    "stage_id": "S4",
+    "category_id": "morality_values",
+    "text": "Discuss fairness in real situations"
+  },
+  {
+    "id": "OBJ-S4-VAL-02",
+    "stage_id": "S4",
+    "category_id": "morality_values",
+    "text": "Stand up for others kindly"
+  },
+  {
+    "id": "OBJ-S4-VAL-03",
+    "stage_id": "S4",
+    "category_id": "morality_values",
+    "text": "Keep promises and commitments"
+  },
+  {
+    "id": "OBJ-S5-VAL-01",
+    "stage_id": "S5",
+    "category_id": "morality_values",
+    "text": "Think through moral dilemmas"
+  },
+  {
+    "id": "OBJ-S5-VAL-02",
+    "stage_id": "S5",
+    "category_id": "morality_values",
+    "text": "Respect differences in belief and background"
+  },
+  {
+    "id": "OBJ-S5-VAL-03",
+    "stage_id": "S5",
+    "category_id": "morality_values",
+    "text": "Act with integrity under peer pressure"
+  },
+  {
+    "id": "OBJ-S6-VAL-01",
+    "stage_id": "S6",
+    "category_id": "morality_values",
+    "text": "Articulate personal values"
+  },
+  {
+    "id": "OBJ-S6-VAL-02",
+    "stage_id": "S6",
+    "category_id": "morality_values",
+    "text": "Contribute to causes they care about"
+  },
+  {
+    "id": "OBJ-S6-VAL-03",
+    "stage_id": "S6",
+    "category_id": "morality_values",
+    "text": "Make ethical decisions independently"
+  },
+  {
+    "id": "OBJ-S1-SOC-01",
+    "stage_id": "S1",
+    "category_id": "social_skills",
+    "text": "Play alongside other children"
+  },
+  {
+    "id": "OBJ-S1-SOC-02",
+    "stage_id": "S1",
+    "category_id": "social_skills",
+    "text": "Wave, clap and imitate others"
+  },
+  {
+    "id": "OBJ-S2-SOC-01",
+    "stage_id": "S2",
+    "category_id": "social_skills",
+    "text": "Join play and invite others"
+  },
+  {
+    "id": "OBJ-S2-SOC-02",
+    "stage_id": "S2",
+    "category_id": "social_skills",
+    "text": "Take turns in games"
+  },
+  {
+    "id": "OBJ-S2-SOC-03",
+    "stage_id": "S2",
+    "category_id": "social_skills",
+    "text": "Use words to solve small conflicts with help"
+  },
+  {
+    "id": "OBJ-S3-SOC-01",
+    "stage_id": "S3",
+    "category_id": "social_skills",
+    "text": "Make and keep friends"
+  },
+  {
+    "id": "OBJ-S3-SOC-02",
+    "stage_id": "S3",
+    "category_id": "social_skills",
+    "text": "Work in a small group"
+  },
+  {
+    "id": "OBJ-S3-SOC-03",
+    "stage_id": "S3",
+    "category_id": "social_skills",
+    "text": "Apologise and make up"
+  },
+  {
+    "id": "OBJ-S4-SOC-01",
+    "stage_id": "S4",
+    "category_id": "social_skills",
+    "text": "Resolve disagreements with negotiation"
+  },
+  {
+    "id": "OBJ-S4-SOC-02",
+    "stage_id": "S4",
+    "category_id": "social_skills",
+    "text": "Understand group dynamics and inclusion"
+  },
+  {
+    "id": "OBJ-S4-SOC-03",
+    "stage_id": "S4",
+    "category_id": "social_skills",
+    "text": "Handle teasing and peer pressure"
+  },
+  {
+    "id": "OBJ-S5-SOC-01",
+    "stage_id": "S5",
+    "category_id": "social_skills",
+    "text": "Build trusting friendships and handle group changes"
+  },
+  {
+    "id": "OBJ-S5-SOC-02",
+    "stage_id": "S5",
+    "category_id": "social_skills",
+    "text": "Understand consent and respect in relationships"
+  },
+  {
+    "id": "OBJ-S5-SOC-03",
+    "stage_id": "S5",
+    "category_id": "social_skills",
+    "text": "Communicate needs assertively"
+  },
+  {
+    "id": "OBJ-S6-SOC-01",
+    "stage_id": "S6",
+    "category_id": "social_skills",
+    "text": "Maintain friendships across distance and change"
+  },
+  {
+    "id": "OBJ-S6-SOC-02",
+    "stage_id": "S6",
+    "category_id": "social_skills",
+    "text": "Build professional relationships"
+  },
+  {
+    "id": "OBJ-S6-SOC-03",
+    "stage_id": "S6",
+    "category_id": "social_skills",
+    "text": "Recognise unhealthy relationships"
+  },
+  {
+    "id": "OBJ-S1-PRA-01",
+    "stage_id": "S1",
+    "category_id": "practical_life",
+    "text": "Help put toys in a basket"
+  },
+  {
+    "id": "OBJ-S1-PRA-02",
+    "stage_id": "S1",
+    "category_id": "practical_life",
+    "text": "Try to take off shoes and socks"
+  },
+  {
+    "id": "OBJ-S1-PRA-03",
+    "stage_id": "S1",
+    "category_id": "practical_life",
+    "text": "Self-feed"
+  },
+  {
+    "id": "OBJ-S2-PRA-01",
+    "stage_id": "S2",
+    "category_id": "practical_life",
+    "text": "Dress with some help"
+  },
+  {
+    "id": "OBJ-S2-PRA-02",
+    "stage_id": "S2",
+    "category_id": "practical_life",
+    "text": "Wash hands independently"
+  },
+  {
+    "id": "OBJ-S2-PRA-03",
+    "stage_id": "S2",
+    "category_id": "practical_life",
+    "text": "Carry plates, wipe spills, water plants"
+  },
+  {
+    "id": "OBJ-S3-PRA-01",
+    "stage_id": "S3",
+    "category_id": "practical_life",
+    "text": "Pack school bag and manage belongings"
+  },
+  {
+    "id": "OBJ-S3-PRA-02",
+    "stage_id": "S3",
+    "category_id": "practical_life",
+    "text": "Make a simple snack"
+  },
+  {
+    "id": "OBJ-S3-PRA-03",
+    "stage_id": "S3",
+    "category_id": "practical_life",
+    "text": "Tie shoes, fold clothes, make the bed"
+  },
+  {
+    "id": "OBJ-S4-PRA-01",
+    "stage_id": "S4",
+    "category_id": "practical_life",
+    "text": "Cook simple dishes with supervision"
+  },
+  {
+    "id": "OBJ-S4-PRA-02",
+    "stage_id": "S4",
+    "category_id": "practical_life",
+    "text": "Manage a weekly schedule"
+  },
+  {
+    "id": "OBJ-S4-PRA-03",
+    "stage_id": "S4",
+    "category_id": "practical_life",
+    "text": "Use public transport on known routes with a plan"
+  },
+  {
+    "id": "OBJ-S4-PRA-04",
+    "stage_id": "S4",
+    "category_id": "practical_life",
+    "text": "Do laundry tasks"
+  },
+  {
+    "id": "OBJ-S5-PRA-01",
+    "stage_id": "S5",
+    "category_id": "practical_life",
+    "text": "Plan and cook meals"
+  },
+  {
+    "id": "OBJ-S5-PRA-02",
+    "stage_id": "S5",
+    "category_id": "practical_life",
+    "text": "Run errands and handle small transactions"
+  },
+  {
+    "id": "OBJ-S5-PRA-03",
+    "stage_id": "S5",
+    "category_id": "practical_life",
+    "text": "Manage personal appointments with support"
+  },
+  {
+    "id": "OBJ-S6-PRA-01",
+    "stage_id": "S6",
+    "category_id": "practical_life",
+    "text": "Manage a home budget, cooking, cleaning and laundry"
+  },
+  {
+    "id": "OBJ-S6-PRA-02",
+    "stage_id": "S6",
+    "category_id": "practical_life",
+    "text": "Handle documents, forms and appointments"
+  },
+  {
+    "id": "OBJ-S6-PRA-03",
+    "stage_id": "S6",
+    "category_id": "practical_life",
+    "text": "Plan travel independently"
+  },
+  {
+    "id": "OBJ-S1-NAT-01",
+    "stage_id": "S1",
+    "category_id": "nature_environment",
+    "text": "Touch grass, leaves, sand and water"
+  },
+  {
+    "id": "OBJ-S1-NAT-02",
+    "stage_id": "S1",
+    "category_id": "nature_environment",
+    "text": "Watch birds, insects and animals"
+  },
+  {
+    "id": "OBJ-S2-NAT-01",
+    "stage_id": "S2",
+    "category_id": "nature_environment",
+    "text": "Name local plants and animals"
+  },
+  {
+    "id": "OBJ-S2-NAT-02",
+    "stage_id": "S2",
+    "category_id": "nature_environment",
+    "text": "Care for a plant"
+  },
+  {
+    "id": "OBJ-S2-NAT-03",
+    "stage_id": "S2",
+    "category_id": "nature_environment",
+    "text": "Collect natural objects"
+  },
+  {
+    "id": "OBJ-S3-NAT-01",
+    "stage_id": "S3",
+    "category_id": "nature_environment",
+    "text": "Understand habitats and food chains"
+  },
+  {
+    "id": "OBJ-S3-NAT-02",
+    "stage_id": "S3",
+    "category_id": "nature_environment",
+    "text": "Observe life cycles (butterfly, frog, plant)"
+  },
+  {
+    "id": "OBJ-S3-NAT-03",
+    "stage_id": "S3",
+    "category_id": "nature_environment",
+    "text": "Reduce waste at home"
+  },
+  {
+    "id": "OBJ-S4-NAT-01",
+    "stage_id": "S4",
+    "category_id": "nature_environment",
+    "text": "Understand biodiversity and threats"
+  },
+  {
+    "id": "OBJ-S4-NAT-02",
+    "stage_id": "S4",
+    "category_id": "nature_environment",
+    "text": "Take part in clean-ups or tree planting"
+  },
+  {
+    "id": "OBJ-S4-NAT-03",
+    "stage_id": "S4",
+    "category_id": "nature_environment",
+    "text": "Track household water or energy use"
+  },
+  {
+    "id": "OBJ-S5-NAT-01",
+    "stage_id": "S5",
+    "category_id": "nature_environment",
+    "text": "Understand climate science basics"
+  },
+  {
+    "id": "OBJ-S5-NAT-02",
+    "stage_id": "S5",
+    "category_id": "nature_environment",
+    "text": "Evaluate environmental solutions"
+  },
+  {
+    "id": "OBJ-S5-NAT-03",
+    "stage_id": "S5",
+    "category_id": "nature_environment",
+    "text": "Do a local environmental project"
+  },
+  {
+    "id": "OBJ-S6-NAT-01",
+    "stage_id": "S6",
+    "category_id": "nature_environment",
+    "text": "Engage in environmental advocacy"
+  },
+  {
+    "id": "OBJ-S6-NAT-02",
+    "stage_id": "S6",
+    "category_id": "nature_environment",
+    "text": "Make sustainable life choices"
+  },
+  {
+    "id": "OBJ-S6-NAT-03",
+    "stage_id": "S6",
+    "category_id": "nature_environment",
+    "text": "Explore green careers"
+  },
+  {
+    "id": "OBJ-S1-LEA-01",
+    "stage_id": "S1",
+    "category_id": "leadership_confidence",
+    "text": "Try new things with an adult nearby"
+  },
+  {
+    "id": "OBJ-S1-LEA-02",
+    "stage_id": "S1",
+    "category_id": "leadership_confidence",
+    "text": "Say 'no' and 'mine' (early self-assertion)"
+  },
+  {
+    "id": "OBJ-S2-LEA-01",
+    "stage_id": "S2",
+    "category_id": "leadership_confidence",
+    "text": "Ask for help and make choices"
+  },
+  {
+    "id": "OBJ-S2-LEA-02",
+    "stage_id": "S2",
+    "category_id": "leadership_confidence",
+    "text": "Show something to a small group"
+  },
+  {
+    "id": "OBJ-S2-LEA-03",
+    "stage_id": "S2",
+    "category_id": "leadership_confidence",
+    "text": "Take on helper roles"
+  },
+  {
+    "id": "OBJ-S3-LEA-01",
+    "stage_id": "S3",
+    "category_id": "leadership_confidence",
+    "text": "Speak in front of the class or family"
+  },
+  {
+    "id": "OBJ-S3-LEA-02",
+    "stage_id": "S3",
+    "category_id": "leadership_confidence",
+    "text": "Lead a game for younger children"
+  },
+  {
+    "id": "OBJ-S3-LEA-03",
+    "stage_id": "S3",
+    "category_id": "leadership_confidence",
+    "text": "Try new challenges"
+  },
+  {
+    "id": "OBJ-S4-LEA-01",
+    "stage_id": "S4",
+    "category_id": "leadership_confidence",
+    "text": "Organise a small event or project"
+  },
+  {
+    "id": "OBJ-S4-LEA-02",
+    "stage_id": "S4",
+    "category_id": "leadership_confidence",
+    "text": "Lead a team task"
+  },
+  {
+    "id": "OBJ-S4-LEA-03",
+    "stage_id": "S4",
+    "category_id": "leadership_confidence",
+    "text": "Advocate for own needs politely"
+  },
+  {
+    "id": "OBJ-S5-LEA-01",
+    "stage_id": "S5",
+    "category_id": "leadership_confidence",
+    "text": "Lead in clubs, sports or community groups"
+  },
+  {
+    "id": "OBJ-S5-LEA-02",
+    "stage_id": "S5",
+    "category_id": "leadership_confidence",
+    "text": "Give presentations and run meetings"
+  },
+  {
+    "id": "OBJ-S5-LEA-03",
+    "stage_id": "S5",
+    "category_id": "leadership_confidence",
+    "text": "Mentor younger children"
+  },
+  {
+    "id": "OBJ-S6-LEA-01",
+    "stage_id": "S6",
+    "category_id": "leadership_confidence",
+    "text": "Lead projects with real responsibility"
+  },
+  {
+    "id": "OBJ-S6-LEA-02",
+    "stage_id": "S6",
+    "category_id": "leadership_confidence",
+    "text": "Advocate for self in education, health and work"
+  },
+  {
+    "id": "OBJ-S6-LEA-03",
+    "stage_id": "S6",
+    "category_id": "leadership_confidence",
+    "text": "Inspire and include others"
+  },
+  {
+    "id": "OBJ-S1-GEN-01",
+    "stage_id": "S1",
+    "category_id": "general_knowledge",
+    "text": "Hear names of objects, animals and people"
+  },
+  {
+    "id": "OBJ-S1-GEN-02",
+    "stage_id": "S1",
+    "category_id": "general_knowledge",
+    "text": "Point to show interest"
+  },
+  {
+    "id": "OBJ-S2-GEN-01",
+    "stage_id": "S2",
+    "category_id": "general_knowledge",
+    "text": "Ask and explore why questions"
+  },
+  {
+    "id": "OBJ-S2-GEN-02",
+    "stage_id": "S2",
+    "category_id": "general_knowledge",
+    "text": "Learn about community helpers and everyday objects"
+  },
+  {
+    "id": "OBJ-S3-GEN-01",
+    "stage_id": "S3",
+    "category_id": "general_knowledge",
+    "text": "Learn interesting facts about animals, space, the body and machines"
+  },
+  {
+    "id": "OBJ-S3-GEN-02",
+    "stage_id": "S3",
+    "category_id": "general_knowledge",
+    "text": "Use books and simple reference sources"
+  },
+  {
+    "id": "OBJ-S4-GEN-01",
+    "stage_id": "S4",
+    "category_id": "general_knowledge",
+    "text": "Research a topic using books, websites and people"
+  },
+  {
+    "id": "OBJ-S4-GEN-02",
+    "stage_id": "S4",
+    "category_id": "general_knowledge",
+    "text": "Follow child-friendly news"
+  },
+  {
+    "id": "OBJ-S4-GEN-03",
+    "stage_id": "S4",
+    "category_id": "general_knowledge",
+    "text": "Learn about inventors, scientists and leaders"
+  },
+  {
+    "id": "OBJ-S5-GEN-01",
+    "stage_id": "S5",
+    "category_id": "general_knowledge",
+    "text": "Follow current affairs critically"
+  },
+  {
+    "id": "OBJ-S5-GEN-02",
+    "stage_id": "S5",
+    "category_id": "general_knowledge",
+    "text": "Connect knowledge across subjects"
+  },
+  {
+    "id": "OBJ-S5-GEN-03",
+    "stage_id": "S5",
+    "category_id": "general_knowledge",
+    "text": "Take part in quizzes or knowledge clubs"
+  },
+  {
+    "id": "OBJ-S6-GEN-01",
+    "stage_id": "S6",
+    "category_id": "general_knowledge",
+    "text": "Build a wide general knowledge base"
+  },
+  {
+    "id": "OBJ-S6-GEN-02",
+    "stage_id": "S6",
+    "category_id": "general_knowledge",
+    "text": "Understand major global trends"
+  },
+  {
+    "id": "OBJ-S6-GEN-03",
+    "stage_id": "S6",
+    "category_id": "general_knowledge",
+    "text": "Keep learning outside formal study"
+  },
+  {
+    "id": "OBJ-S1-HLT-01",
+    "stage_id": "S1",
+    "category_id": "health_body",
+    "text": "Name main body parts using correct words"
+  },
+  {
+    "id": "OBJ-S1-HLT-02",
+    "stage_id": "S1",
+    "category_id": "health_body",
+    "text": "Accept tooth brushing and hand washing"
+  },
+  {
+    "id": "OBJ-S2-HLT-01",
+    "stage_id": "S2",
+    "category_id": "health_body",
+    "text": "Wash hands at key times"
+  },
+  {
+    "id": "OBJ-S2-HLT-02",
+    "stage_id": "S2",
+    "category_id": "health_body",
+    "text": "Brush teeth twice a day with help"
+  },
+  {
+    "id": "OBJ-S2-HLT-03",
+    "stage_id": "S2",
+    "category_id": "health_body",
+    "text": "Know that germs cause illness"
+  },
+  {
+    "id": "OBJ-S3-HLT-01",
+    "stage_id": "S3",
+    "category_id": "health_body",
+    "text": "Learn basic body systems"
+  },
+  {
+    "id": "OBJ-S3-HLT-02",
+    "stage_id": "S3",
+    "category_id": "health_body",
+    "text": "Understand healthy food, sleep and exercise"
+  },
+  {
+    "id": "OBJ-S3-HLT-03",
+    "stage_id": "S3",
+    "category_id": "health_body",
+    "text": "Take care of teeth, nails and hair"
+  },
+  {
+    "id": "OBJ-S4-HLT-01",
+    "stage_id": "S4",
+    "category_id": "health_body",
+    "text": "Understand puberty changes before they happen"
+  },
+  {
+    "id": "OBJ-S4-HLT-02",
+    "stage_id": "S4",
+    "category_id": "health_body",
+    "text": "Manage hygiene changes (deodorant, menstruation products)"
+  },
+  {
+    "id": "OBJ-S4-HLT-03",
+    "stage_id": "S4",
+    "category_id": "health_body",
+    "text": "Know when and how to ask for medical help"
+  },
+  {
+    "id": "OBJ-S5-HLT-01",
+    "stage_id": "S5",
+    "category_id": "health_body",
+    "text": "Understand reproductive health, consent and safety"
+  },
+  {
+    "id": "OBJ-S5-HLT-02",
+    "stage_id": "S5",
+    "category_id": "health_body",
+    "text": "Know the risks of tobacco, alcohol and drugs"
+  },
+  {
+    "id": "OBJ-S5-HLT-03",
+    "stage_id": "S5",
+    "category_id": "health_body",
+    "text": "Look after mental and physical health"
+  },
+  {
+    "id": "OBJ-S6-HLT-01",
+    "stage_id": "S6",
+    "category_id": "health_body",
+    "text": "Book and attend medical appointments"
+  },
+  {
+    "id": "OBJ-S6-HLT-02",
+    "stage_id": "S6",
+    "category_id": "health_body",
+    "text": "Understand basic first aid and medicines safety"
+  },
+  {
+    "id": "OBJ-S6-HLT-03",
+    "stage_id": "S6",
+    "category_id": "health_body",
+    "text": "Know health rights and services"
+  },
+  {
+    "id": "OBJ-S1-SAF-01",
+    "stage_id": "S1",
+    "category_id": "personal_safety",
+    "text": "Learn 'hot', 'stop' and 'no' as safety words"
+  },
+  {
+    "id": "OBJ-S2-SAF-01",
+    "stage_id": "S2",
+    "category_id": "personal_safety",
+    "text": "Know private parts are private, using correct names"
+  },
+  {
+    "id": "OBJ-S2-SAF-02",
+    "stage_id": "S2",
+    "category_id": "personal_safety",
+    "text": "Know they can say no to unwanted touch and tell a trusted adult"
+  },
+  {
+    "id": "OBJ-S2-SAF-03",
+    "stage_id": "S2",
+    "category_id": "personal_safety",
+    "text": "Know full name, a parent's name and phone number"
+  },
+  {
+    "id": "OBJ-S2-SAF-04",
+    "stage_id": "S2",
+    "category_id": "personal_safety",
+    "text": "Hold hands near roads"
+  },
+  {
+    "id": "OBJ-S3-SAF-01",
+    "stage_id": "S3",
+    "category_id": "personal_safety",
+    "text": "Understand safe and unsafe secrets"
+  },
+  {
+    "id": "OBJ-S3-SAF-02",
+    "stage_id": "S3",
+    "category_id": "personal_safety",
+    "text": "Road safety: crossing with an adult, seatbelts, helmets"
+  },
+  {
+    "id": "OBJ-S3-SAF-03",
+    "stage_id": "S3",
+    "category_id": "personal_safety",
+    "text": "Know what to do if lost"
+  },
+  {
+    "id": "OBJ-S3-SAF-04",
+    "stage_id": "S3",
+    "category_id": "personal_safety",
+    "text": "Basic online rules: never share personal details"
+  },
+  {
+    "id": "OBJ-S4-SAF-01",
+    "stage_id": "S4",
+    "category_id": "personal_safety",
+    "text": "Plan safe routes and check-ins"
+  },
+  {
+    "id": "OBJ-S4-SAF-02",
+    "stage_id": "S4",
+    "category_id": "personal_safety",
+    "text": "Basic first aid"
+  },
+  {
+    "id": "OBJ-S4-SAF-03",
+    "stage_id": "S4",
+    "category_id": "personal_safety",
+    "text": "Recognise online grooming tactics and scams"
+  },
+  {
+    "id": "OBJ-S5-SAF-01",
+    "stage_id": "S5",
+    "category_id": "personal_safety",
+    "text": "Manage privacy settings and digital footprint"
+  },
+  {
+    "id": "OBJ-S5-SAF-02",
+    "stage_id": "S5",
+    "category_id": "personal_safety",
+    "text": "Recognise exploitation, harassment and coercion"
+  },
+  {
+    "id": "OBJ-S5-SAF-03",
+    "stage_id": "S5",
+    "category_id": "personal_safety",
+    "text": "Peer safety: alcohol, drugs, vehicles"
+  },
+  {
+    "id": "OBJ-S6-SAF-01",
+    "stage_id": "S6",
+    "category_id": "personal_safety",
+    "text": "Safe travel, driving and night-time planning"
+  },
+  {
+    "id": "OBJ-S6-SAF-02",
+    "stage_id": "S6",
+    "category_id": "personal_safety",
+    "text": "Know legal rights and how to report crimes"
+  },
+  {
+    "id": "OBJ-S6-SAF-03",
+    "stage_id": "S6",
+    "category_id": "personal_safety",
+    "text": "Look out for friends' safety"
+  },
+  {
+    "id": "OBJ-S1-DIG-01",
+    "stage_id": "S1",
+    "category_id": "digital_media",
+    "text": "Learn through people and objects, not screens (video calls with family excepted)"
+  },
+  {
+    "id": "OBJ-S2-DIG-01",
+    "stage_id": "S2",
+    "category_id": "digital_media",
+    "text": "Watch high-quality content with an adult, under 1 hour"
+  },
+  {
+    "id": "OBJ-S2-DIG-02",
+    "stage_id": "S2",
+    "category_id": "digital_media",
+    "text": "Talk about what they watched"
+  },
+  {
+    "id": "OBJ-S3-DIG-01",
+    "stage_id": "S3",
+    "category_id": "digital_media",
+    "text": "Understand adverts try to sell things"
+  },
+  {
+    "id": "OBJ-S3-DIG-02",
+    "stage_id": "S3",
+    "category_id": "digital_media",
+    "text": "Follow family screen rules"
+  },
+  {
+    "id": "OBJ-S3-DIG-03",
+    "stage_id": "S3",
+    "category_id": "digital_media",
+    "text": "Use devices only in shared spaces"
+  },
+  {
+    "id": "OBJ-S4-DIG-01",
+    "stage_id": "S4",
+    "category_id": "digital_media",
+    "text": "Be kind online and know what cyberbullying is"
+  },
+  {
+    "id": "OBJ-S4-DIG-02",
+    "stage_id": "S4",
+    "category_id": "digital_media",
+    "text": "Understand that online content can be fake"
+  },
+  {
+    "id": "OBJ-S4-DIG-03",
+    "stage_id": "S4",
+    "category_id": "digital_media",
+    "text": "Create, not just consume (coding, art, video)"
+  },
+  {
+    "id": "OBJ-S5-DIG-01",
+    "stage_id": "S5",
+    "category_id": "digital_media",
+    "text": "Understand algorithms and attention design"
+  },
+  {
+    "id": "OBJ-S5-DIG-02",
+    "stage_id": "S5",
+    "category_id": "digital_media",
+    "text": "Manage time and notifications"
+  },
+  {
+    "id": "OBJ-S5-DIG-03",
+    "stage_id": "S5",
+    "category_id": "digital_media",
+    "text": "Protect privacy and reputation"
+  },
+  {
+    "id": "OBJ-S6-DIG-01",
+    "stage_id": "S6",
+    "category_id": "digital_media",
+    "text": "Balance digital life independently"
+  },
+  {
+    "id": "OBJ-S6-DIG-02",
+    "stage_id": "S6",
+    "category_id": "digital_media",
+    "text": "Build a positive digital presence"
+  },
+  {
+    "id": "OBJ-S6-DIG-03",
+    "stage_id": "S6",
+    "category_id": "digital_media",
+    "text": "Evaluate information and AI outputs critically"
+  },
+  {
+    "id": "OBJ-S1-MWB-01",
+    "stage_id": "S1",
+    "category_id": "mental_wellbeing",
+    "text": "Experience consistent, warm responses"
+  },
+  {
+    "id": "OBJ-S2-MWB-01",
+    "stage_id": "S2",
+    "category_id": "mental_wellbeing",
+    "text": "Learn simple breathing like 'smell the flower, blow the candle'"
+  },
+  {
+    "id": "OBJ-S2-MWB-02",
+    "stage_id": "S2",
+    "category_id": "mental_wellbeing",
+    "text": "Talk about worries with a trusted adult"
+  },
+  {
+    "id": "OBJ-S3-MWB-01",
+    "stage_id": "S3",
+    "category_id": "mental_wellbeing",
+    "text": "Use calm-down tools independently"
+  },
+  {
+    "id": "OBJ-S3-MWB-02",
+    "stage_id": "S3",
+    "category_id": "mental_wellbeing",
+    "text": "Talk about worries and solve problems"
+  },
+  {
+    "id": "OBJ-S3-MWB-03",
+    "stage_id": "S3",
+    "category_id": "mental_wellbeing",
+    "text": "Practise gratitude and noticing good things"
+  },
+  {
+    "id": "OBJ-S4-MWB-01",
+    "stage_id": "S4",
+    "category_id": "mental_wellbeing",
+    "text": "Recognise stress signs in body and mind"
+  },
+  {
+    "id": "OBJ-S4-MWB-02",
+    "stage_id": "S4",
+    "category_id": "mental_wellbeing",
+    "text": "Balance work, play and rest"
+  },
+  {
+    "id": "OBJ-S4-MWB-03",
+    "stage_id": "S4",
+    "category_id": "mental_wellbeing",
+    "text": "Know who to talk to"
+  },
+  {
+    "id": "OBJ-S5-MWB-01",
+    "stage_id": "S5",
+    "category_id": "mental_wellbeing",
+    "text": "Understand common mental health conditions without stigma"
+  },
+  {
+    "id": "OBJ-S5-MWB-02",
+    "stage_id": "S5",
+    "category_id": "mental_wellbeing",
+    "text": "Use healthy coping and avoid harmful ones"
+  },
+  {
+    "id": "OBJ-S5-MWB-03",
+    "stage_id": "S5",
+    "category_id": "mental_wellbeing",
+    "text": "Know how to support a friend and when to tell an adult"
+  },
+  {
+    "id": "OBJ-S6-MWB-01",
+    "stage_id": "S6",
+    "category_id": "mental_wellbeing",
+    "text": "Maintain wellbeing routines under pressure"
+  },
+  {
+    "id": "OBJ-S6-MWB-02",
+    "stage_id": "S6",
+    "category_id": "mental_wellbeing",
+    "text": "Seek professional help when needed"
+  },
+  {
+    "id": "OBJ-S6-MWB-03",
+    "stage_id": "S6",
+    "category_id": "mental_wellbeing",
+    "text": "Support peers safely"
+  },
+  {
+    "id": "OBJ-S1-LRN-01",
+    "stage_id": "S1",
+    "category_id": "learning_skills",
+    "text": "Explore with full attention for short periods"
+  },
+  {
+    "id": "OBJ-S2-LRN-01",
+    "stage_id": "S2",
+    "category_id": "learning_skills",
+    "text": "Stay with an activity for 5-15 minutes"
+  },
+  {
+    "id": "OBJ-S2-LRN-02",
+    "stage_id": "S2",
+    "category_id": "learning_skills",
+    "text": "Try again after a mistake"
+  },
+  {
+    "id": "OBJ-S3-LRN-01",
+    "stage_id": "S3",
+    "category_id": "learning_skills",
+    "text": "Follow a simple homework routine"
+  },
+  {
+    "id": "OBJ-S3-LRN-02",
+    "stage_id": "S3",
+    "category_id": "learning_skills",
+    "text": "Ask questions when confused"
+  },
+  {
+    "id": "OBJ-S3-LRN-03",
+    "stage_id": "S3",
+    "category_id": "learning_skills",
+    "text": "See mistakes as part of learning"
+  },
+  {
+    "id": "OBJ-S4-LRN-01",
+    "stage_id": "S4",
+    "category_id": "learning_skills",
+    "text": "Use self-testing and spaced practice"
+  },
+  {
+    "id": "OBJ-S4-LRN-02",
+    "stage_id": "S4",
+    "category_id": "learning_skills",
+    "text": "Plan longer assignments"
+  },
+  {
+    "id": "OBJ-S4-LRN-03",
+    "stage_id": "S4",
+    "category_id": "learning_skills",
+    "text": "Organise materials"
+  },
+  {
+    "id": "OBJ-S5-LRN-01",
+    "stage_id": "S5",
+    "category_id": "learning_skills",
+    "text": "Manage workload and deadlines"
+  },
+  {
+    "id": "OBJ-S5-LRN-02",
+    "stage_id": "S5",
+    "category_id": "learning_skills",
+    "text": "Choose effective study strategies"
+  },
+  {
+    "id": "OBJ-S5-LRN-03",
+    "stage_id": "S5",
+    "category_id": "learning_skills",
+    "text": "Learn from online courses and libraries"
+  },
+  {
+    "id": "OBJ-S6-LRN-01",
+    "stage_id": "S6",
+    "category_id": "learning_skills",
+    "text": "Self-direct learning for exams and interests"
+  },
+  {
+    "id": "OBJ-S6-LRN-02",
+    "stage_id": "S6",
+    "category_id": "learning_skills",
+    "text": "Reflect on learning and adjust"
+  },
+  {
+    "id": "OBJ-S6-LRN-03",
+    "stage_id": "S6",
+    "category_id": "learning_skills",
+    "text": "Learn new skills independently"
+  },
+  {
+    "id": "OBJ-S1-PLY-01",
+    "stage_id": "S1",
+    "category_id": "free_play",
+    "text": "Play freely with safe objects daily"
+  },
+  {
+    "id": "OBJ-S2-PLY-01",
+    "stage_id": "S2",
+    "category_id": "free_play",
+    "text": "Have long stretches of unstructured play"
+  },
+  {
+    "id": "OBJ-S2-PLY-02",
+    "stage_id": "S2",
+    "category_id": "free_play",
+    "text": "Play outdoors in nature"
+  },
+  {
+    "id": "OBJ-S3-PLY-01",
+    "stage_id": "S3",
+    "category_id": "free_play",
+    "text": "Organise games with friends"
+  },
+  {
+    "id": "OBJ-S3-PLY-02",
+    "stage_id": "S3",
+    "category_id": "free_play",
+    "text": "Handle boredom creatively"
+  },
+  {
+    "id": "OBJ-S3-PLY-03",
+    "stage_id": "S3",
+    "category_id": "free_play",
+    "text": "Take age-appropriate physical risks (climbing trees, rough-and-tumble)"
+  },
+  {
+    "id": "OBJ-S4-PLY-01",
+    "stage_id": "S4",
+    "category_id": "free_play",
+    "text": "Pursue self-chosen hobbies"
+  },
+  {
+    "id": "OBJ-S4-PLY-02",
+    "stage_id": "S4",
+    "category_id": "free_play",
+    "text": "Play outdoors with friends with less supervision"
+  },
+  {
+    "id": "OBJ-S5-PLY-01",
+    "stage_id": "S5",
+    "category_id": "free_play",
+    "text": "Keep unstructured downtime in the week"
+  },
+  {
+    "id": "OBJ-S5-PLY-02",
+    "stage_id": "S5",
+    "category_id": "free_play",
+    "text": "Play sport or games purely for fun"
+  },
+  {
+    "id": "OBJ-S6-PLY-01",
+    "stage_id": "S6",
+    "category_id": "free_play",
+    "text": "Protect leisure and rest as part of wellbeing"
+  },
+  {
+    "id": "OBJ-S1-CUL-01",
+    "stage_id": "S1",
+    "category_id": "culture_heritage",
+    "text": "Hear songs, stories and lullabies in home languages"
+  },
+  {
+    "id": "OBJ-S2-CUL-01",
+    "stage_id": "S2",
+    "category_id": "culture_heritage",
+    "text": "Take part in family festivals and traditions"
+  },
+  {
+    "id": "OBJ-S2-CUL-02",
+    "stage_id": "S2",
+    "category_id": "culture_heritage",
+    "text": "Learn rhymes in two or more languages"
+  },
+  {
+    "id": "OBJ-S3-CUL-01",
+    "stage_id": "S3",
+    "category_id": "culture_heritage",
+    "text": "Learn family history from elders"
+  },
+  {
+    "id": "OBJ-S3-CUL-02",
+    "stage_id": "S3",
+    "category_id": "culture_heritage",
+    "text": "Learn about festivals of other communities"
+  },
+  {
+    "id": "OBJ-S3-CUL-03",
+    "stage_id": "S3",
+    "category_id": "culture_heritage",
+    "text": "Try traditional crafts or arts"
+  },
+  {
+    "id": "OBJ-S4-CUL-01",
+    "stage_id": "S4",
+    "category_id": "culture_heritage",
+    "text": "Explore India's languages, arts and cuisines"
+  },
+  {
+    "id": "OBJ-S4-CUL-02",
+    "stage_id": "S4",
+    "category_id": "culture_heritage",
+    "text": "Compare traditions across the world"
+  },
+  {
+    "id": "OBJ-S5-CUL-01",
+    "stage_id": "S5",
+    "category_id": "culture_heritage",
+    "text": "Reflect on own cultural identity"
+  },
+  {
+    "id": "OBJ-S5-CUL-02",
+    "stage_id": "S5",
+    "category_id": "culture_heritage",
+    "text": "Respect and learn from different traditions"
+  },
+  {
+    "id": "OBJ-S6-CUL-01",
+    "stage_id": "S6",
+    "category_id": "culture_heritage",
+    "text": "Preserve or share cultural knowledge"
+  },
+  {
+    "id": "OBJ-S6-CUL-02",
+    "stage_id": "S6",
+    "category_id": "culture_heritage",
+    "text": "Engage with art, language and heritage as an adult"
+  },
+  {
+    "id": "OBJ-S1-CIT-01",
+    "stage_id": "S1",
+    "category_id": "citizenship_service",
+    "text": "See adults help others"
+  },
+  {
+    "id": "OBJ-S2-CIT-01",
+    "stage_id": "S2",
+    "category_id": "citizenship_service",
+    "text": "Name community helpers and thank them"
+  },
+  {
+    "id": "OBJ-S2-CIT-02",
+    "stage_id": "S2",
+    "category_id": "citizenship_service",
+    "text": "Help with simple family acts of service"
+  },
+  {
+    "id": "OBJ-S3-CIT-01",
+    "stage_id": "S3",
+    "category_id": "citizenship_service",
+    "text": "Understand why communities have rules"
+  },
+  {
+    "id": "OBJ-S3-CIT-02",
+    "stage_id": "S3",
+    "category_id": "citizenship_service",
+    "text": "Do small acts of service (donating toys, helping a neighbour)"
+  },
+  {
+    "id": "OBJ-S4-CIT-01",
+    "stage_id": "S4",
+    "category_id": "citizenship_service",
+    "text": "Learn about children's rights and duties"
+  },
+  {
+    "id": "OBJ-S4-CIT-02",
+    "stage_id": "S4",
+    "category_id": "citizenship_service",
+    "text": "Volunteer in a community project"
+  },
+  {
+    "id": "OBJ-S4-CIT-03",
+    "stage_id": "S4",
+    "category_id": "citizenship_service",
+    "text": "Understand how local government works"
+  },
+  {
+    "id": "OBJ-S5-CIT-01",
+    "stage_id": "S5",
+    "category_id": "citizenship_service",
+    "text": "Understand the Constitution and democratic processes"
+  },
+  {
+    "id": "OBJ-S5-CIT-02",
+    "stage_id": "S5",
+    "category_id": "citizenship_service",
+    "text": "Lead or join a service project"
+  },
+  {
+    "id": "OBJ-S6-CIT-01",
+    "stage_id": "S6",
+    "category_id": "citizenship_service",
+    "text": "Register to vote at 18 and vote informed"
+  },
+  {
+    "id": "OBJ-S6-CIT-02",
+    "stage_id": "S6",
+    "category_id": "citizenship_service",
+    "text": "Sustain community involvement"
+  },
+  {
+    "id": "OBJ-S1-CAR-01",
+    "stage_id": "S1",
+    "category_id": "career_purpose",
+    "text": "Play freely"
+  },
+  {
+    "id": "OBJ-S2-CAR-01",
+    "stage_id": "S2",
+    "category_id": "career_purpose",
+    "text": "Role-play doctors, shopkeepers, builders and more"
+  },
+  {
+    "id": "OBJ-S3-CAR-01",
+    "stage_id": "S3",
+    "category_id": "career_purpose",
+    "text": "Learn what family and community members do at work"
+  },
+  {
+    "id": "OBJ-S3-CAR-02",
+    "stage_id": "S3",
+    "category_id": "career_purpose",
+    "text": "Visit workplaces when possible"
+  },
+  {
+    "id": "OBJ-S4-CAR-01",
+    "stage_id": "S4",
+    "category_id": "career_purpose",
+    "text": "Explore interests through projects and clubs"
+  },
+  {
+    "id": "OBJ-S4-CAR-02",
+    "stage_id": "S4",
+    "category_id": "career_purpose",
+    "text": "Meet people in different careers"
+  },
+  {
+    "id": "OBJ-S5-CAR-01",
+    "stage_id": "S5",
+    "category_id": "career_purpose",
+    "text": "Research careers and subject streams"
+  },
+  {
+    "id": "OBJ-S5-CAR-02",
+    "stage_id": "S5",
+    "category_id": "career_purpose",
+    "text": "Try job shadowing or workshops"
+  },
+  {
+    "id": "OBJ-S5-CAR-03",
+    "stage_id": "S5",
+    "category_id": "career_purpose",
+    "text": "Build a skills portfolio"
+  },
+  {
+    "id": "OBJ-S6-CAR-01",
+    "stage_id": "S6",
+    "category_id": "career_purpose",
+    "text": "Compare colleges, courses, apprenticeships and jobs"
+  },
+  {
+    "id": "OBJ-S6-CAR-02",
+    "stage_id": "S6",
+    "category_id": "career_purpose",
+    "text": "Prepare applications and interviews"
+  },
+  {
+    "id": "OBJ-S6-CAR-03",
+    "stage_id": "S6",
+    "category_id": "career_purpose",
+    "text": "Gain work experience"
+  }
+]

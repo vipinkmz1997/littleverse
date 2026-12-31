@@ -1,0 +1,345 @@
+[
+  {
+    "id": "DP-S1",
+    "stage_id": "S1",
+    "context": "Most learning happens in routines. Spread short moments across the day.",
+    "planned_total_minutes": "45-60 in short bursts, plus 2-3 hours of free and active play",
+    "blocks": [
+      {
+        "block_id": "physical",
+        "name": "Physical activity",
+        "minutes": "180 total across the day (most of it free movement)",
+        "examples": "Pillow mountain, ball roll, walks; WHO recommends at least 180 minutes of activity at any intensity"
+      },
+      {
+        "block_id": "intellectual",
+        "name": "Intellectual development",
+        "minutes": "5-10",
+        "examples": "Where did it go?, sort by one thing, more and all gone at snack time"
+      },
+      {
+        "block_id": "creative",
+        "name": "Creative activity",
+        "minutes": "5-15",
+        "examples": "Edible finger paint, pretend tea party, pots and pans band"
+      },
+      {
+        "block_id": "reading_language",
+        "name": "Reading or language",
+        "minutes": "10-15 in 2-3 short reads, plus talk all day",
+        "examples": "Point and name book time, narrate the day, songs and rhymes"
+      },
+      {
+        "block_id": "emotional_social",
+        "name": "Emotional or social development",
+        "minutes": "woven into routines",
+        "examples": "Name the feeling, your turn my turn"
+      },
+      {
+        "block_id": "practical_life",
+        "name": "Practical life skills",
+        "minutes": "5-10",
+        "examples": "Tidy-up song, shoes and socks off, open-cup practice"
+      },
+      {
+        "block_id": "free_play",
+        "name": "Free play and exploration",
+        "minutes": "60-120+",
+        "examples": "Open-ended play with simple objects; outdoor exploration"
+      }
+    ],
+    "sample_day": [
+      "Morning: breakfast with self-feeding, book in bed",
+      "Mid-morning: park or terrace walk and ball play",
+      "Before nap: songs and cuddle",
+      "Afternoon: treasure basket or water play, free play",
+      "Evening: tidy-up song, bath, bedtime routine with one book"
+    ]
+  },
+  {
+    "id": "DP-S2",
+    "stage_id": "S2",
+    "context": "Many children attend preschool or anganwadi. Home activities are light and playful.",
+    "planned_total_minutes": "45-75 on preschool days, 60-90 on free days",
+    "blocks": [
+      {
+        "block_id": "physical",
+        "name": "Physical activity",
+        "minutes": "180 total including at least 60 energetic",
+        "examples": "Obstacle course, throw catch kick, balance bike, freeze dance"
+      },
+      {
+        "block_id": "intellectual",
+        "name": "Intellectual development",
+        "minutes": "10-15",
+        "examples": "Simon says, memory pairs, count and touch, sink or float"
+      },
+      {
+        "block_id": "creative",
+        "name": "Creative activity",
+        "minutes": "15-30",
+        "examples": "Play dough, role-play corner, cut stick and thread"
+      },
+      {
+        "block_id": "reading_language",
+        "name": "Reading or language",
+        "minutes": "15-20",
+        "examples": "Dialogic reading, sound games, tell me about your day"
+      },
+      {
+        "block_id": "emotional_social",
+        "name": "Emotional or social development",
+        "minutes": "5-10",
+        "examples": "Feelings faces, kindness jar, calm-down corner practice"
+      },
+      {
+        "block_id": "practical_life",
+        "name": "Practical life skills",
+        "minutes": "10-15",
+        "examples": "Helper chart, pour and serve, dressing practice"
+      },
+      {
+        "block_id": "free_play",
+        "name": "Free play and exploration",
+        "minutes": "60-120",
+        "examples": "Outdoor free play hour, imaginative play"
+      }
+    ],
+    "sample_day": [
+      "Morning: dress self with help, breakfast, preschool",
+      "After preschool: lunch, rest",
+      "Afternoon: outdoor free play hour",
+      "Early evening: one short planned activity (science, art or maths game)",
+      "Evening: helper job, dinner, feelings check-in, bath, two books"
+    ]
+  },
+  {
+    "id": "DP-S3",
+    "stage_id": "S3",
+    "context": "School takes much of the day. Home time should restore, connect and spark curiosity, not repeat school.",
+    "planned_total_minutes": "30-60 on school days beyond homework; 60-120 on weekends",
+    "blocks": [
+      {
+        "block_id": "physical",
+        "name": "Physical activity",
+        "minutes": "60+ (school PE and play count)",
+        "examples": "Cycling, sports sampler, adventure play"
+      },
+      {
+        "block_id": "intellectual",
+        "name": "Intellectual development",
+        "minutes": "10-20 (homework separate and light)",
+        "examples": "Family games night, logic puzzles, place value bank"
+      },
+      {
+        "block_id": "creative",
+        "name": "Creative activity",
+        "minutes": "15-30",
+        "examples": "Colour studio, invent a board game, eight-count choreography"
+      },
+      {
+        "block_id": "reading_language",
+        "name": "Reading or language",
+        "minutes": "15-20",
+        "examples": "Your page, my page; story dice; poetry and riddles"
+      },
+      {
+        "block_id": "emotional_social",
+        "name": "Emotional or social development",
+        "minutes": "5-10",
+        "examples": "Feelings thermometer, three good things"
+      },
+      {
+        "block_id": "practical_life",
+        "name": "Practical life skills",
+        "minutes": "10-15",
+        "examples": "I can do it morning, helper jobs, simple snack"
+      },
+      {
+        "block_id": "free_play",
+        "name": "Free play and exploration",
+        "minutes": "60+",
+        "examples": "Outdoor games with friends, unstructured time"
+      }
+    ],
+    "sample_day": [
+      "Morning: own routine checklist, school",
+      "After school: snack and 30-60 minutes outdoor play",
+      "Homework launch pad (short)",
+      "One family activity: game, experiment or craft",
+      "Dinner opinions question, reading together, bed with 9-12 hours of sleep"
+    ]
+  },
+  {
+    "id": "DP-S4",
+    "stage_id": "S4",
+    "context": "Children can run longer projects and hobbies. Homework and classes grow; protect play and sleep.",
+    "planned_total_minutes": "30-60 on school days; 90-150 on weekends, including a project",
+    "blocks": [
+      {
+        "block_id": "physical",
+        "name": "Physical activity",
+        "minutes": "60+ with strength activities 3 days a week",
+        "examples": "Team sport, circuit training, swimming"
+      },
+      {
+        "block_id": "intellectual",
+        "name": "Intellectual development",
+        "minutes": "15-30 (beyond homework)",
+        "examples": "Chess, fact or opinion checks, design your own experiment"
+      },
+      {
+        "block_id": "creative",
+        "name": "Creative activity",
+        "minutes": "20-45",
+        "examples": "Sketchbook, comic series, instrument practice"
+      },
+      {
+        "block_id": "reading_language",
+        "name": "Reading or language",
+        "minutes": "20-30 independent reading",
+        "examples": "Family book club, write a report"
+      },
+      {
+        "block_id": "emotional_social",
+        "name": "Emotional or social development",
+        "minutes": "10",
+        "examples": "Setback story, stress signals map, conflict fix-it"
+      },
+      {
+        "block_id": "practical_life",
+        "name": "Practical life skills",
+        "minutes": "15-20",
+        "examples": "Cook a dish, weekly planner, pocket money budget"
+      },
+      {
+        "block_id": "free_play",
+        "name": "Free play and exploration",
+        "minutes": "60",
+        "examples": "Hobby hour, friends, outdoor play"
+      }
+    ],
+    "sample_day": [
+      "School",
+      "After school: snack, sport or outdoor play",
+      "Homework with self-testing",
+      "Hobby hour or instrument practice",
+      "Family dinner and conversation",
+      "Independent reading, devices charging outside the bedroom"
+    ]
+  },
+  {
+    "id": "DP-S5",
+    "stage_id": "S5",
+    "context": "Teens manage more of their own time. Parents help protect balance and stay connected.",
+    "planned_total_minutes": "Teen-planned; aim for daily activity, reading and one connecting conversation",
+    "blocks": [
+      {
+        "block_id": "physical",
+        "name": "Physical activity",
+        "minutes": "60+ daily average",
+        "examples": "Sport, strength training, dance, cycling"
+      },
+      {
+        "block_id": "intellectual",
+        "name": "Intellectual development",
+        "minutes": "self-directed beyond school",
+        "examples": "Deep work sessions, independent investigation, Python projects"
+      },
+      {
+        "block_id": "creative",
+        "name": "Creative activity",
+        "minutes": "30-60 several times a week",
+        "examples": "Band, portfolio piece, writing for an audience"
+      },
+      {
+        "block_id": "reading_language",
+        "name": "Reading or language",
+        "minutes": "20-30",
+        "examples": "Reading for pleasure, news with context, debate night weekly"
+      },
+      {
+        "block_id": "emotional_social",
+        "name": "Emotional or social development",
+        "minutes": "10-15 connecting talk",
+        "examples": "Side-by-side conversations, journal, assertiveness practice"
+      },
+      {
+        "block_id": "practical_life",
+        "name": "Practical life skills",
+        "minutes": "20-30 several times a week",
+        "examples": "Teen chef night, errands, monthly budget"
+      },
+      {
+        "block_id": "free_play",
+        "name": "Free play and exploration",
+        "minutes": "protected downtime daily",
+        "examples": "Friends, games, music, rest"
+      }
+    ],
+    "sample_day": [
+      "School and travel",
+      "Sport or activity",
+      "Study in focused blocks with breaks",
+      "Dinner together when possible",
+      "Downtime and reading; phone out of the bedroom; 8-10 hours of sleep"
+    ]
+  },
+  {
+    "id": "DP-S6",
+    "stage_id": "S6",
+    "context": "Older teens are preparing for exams and adult life. The plan is theirs; parents act as consultants.",
+    "planned_total_minutes": "Self-managed",
+    "blocks": [
+      {
+        "block_id": "physical",
+        "name": "Physical activity",
+        "minutes": "60+ daily average (150-300 a week from 18)",
+        "examples": "Personal fitness plan"
+      },
+      {
+        "block_id": "intellectual",
+        "name": "Intellectual development",
+        "minutes": "self-directed",
+        "examples": "Teach yourself a skill, research with a mentor"
+      },
+      {
+        "block_id": "creative",
+        "name": "Creative activity",
+        "minutes": "as chosen",
+        "examples": "Portfolio, music, writing"
+      },
+      {
+        "block_id": "reading_language",
+        "name": "Reading or language",
+        "minutes": "20-30",
+        "examples": "Read across books, long-form learning"
+      },
+      {
+        "block_id": "emotional_social",
+        "name": "Emotional or social development",
+        "minutes": "weekly check-in",
+        "examples": "Pressure plan, wellbeing plan"
+      },
+      {
+        "block_id": "practical_life",
+        "name": "Practical life skills",
+        "minutes": "several hours a week",
+        "examples": "Meals on a budget, bank account, running the house"
+      },
+      {
+        "block_id": "free_play",
+        "name": "Free play and exploration",
+        "minutes": "real breaks weekly",
+        "examples": "Rest, friends, hobbies"
+      }
+    ],
+    "sample_day": [
+      "School or coaching",
+      "Exercise",
+      "Spaced revision blocks",
+      "One household responsibility",
+      "Family time and rest; protected sleep"
+    ]
+  }
+]

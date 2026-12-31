@@ -1,0 +1,2 @@
+{"name":"LittleVerse","short_name":"LittleVerse","description":"A free, offline-first child development companion for ages 1 to 18.","start_url":"./index.html#today","scope":"./","display":"standalone","background_color":"#24307a","theme_color":"#24307a",
+"icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}

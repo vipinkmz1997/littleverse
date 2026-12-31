@@ -1,0 +1,375 @@
+[
+  {
+    "id": "REF-WHO-U5-2019",
+    "title": "Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age",
+    "publisher": "World Health Organization",
+    "date": "2019-04-24",
+    "url": "https://www.who.int/publications/i/item/9789241550536",
+    "summary_url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+    "type": "guideline",
+    "verification": "page_opened",
+    "key_points": [
+      "Ages 1-2: at least 180 minutes of varied physical activity at any intensity per day; restrained no more than 1 hour at a time; 11-14 hours of good-quality sleep including naps.",
+      "Age 1: sedentary screen time not recommended. Age 2: no more than 1 hour, less is better.",
+      "Ages 3-4: at least 180 minutes of activity of which at least 60 minutes moderate-to-vigorous; no more than 1 hour of sedentary screen time; 10-13 hours of sleep.",
+      "When sedentary, reading and storytelling with a caregiver is encouraged."
+    ]
+  },
+  {
+    "id": "REF-WHO-PA-2020",
+    "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+    "publisher": "Bull FC et al., British Journal of Sports Medicine 54(24):1451-1462",
+    "date": "2020-11-23",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/",
+    "type": "guideline",
+    "verification": "page_opened",
+    "key_points": [
+      "Ages 5-17: an average of at least 60 minutes per day of moderate-to-vigorous, mostly aerobic, physical activity across the week.",
+      "Vigorous aerobic activity and muscle- and bone-strengthening activity on at least 3 days a week.",
+      "Limit sedentary time, particularly recreational screen time."
+    ]
+  },
+  {
+    "id": "REF-AASM-SLEEP-2016",
+    "title": "Recommended Amount of Sleep for Pediatric Populations: A Consensus Statement of the American Academy of Sleep Medicine (endorsed by the American Academy of Pediatrics)",
+    "publisher": "Paruthi S et al., Journal of Clinical Sleep Medicine 12(6):785-786",
+    "date": "2016-06",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308/",
+    "type": "consensus_statement",
+    "verification": "page_opened",
+    "key_points": [
+      "Per 24 hours: 1-2 years 11-14 h (with naps); 3-5 years 10-13 h (with naps); 6-12 years 9-12 h; 13-18 years 8-10 h."
+    ]
+  },
+  {
+    "id": "REF-IAP-SCREEN-2022",
+    "title": "Indian Academy of Pediatrics Guidelines on Screen Time and Digital Wellness in Infants, Children and Adolescents",
+    "publisher": "Gupta P et al., Indian Pediatrics 59:235-244",
+    "date": "2022-03-15",
+    "url": "https://www.indianpediatrics.net/mar2022/235.pdf",
+    "type": "guideline",
+    "verification": "page_opened",
+    "key_points": [
+      "Under 2 years: no screen exposure. 2-5 years: at most 1 hour a day, supervised, less is better. 5-10 years: under 2 hours a day including homework screens.",
+      "Adolescents: no fixed limit, but screens must not displace at least 1 hour of outdoor physical activity, 8-9 hours of sleep, schoolwork, meals, hobbies and family time.",
+      "No screens during meals or in the hour before bed; co-view; device-free bedrooms and dining table; children under 10 should not own a personal device."
+    ]
+  },
+  {
+    "id": "REF-AAP-MEDIA-2016",
+    "title": "Media and Young Minds (AAP Council on Communications and Media policy statement)",
+    "publisher": "American Academy of Pediatrics, Pediatrics 138(5):e20162591",
+    "date": "2016-10-21",
+    "url": "https://www.healthychildren.org/English/family-life/Media/Pages/Where-We-Stand-TV-Viewing-Time.aspx",
+    "type": "policy_statement",
+    "verification": "search_listing",
+    "key_points": [
+      "Avoid digital media other than video-chatting under 18-24 months; for 2-5 years limit to 1 hour a day of high-quality programming, co-viewed."
+    ]
+  },
+  {
+    "id": "REF-AAP-FMP",
+    "title": "Family Media Plan",
+    "publisher": "American Academy of Pediatrics (HealthyChildren.org)",
+    "date": "ongoing",
+    "url": "https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx",
+    "type": "parent_tool",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-CDC-LTSAE-2022",
+    "title": "CDC's 'Learn the Signs. Act Early.' Developmental Milestone Resources to Improve Early Identification of Children with Developmental Delays, Disorders, and Disabilities",
+    "publisher": "Abercrombie J, Wiggins L, Green KK (CDC), Zero to Three 43(1):5-12",
+    "date": "2022-09",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10193264/",
+    "related": "Underlying revision: Zubler JM et al., Evidence-Informed Milestones for Developmental Surveillance Tools, Pediatrics 2022 (checklists released February 2022).",
+    "type": "clinical_framework",
+    "verification": "page_opened",
+    "key_points": [
+      "Revised milestones are ones that at least 75% of children reach by the stated age (earlier lists sometimes used the median), so a missed milestone is a reason to talk to a doctor rather than to wait and see.",
+      "Milestone checklists support developmental monitoring; they are not screening or diagnostic tests."
+    ]
+  },
+  {
+    "id": "REF-HCDC-SERVE-RETURN",
+    "title": "Serve and Return (key concept)",
+    "publisher": "Center on the Developing Child, Harvard University",
+    "date": "ongoing",
+    "url": "https://developingchild.harvard.edu/key-concept/serve-and-return/",
+    "type": "research_summary",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-HCDC-EF",
+    "title": "Executive Function and Self-Regulation (key concept)",
+    "publisher": "Center on the Developing Child, Harvard University",
+    "date": "ongoing",
+    "url": "https://pediatrics.developingchild.harvard.edu/concept/executive-function",
+    "type": "research_summary",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-HCDC-RESILIENCE",
+    "title": "The Science of Resilience (InBrief)",
+    "publisher": "Center on the Developing Child, Harvard University",
+    "date": "2015 (updated PDF 2024)",
+    "url": "https://developingchild.harvard.edu/wp-content/uploads/2024/10/The-Science-of-Resilience2.pdf",
+    "type": "research_summary",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-HCDC-3PRINCIPLES",
+    "title": "Three Principles to Improve Outcomes for Children and Families (2021 update)",
+    "publisher": "Center on the Developing Child, Harvard University",
+    "date": "2021",
+    "url": "https://developingchild.harvard.edu/resources/report/three-principles-to-improve-outcomes-for-children-and-families",
+    "type": "research_summary",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-NCF-2018",
+    "title": "Nurturing Care for Early Childhood Development: a framework for helping children survive and thrive to transform health and human potential",
+    "publisher": "WHO, UNICEF, World Bank Group",
+    "date": "2018-05-23",
+    "url": "https://www.who.int/publications/i/item/9789241514064",
+    "type": "framework",
+    "verification": "search_listing",
+    "key_points": [
+      "Five components of nurturing care: good health, adequate nutrition, responsive caregiving, safety and security, opportunities for early learning."
+    ]
+  },
+  {
+    "id": "REF-AAP-PLAY-2018",
+    "title": "The Power of Play: A Pediatric Role in Enhancing Development in Young Children",
+    "publisher": "Yogman M et al., American Academy of Pediatrics, Pediatrics 142(3):e20182058",
+    "date": "2018-08-20",
+    "url": "https://www.healthychildren.org/English/news/Pages/healthier-children-play-according-to-the-aap.aspx",
+    "type": "clinical_report",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-AAP-LITERACY-2024",
+    "title": "Literacy Promotion: An Essential Component of Primary Care Pediatric Practice (policy statement)",
+    "publisher": "American Academy of Pediatrics, Pediatrics",
+    "date": "2024 (replaces 2014 statement)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39342414/",
+    "type": "policy_statement",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-BRIGHT-FUTURES-4",
+    "title": "Bright Futures: Guidelines for Health Supervision of Infants, Children, and Adolescents, 4th edition",
+    "publisher": "American Academy of Pediatrics",
+    "date": "2017",
+    "url": "https://www.aap.org/en/practice-management/bright-futures/bright-futures-materials-and-tools/bright-futures-guidelines-and-pocket-guide/",
+    "type": "guideline",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-WHO-SUGAR-2015",
+    "title": "Guideline: Sugars intake for adults and children",
+    "publisher": "World Health Organization",
+    "date": "2015-03-04",
+    "url": "https://www.who.int/publications/i/item/9789241549028",
+    "type": "guideline",
+    "verification": "search_listing",
+    "key_points": [
+      "Keep free sugars below 10% of total energy intake, with a further reduction below 5% suggested."
+    ]
+  },
+  {
+    "id": "REF-ICMR-NIN-DGI-2024",
+    "title": "Dietary Guidelines for Indians (2024)",
+    "publisher": "ICMR - National Institute of Nutrition, Hyderabad",
+    "date": "2024-05",
+    "url": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf",
+    "type": "guideline",
+    "verification": "search_listing",
+    "key_points": [
+      "Diverse diets built on whole grains, pulses, vegetables, fruits, nuts and dairy; limit salt, sugar and ultra-processed foods; protein supplements are not recommended for healthy people."
+    ]
+  },
+  {
+    "id": "REF-AAP-CHOKING",
+    "title": "Choking Prevention",
+    "publisher": "American Academy of Pediatrics (HealthyChildren.org)",
+    "date": "ongoing",
+    "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx",
+    "type": "safety_guidance",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-CDC-CHOKING",
+    "title": "Choking Hazards (infant and toddler nutrition)",
+    "publisher": "US Centers for Disease Control and Prevention",
+    "date": "ongoing",
+    "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "type": "safety_guidance",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-AAP-BATTERY",
+    "title": "What Parents Need to Know about Button and Lithium Coin Batteries",
+    "publisher": "American Academy of Pediatrics (HealthyChildren.org)",
+    "date": "ongoing",
+    "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/What-Parents-Need-to-Know-about-Button-and-Lithium-Coin-Batteries.aspx",
+    "type": "safety_guidance",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-AAP-WATER",
+    "title": "Water Safety and Young Children",
+    "publisher": "American Academy of Pediatrics (HealthyChildren.org)",
+    "date": "ongoing",
+    "url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx",
+    "type": "safety_guidance",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-WHO-DROWNING",
+    "title": "Drowning (fact sheet)",
+    "publisher": "World Health Organization",
+    "date": "ongoing",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/drowning",
+    "type": "fact_sheet",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-WHO-DROWNING-GUIDE-2021",
+    "title": "WHO guideline on the prevention of drowning through provision of day-care and basic swimming and water safety skills",
+    "publisher": "World Health Organization",
+    "date": "2021",
+    "url": "https://www.who.int/publications/i/item/9789240030008",
+    "type": "guideline",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-CDC-HEADSUP",
+    "title": "HEADS UP to Parents (concussion)",
+    "publisher": "US Centers for Disease Control and Prevention",
+    "date": "ongoing",
+    "url": "https://www.cdc.gov/headsup/parents",
+    "type": "safety_guidance",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-AAP-SPECIALIZATION-2016",
+    "title": "Sports Specialization and Intensive Training in Young Athletes (clinical report)",
+    "publisher": "Brenner JS and AAP Council on Sports Medicine and Fitness, Pediatrics 138(3):e20162148",
+    "date": "2016-09",
+    "url": "https://www.healthychildren.org/English/news/Pages/AAP-calls-out-causes-of-injury-overtraining-and-burnout-in-youth-sports.aspx",
+    "type": "clinical_report",
+    "verification": "search_listing",
+    "key_points": [
+      "Encourage sampling of several sports and delaying single-sport specialization until around adolescence to lower overuse injury and burnout risk."
+    ]
+  },
+  {
+    "id": "REF-NEP-2020",
+    "title": "National Education Policy 2020",
+    "publisher": "Ministry of Education, Government of India",
+    "date": "2020-07-29",
+    "url": "https://education.gov.in/sites/upload_files/mhrd/files/nep_update/National_Education_Policy_2020_en.pdf",
+    "type": "national_framework",
+    "verification": "search_listing",
+    "key_points": [
+      "5+3+3+4 structure: Foundational (ages 3-8), Preparatory (8-11), Middle (11-14), Secondary (14-18); priority on foundational literacy and numeracy, play- and activity-based learning, mother tongue or home language as medium where possible."
+    ]
+  },
+  {
+    "id": "REF-NCF-FS-2022",
+    "title": "National Curriculum Framework for Foundational Stage 2022",
+    "publisher": "NCERT, Ministry of Education, Government of India",
+    "date": "2022-10-20",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1869612",
+    "type": "national_framework",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-NCF-SE-2023",
+    "title": "National Curriculum Framework for School Education 2023",
+    "publisher": "NCERT, Ministry of Education, Government of India",
+    "date": "2023-08-23",
+    "url": "https://dsel.education.gov.in/sites/default/files/update/ncf_2023.pdf",
+    "type": "national_framework",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-CASEL",
+    "title": "The CASEL Framework (SEL competencies)",
+    "publisher": "Collaborative for Academic, Social, and Emotional Learning",
+    "date": "2020 (current)",
+    "url": "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/",
+    "type": "framework",
+    "verification": "search_listing",
+    "key_points": [
+      "Five competencies: self-awareness, self-management, social awareness, relationship skills, responsible decision-making."
+    ]
+  },
+  {
+    "id": "REF-UNESCO-ITGSE-2018",
+    "title": "International technical guidance on sexuality education: an evidence-informed approach (revised edition)",
+    "publisher": "UNESCO, UNAIDS, UNFPA, UNICEF, UN Women, WHO",
+    "date": "2018",
+    "url": "https://www.who.int/publications/m/item/9789231002595",
+    "type": "guideline",
+    "verification": "search_listing",
+    "key_points": [
+      "Age-appropriate body, consent, relationships and puberty learning from age 5 onwards, building in stages."
+    ]
+  },
+  {
+    "id": "REF-UNESCO-GENAI-2023",
+    "title": "Guidance for generative AI in education and research",
+    "publisher": "UNESCO",
+    "date": "2023-09-07",
+    "url": "https://news.un.org/en/story/2023/09/1140477",
+    "type": "guidance",
+    "verification": "search_listing",
+    "key_points": [
+      "Recommends a minimum age of 13 for independent use of generative AI tools in classrooms, with human-centred, age-appropriate use."
+    ]
+  },
+  {
+    "id": "REF-UNESCO-AICF-2024",
+    "title": "AI competency framework for students",
+    "publisher": "UNESCO",
+    "date": "2024-09",
+    "url": "https://raise.mit.edu/ai-competency-framework-for-students",
+    "type": "framework",
+    "verification": "search_listing",
+    "key_points": [
+      "Four dimensions: human-centred mindset, ethics of AI, AI techniques and applications, AI system design."
+    ]
+  },
+  {
+    "id": "REF-CSTA-2017",
+    "title": "CSTA K-12 Computer Science Standards (revised 2017)",
+    "publisher": "Computer Science Teachers Association",
+    "date": "2017",
+    "url": "https://csteachers.org/k12standards/standards/",
+    "type": "standards",
+    "verification": "search_listing"
+  },
+  {
+    "id": "REF-JUMPSTART-2021",
+    "title": "National Standards for Personal Financial Education (2021)",
+    "publisher": "Jump$tart Coalition and Council for Economic Education",
+    "date": "2021-10-21",
+    "url": "https://jumpstart.org/education/national-standards/",
+    "type": "standards",
+    "verification": "search_listing",
+    "key_points": [
+      "Six areas: earning income, spending, saving, investing, managing credit, managing risk."
+    ]
+  },
+  {
+    "id": "REF-STORYWEAVER",
+    "title": "StoryWeaver (Pratham Books open-licence multilingual children's library)",
+    "publisher": "Pratham Books",
+    "date": "ongoing",
+    "url": "https://storyweaver.org.in/about",
+    "type": "resource",
+    "verification": "search_listing"
+  }
+]

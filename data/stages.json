@@ -1,0 +1,594 @@
+[
+  {
+    "id": "S1",
+    "name": "Early development",
+    "ages": "1-2",
+    "age_min_months": 12,
+    "age_max_months": 35,
+    "nep_stage": "Before the Foundational Stage (home and early care)",
+    "overview": "Between the first and third birthday children move from first steps to running, from single words to short sentences, and from parallel play to the first moments of shared pretend play. Nearly all learning happens through the body, the senses and warm, responsive back-and-forth with familiar adults (what Harvard's Center on the Developing Child calls serve and return). The single most powerful thing a parent can do is notice what the child is interested in and respond to it with words, faces and touch.\n",
+    "domains": {
+      "physical": "Walks steadily, then runs, climbs, squats and kicks a ball. Hands move from raking grasp to pincer grasp, stacking blocks, scribbling, turning thick pages and using a spoon.",
+      "cognitive": "Learns that objects still exist when hidden, explores cause and effect (push, drop, bang), begins simple problem solving such as standing on a stool to reach, sorts by one feature, and starts to pretend (feeding a doll).",
+      "language": "Understands far more than they can say. Moves from a few words around 15 months to about 50 words and two-word phrases by about 30 months. Points to share interest, which is an important early communication skill.",
+      "social_emotional": "Strong attachment to caregivers, some separation distress, big feelings with little ability to manage them, the first signs of empathy (noticing when someone is upset), and a growing wish to do things \"myself\".",
+      "moral_identity": "Has no stable sense of rules yet. Learns what is expected from routines, consistent limits and the adults' emotional reactions."
+    },
+    "milestones": [
+      {
+        "age": "15 months",
+        "items": [
+          "Takes a few steps alone",
+          "Feeds self with fingers",
+          "Tries to say one or two words besides mama or dada",
+          "Looks at a familiar object when you name it",
+          "Follows directions given with a gesture and words",
+          "Copies other children while playing",
+          "Shows you an object they like",
+          "Claps when excited",
+          "Shows affection with hugs or cuddles"
+        ]
+      },
+      {
+        "age": "18 months",
+        "items": [
+          "Walks without holding on",
+          "Scribbles",
+          "Drinks from an open cup, maybe spilling",
+          "Tries to use a spoon",
+          "Climbs on and off a couch or chair",
+          "Tries to say three or more words besides mama or dada",
+          "Follows one-step directions without a gesture",
+          "Copies you doing chores",
+          "Plays with toys in a simple way, such as pushing a car",
+          "Points to show you something interesting"
+        ]
+      },
+      {
+        "age": "2 years",
+        "items": [
+          "Kicks a ball",
+          "Runs",
+          "Walks up a few stairs with or without help",
+          "Eats with a spoon",
+          "Says at least two words together, such as 'more milk'",
+          "Points to at least two body parts",
+          "Uses more gestures, such as nodding or blowing a kiss",
+          "Holds something in one hand while using the other",
+          "Plays with more than one toy at the same time",
+          "Notices when others are hurt or upset"
+        ]
+      },
+      {
+        "age": "30 months",
+        "items": [
+          "Says about 50 words",
+          "Says two or more words including an action word, such as 'doggy run'",
+          "Names things in a book when you point",
+          "Uses things to pretend, such as feeding a block to a doll",
+          "Shows simple problem solving, such as using a stool to reach",
+          "Follows two-step instructions",
+          "Knows at least one colour",
+          "Twists things like doorknobs or lids",
+          "Takes some clothes off alone",
+          "Jumps off the ground with both feet",
+          "Turns book pages one at a time"
+        ]
+      }
+    ],
+    "parents_encourage": [
+      "Talk, sing and narrate daily life; respond to every point, babble and word (serve and return).",
+      "Read together every day for a few minutes, letting the child turn pages and point.",
+      "Floor time and outdoor movement many times a day; at least 180 minutes of varied activity spread across the day (WHO 2019).",
+      "Simple choices (\"red cup or blue cup?\") to build autonomy.",
+      "Safe exploration of textures, water, sand, food and household objects under close watch.",
+      "Predictable routines for meals, naps and bedtime."
+    ],
+    "suitable_activities": [
+      "sensory bins",
+      "stacking and nesting",
+      "ball rolling",
+      "push-pull toys",
+      "picture books",
+      "songs with actions",
+      "water and sand play",
+      "simple puzzles of 2-4 pieces",
+      "pretend kitchen",
+      "scribbling with chunky crayons",
+      "outdoor walks naming things"
+    ],
+    "skills_improving": [
+      "walking to running",
+      "two-hand coordination",
+      "vocabulary",
+      "following simple directions",
+      "self-feeding",
+      "early pretend play",
+      "tolerating short waits"
+    ],
+    "inappropriate_expectations": [
+      "Sharing toys willingly. Toddlers are only beginning to understand other minds; turn-taking with adult help is the realistic goal.",
+      "Sitting still for long periods or \"behaving\" in long adult settings.",
+      "Reading letters, flashcard drills or screen-based \"educational\" programmes. WHO advises no sedentary screen time at age 1 and at most an hour at age 2.",
+      "Toilet training on a fixed date; readiness varies widely, often between 2 and 3 years.",
+      "Controlling tantrums alone. Co-regulation by a calm adult comes first.",
+      "Saying sorry and meaning it."
+    ],
+    "recognizing_interests": [
+      "Notice what they return to again and again (wheels, animals, music, water, books).",
+      "Notice what holds attention longest and what they bring to you to share.",
+      "Rotate a few toys and watch which ones get picked first."
+    ],
+    "talk_to_professional": [
+      "Losing skills they once had, at any age.",
+      "Not walking by about 18 months, not pointing to show things by about 18 months, or no two-word phrases by about 2 years.",
+      "Not responding to their name, or very little eye contact or shared attention.",
+      "Any parent worry. Parents' concerns are a valid reason to ask; developmental monitoring is part of routine child health visits."
+    ],
+    "guidelines": {
+      "physical_activity": "At least 180 minutes a day of varied activity at any intensity; not restrained for more than 1 hour at a time. (REF-WHO-U5-2019)",
+      "sleep": "11-14 hours per 24 hours including naps, with regular sleep and wake times. (REF-WHO-U5-2019, REF-AASM-SLEEP-2016)",
+      "screens": "Under 2 years: no screen exposure (IAP 2022); WHO advises none at age 1 and at most 1 hour at age 2. Video calls with family are a commonly accepted exception (AAP). (REF-IAP-SCREEN-2022, REF-WHO-U5-2019, REF-AAP-MEDIA-2016)"
+    }
+  },
+  {
+    "id": "S2",
+    "name": "Preschool development",
+    "ages": "3-5",
+    "age_min_months": 36,
+    "age_max_months": 71,
+    "nep_stage": "Foundational Stage, early childhood care and education years (ages 3-6)",
+    "overview": "The preschool years are the age of questions, stories and pretend play. Children's language explodes, they become able to hold a conversation, follow simple rules in games and begin to manage their feelings with help. Executive functions (working memory, impulse control and flexible thinking) grow quickly and are built mainly through play, games with rules, stories and chores, not through drills. India's NEP 2020 and NCF for the Foundational Stage (2022) both put play- and activity-based learning at the centre of this period.\n",
+    "domains": {
+      "physical": "Runs, jumps, hops on one foot, climbs playground equipment, pedals a tricycle, catches a large ball. Fine motor moves from fist grip to a tripod grip, cutting with child scissors, drawing a person, threading beads, buttoning.",
+      "cognitive": "Rapid growth in memory, attention and early reasoning; counts objects, sorts by two features, understands \"same and different\", begins to grasp time words, cause and effect, and that other people can think differently (theory of mind, around 4-5).",
+      "language": "Speaks in full sentences, asks who/what/why questions, tells simple stories with a beginning and end, enjoys rhymes and word play. Phonological awareness (hearing rhymes and first sounds) develops and is the foundation for reading.",
+      "social_emotional": "Plays cooperatively, makes friends, likes to be a helper, starts to follow rules and take turns, names basic feelings, and can calm down with support. Fears (dark, monsters) are common.",
+      "moral_identity": "Understands simple rules of fairness, often judged by outcome; begins to feel guilt and pride; forms a basic sense of self including gender and family identity."
+    },
+    "milestones": [
+      {
+        "age": "3 years",
+        "items": [
+          "Has a conversation with at least two back-and-forth exchanges",
+          "Asks who, what, where or why questions",
+          "Says first name when asked",
+          "Talks well enough for others to understand most of the time",
+          "Draws a circle when shown how",
+          "Avoids touching hot objects when warned",
+          "Strings items together, such as large beads",
+          "Puts on some clothes alone",
+          "Uses a fork",
+          "Calms down within about 10 minutes after a parent leaves",
+          "Notices other children and joins them to play"
+        ]
+      },
+      {
+        "age": "4 years",
+        "items": [
+          "Pretends to be something else during play",
+          "Asks to play with children if none are around",
+          "Comforts others who are hurt or sad",
+          "Avoids danger, such as not jumping from tall heights",
+          "Likes to be a helper",
+          "Says sentences with four or more words",
+          "Says some words from a song, story or rhyme",
+          "Talks about at least one thing that happened during the day",
+          "Names a few colours",
+          "Tells what comes next in a well-known story",
+          "Draws a person with three or more body parts",
+          "Catches a large ball most of the time",
+          "Pours water or serves food with adult supervision",
+          "Holds a crayon between fingers and thumb"
+        ]
+      },
+      {
+        "age": "5 years",
+        "items": [
+          "Follows rules or takes turns in games with other children",
+          "Sings, dances or acts for you",
+          "Does simple chores at home",
+          "Tells a story with at least two events",
+          "Answers simple questions about a book after you read it",
+          "Keeps a conversation going with more than three exchanges",
+          "Recognises simple rhymes",
+          "Counts to 10",
+          "Names some numbers between 1 and 5 when you point",
+          "Uses time words such as yesterday and tomorrow",
+          "Pays attention for 5 to 10 minutes during activities",
+          "Writes some letters of their name",
+          "Names some letters when you point",
+          "Buttons some buttons",
+          "Hops on one foot"
+        ]
+      }
+    ],
+    "parents_encourage": [
+      "Daily shared reading with talk about the pictures and story (dialogic reading); rhymes, songs and word games.",
+      "Lots of pretend play, building and art with open-ended materials.",
+      "Games with simple rules (Simon says, freeze dance, board games) that train waiting, remembering and switching.",
+      "Counting and measuring in real life (setting the table, cooking, stairs).",
+      "Naming feelings and coaching calm-down strategies.",
+      "At least 180 minutes of activity a day including 60 minutes of energetic play (WHO 2019).",
+      "Real chores: watering plants, sorting laundry, wiping the table."
+    ],
+    "suitable_activities": [
+      "pretend play corners",
+      "block building",
+      "play dough",
+      "cutting and pasting",
+      "nature walks and collections",
+      "simple science like sink or float",
+      "story retelling with puppets",
+      "counting games",
+      "ludo and snakes and ladders",
+      "music and movement",
+      "tricycle and balance bike",
+      "kitchen helping"
+    ],
+    "skills_improving": [
+      "hand control for drawing and cutting",
+      "sentence length and storytelling",
+      "counting with one-to-one correspondence",
+      "emotion naming",
+      "turn-taking",
+      "attention span",
+      "self-care such as dressing and toileting"
+    ],
+    "inappropriate_expectations": [
+      "Formal reading, writing worksheets or homework. NEP 2020 and NCF-FS 2022 emphasise play-based learning in this stage.",
+      "Sitting through long lessons. Five to fifteen minutes of focused attention is typical.",
+      "Perfect honesty. Young children mix fantasy and reality and test what happens when they say untrue things.",
+      "Losing games gracefully every time.",
+      "Understanding abstract time (\"next month\") or money values."
+    ],
+    "recognizing_interests": [
+      "Watch the themes of pretend play and the questions they ask most often.",
+      "Offer \"taster\" activities across movement, music, art, building, nature and books and note which ones they ask to repeat.",
+      "Notice persistence, such as rebuilding a fallen tower without being asked."
+    ],
+    "talk_to_professional": [
+      "Speech that strangers cannot understand most of the time by age 4.",
+      "Not playing pretend or showing interest in other children by about 4.",
+      "Persistent extreme reactions to sounds, textures or changes that limit daily life.",
+      "Any loss of skills, or any parental worry."
+    ],
+    "guidelines": {
+      "physical_activity": "At least 180 minutes a day, of which at least 60 minutes moderate-to-vigorous (ages 3-4). From age 5, at least 60 minutes of moderate-to-vigorous activity a day on average. (REF-WHO-U5-2019, REF-WHO-PA-2020)",
+      "sleep": "10-13 hours per 24 hours, which may include a nap. (REF-AASM-SLEEP-2016, REF-WHO-U5-2019)",
+      "screens": "At most 1 hour a day, co-viewed, high-quality content; less is better; no screens at meals or in the hour before bed. (REF-IAP-SCREEN-2022, REF-WHO-U5-2019)"
+    }
+  },
+  {
+    "id": "S3",
+    "name": "Foundational learning",
+    "ages": "6-8",
+    "age_min_months": 72,
+    "age_max_months": 107,
+    "nep_stage": "Foundational Stage, Classes 1-2, moving into the Preparatory Stage (Class 3)",
+    "overview": "Children enter formal schooling and the big task becomes foundational literacy and numeracy: reading with understanding, writing simple sentences, number sense and the four operations. They think logically about concrete things, love facts, collections and rules, and start comparing themselves with others. Friendships matter more, and a sense of competence (\"I can do things\") becomes central to self-esteem. Home is the place to keep curiosity alive and protect plenty of play.\n",
+    "domains": {
+      "physical": "Rides a bicycle, swims with lessons, skips, throws and catches with growing accuracy; handwriting becomes more controlled. Steady growth; baby teeth are lost.",
+      "cognitive": "Concrete logical thinking (conservation, classification, seriation), longer attention (often 15-25 minutes), better working memory, beginnings of planning and strategy in games.",
+      "language": "Learns to decode and then read fluently; vocabulary grows fast through reading and conversation; enjoys jokes, riddles and word play; writes short stories and notes.",
+      "social_emotional": "Friendships are based on shared activities; strong sense of fairness; sensitive to criticism and failure; learns to cope with frustration with coaching.",
+      "moral_identity": "Understands rules and intentions better; may be rigid about rules; begins to see things from another person's perspective."
+    },
+    "milestones": [
+      {
+        "age": "6-8 years (typical tendencies)",
+        "items": [
+          "Reads simple books independently by around the end of this stage, with wide variation",
+          "Writes several connected sentences",
+          "Adds and subtracts within 100 and understands place value",
+          "Tells time and understands days, weeks and months",
+          "Rides a bicycle and plays simple team games",
+          "Names and explains feelings and uses one or two calm-down strategies",
+          "Keeps one or more close friendships",
+          "Manages basic self-care and simple chores without reminders on good days"
+        ]
+      }
+    ],
+    "parents_encourage": [
+      "Read aloud even after the child can read alone; take turns reading pages.",
+      "Play board and card games that use counting, strategy and fair play.",
+      "Give a weekly responsibility (feeding a pet, watering plants, packing the school bag).",
+      "Encourage collections, simple experiments and \"why\" investigations.",
+      "At least 60 minutes of active play a day and muscle- and bone-strengthening play like climbing and jumping on 3 or more days a week (WHO 2020).",
+      "Praise effort, strategies and persistence rather than intelligence."
+    ],
+    "suitable_activities": [
+      "bicycle riding",
+      "swimming lessons where available",
+      "kitchen science",
+      "gardening",
+      "Lego or building sets",
+      "simple coding games unplugged",
+      "comics and early chapter books",
+      "drawing and craft projects",
+      "family quizzes",
+      "maps of the neighbourhood",
+      "money games with coins"
+    ],
+    "skills_improving": [
+      "reading fluency and comprehension",
+      "written expression",
+      "mental arithmetic",
+      "sustained attention",
+      "planning",
+      "emotional vocabulary",
+      "cooperation in groups"
+    ],
+    "inappropriate_expectations": [
+      "Hours of homework or tuition after school.",
+      "Reading at the same pace as classmates or siblings; reading readiness varies by a year or more.",
+      "Mature handling of losing, teasing or unfairness without support.",
+      "Independent safe use of the internet or a personal device. IAP advises no personal devices before 10.",
+      "Choosing a single sport, instrument or career path."
+    ],
+    "recognizing_interests": [
+      "Keep a simple interest log for a term: what they choose in free time, what they talk about, what they practise unasked.",
+      "Offer short trials (4-8 weeks) of clubs or classes before longer commitments.",
+      "Watch for flow: losing track of time in an activity."
+    ],
+    "talk_to_professional": [
+      "Persistent difficulty learning letter sounds or reading simple words despite good teaching by the end of Class 2.",
+      "Difficulty paying attention or sitting still that affects school and friendships across settings.",
+      "Frequent worries, stomach aches before school, or refusal to go to school.",
+      "Signs of bullying, sudden changes in mood, sleep or appetite."
+    ],
+    "guidelines": {
+      "physical_activity": "Average of at least 60 minutes a day of moderate-to-vigorous activity; vigorous and muscle/bone strengthening on at least 3 days a week. (REF-WHO-PA-2020)",
+      "sleep": "9-12 hours per 24 hours. (REF-AASM-SLEEP-2016)",
+      "screens": "Under 2 hours a day including homework screens (ages 5-10), co-viewed where possible, no personal device; no screens in the hour before bed. (REF-IAP-SCREEN-2022)"
+    }
+  },
+  {
+    "id": "S4",
+    "name": "Expanding abilities",
+    "ages": "9-12",
+    "age_min_months": 108,
+    "age_max_months": 155,
+    "nep_stage": "Preparatory Stage (Classes 3-5) into the Middle Stage (Classes 6-8)",
+    "overview": "Pre-teens become capable of deeper projects, real skill building and abstract ideas such as fractions, ratios, history and fairness in society. Peer relationships grow in importance, and many children begin puberty (often between 8 and 13 in girls and 9 and 14 in boys, with wide variation). Interests can become passions, and this is the age when practice, mastery and independence grow fastest. Parents shift from director to coach.\n",
+    "domains": {
+      "physical": "Growth spurts begin, strength and coordination improve; puberty starts for many. Sports skills become more refined and tactical.",
+      "cognitive": "Moves from concrete toward early abstract thinking; can plan multi-step projects, use evidence, understand other viewpoints and think about thinking (metacognition).",
+      "language": "Reads longer novels and non-fiction, writes structured paragraphs and reports, argues a point with reasons, enjoys humour and wordplay with double meanings.",
+      "social_emotional": "Friendships become more about loyalty and trust; sensitivity to peer acceptance; self-consciousness grows; mood can be more variable as puberty begins.",
+      "moral_identity": "Understands fairness, rules as agreements that can change, and social issues; develops a sense of justice and early personal values."
+    },
+    "milestones": [
+      {
+        "age": "9-12 years (typical tendencies)",
+        "items": [
+          "Reads chapter books and informational texts for pleasure and learning",
+          "Writes organised paragraphs and short reports",
+          "Works with fractions, decimals and multi-step word problems",
+          "Plans and completes a project over several days with some support",
+          "Uses a range of strategies to manage frustration and stress",
+          "Keeps friendships through disagreements",
+          "Handles money in small amounts and understands saving toward a goal",
+          "Takes care of personal hygiene with reminders as puberty starts"
+        ]
+      }
+    ],
+    "parents_encourage": [
+      "Long-form projects of their choice (a model, a garden, a comic, a science fair investigation, a coding game).",
+      "Regular conversations about friendships, the news and online life without lecturing.",
+      "Age-appropriate talks about puberty before it starts, using correct body terms.",
+      "Pocket money with a simple save-spend-share system.",
+      "Varied sports and active play rather than early specialisation (AAP 2016).",
+      "Real responsibility: cooking a simple meal, managing a timetable, travelling short known routes with a plan."
+    ],
+    "suitable_activities": [
+      "team and individual sports",
+      "instrument learning",
+      "block-based coding and simple robotics",
+      "science investigations",
+      "astronomy nights",
+      "debates at the dinner table",
+      "chapter books and graphic novels",
+      "cooking a dish",
+      "budgeting a family outing",
+      "community service projects",
+      "hobby clubs"
+    ],
+    "skills_improving": [
+      "abstract reasoning",
+      "written argument",
+      "independent study habits",
+      "time management",
+      "emotional insight",
+      "negotiation and conflict repair",
+      "sports technique"
+    ],
+    "inappropriate_expectations": [
+      "Adult-level organisation without scaffolds such as checklists and calendars.",
+      "Unsupervised social media. Most major platforms set 13 as a minimum age in their terms.",
+      "Total emotional stability during early puberty.",
+      "Year-round single-sport training or excessive coaching hours.",
+      "Competitive exam coaching that crowds out sleep, play and friendships."
+    ],
+    "recognizing_interests": [
+      "Notice what they research on their own, what they talk about with friends, and what they choose to practise.",
+      "Look for persistence after setbacks and improvement over months, not quick talent.",
+      "Let them drop and pick up activities with a reasonable minimum commitment (for example one term)."
+    ],
+    "talk_to_professional": [
+      "Persistent sadness, withdrawal, anxiety or irritability lasting more than two weeks.",
+      "Big changes in eating, worries about body weight or shape, or very restrictive eating.",
+      "Signs of bullying or cyberbullying, or school refusal.",
+      "Puberty signs much earlier or later than peers (talk to a paediatrician; timing varies widely)."
+    ],
+    "guidelines": {
+      "physical_activity": "Average of at least 60 minutes a day of moderate-to-vigorous activity; vigorous and muscle/bone strengthening on at least 3 days a week. (REF-WHO-PA-2020)",
+      "sleep": "9-12 hours per 24 hours. (REF-AASM-SLEEP-2016)",
+      "screens": "Ages 9-10: under 2 hours a day including homework (IAP). From 10: no fixed limit, but screens must not crowd out at least 1 hour of outdoor activity, sleep, homework, meals and family time; agree a family media plan. (REF-IAP-SCREEN-2022, REF-AAP-FMP)"
+    }
+  },
+  {
+    "id": "S5",
+    "name": "Adolescence and identity",
+    "ages": "13-15",
+    "age_min_months": 156,
+    "age_max_months": 191,
+    "nep_stage": "Middle Stage (Classes 6-8) into the Secondary Stage (Classes 9-10)",
+    "overview": "Early and middle adolescence is a period of rapid brain and body change, rising independence, intense friendships and the question \"Who am I?\". The brain's reward and social systems are highly active while planning and impulse-control systems are still maturing into the twenties, so teens benefit from autonomy with clear safety limits. Adolescents learn best when they feel respected, have a say, and can connect learning to purpose.\n",
+    "domains": {
+      "physical": "Puberty in full swing for most; large growth spurts; sleep timing naturally shifts later. Strength and endurance grow quickly; sports participation often drops, especially among girls, which makes encouragement important.",
+      "cognitive": "Abstract and hypothetical thinking, scientific reasoning, ability to argue both sides, growing interest in ethics, politics and big questions.",
+      "language": "Reads adult-level texts, writes essays, uses language to build identity (slang, humour), can present and debate.",
+      "social_emotional": "Peers are central; romantic interests may begin; heightened self-consciousness; mood variability; increased risk for anxiety and depression, so connection with parents remains protective.",
+      "moral_identity": "Develops personal values, questions rules and authority, explores identity across culture, faith, gender, interests and future roles."
+    },
+    "milestones": [
+      {
+        "age": "13-15 years (typical tendencies)",
+        "items": [
+          "Manages a weekly school and activity schedule with occasional help",
+          "Reasons about hypotheticals and evaluates evidence",
+          "Forms and expresses personal opinions with reasons",
+          "Maintains close friendships and handles group dynamics",
+          "Takes responsibility for own hygiene, simple meals and errands",
+          "Begins to connect interests to future possibilities"
+        ]
+      }
+    ],
+    "parents_encourage": [
+      "Keep talking: short, regular, side-by-side conversations (car rides, walks, cooking) work better than face-to-face lectures.",
+      "Negotiate rules together and explain the reasons; increase freedom as trust is shown.",
+      "Protect 8-10 hours of sleep and keep phones out of the bedroom at night.",
+      "Support at least one physical activity they enjoy.",
+      "Encourage deep work on an interest: a competition, a project, an instrument, a sport, a club.",
+      "Give real responsibilities such as planning a family trip, managing a monthly allowance, or cooking a weekly family meal.",
+      "Discuss media, online safety, consent and healthy relationships openly."
+    ],
+    "suitable_activities": [
+      "sports teams and fitness routines",
+      "music bands and choirs",
+      "coding projects and robotics clubs",
+      "debate and Model UN",
+      "science competitions and olympiads if they enjoy them",
+      "volunteering",
+      "part-time responsibilities at home",
+      "creative writing",
+      "photography",
+      "budgeting and mock investing",
+      "career shadowing"
+    ],
+    "skills_improving": [
+      "self-management",
+      "critical evaluation of information",
+      "argument writing",
+      "independent learning",
+      "emotional regulation",
+      "empathy across difference",
+      "financial decision-making"
+    ],
+    "inappropriate_expectations": [
+      "That they will share everything with parents, or want to spend all free time with family.",
+      "Early sleep times that fight their biological clock; aim for enough total sleep instead.",
+      "Choosing a final career or stream with certainty at 14.",
+      "Studying 10-12 hours a day for exams, or giving up all exercise, hobbies and friends.",
+      "Perfect risk judgement in exciting or peer situations."
+    ],
+    "recognizing_interests": [
+      "Ask what they would do with a free Saturday, and what problems they would like to solve.",
+      "Notice the topics they follow online and the people they admire.",
+      "Offer short real-world experiences: a workshop, a day with a professional, an online course, a club."
+    ],
+    "talk_to_professional": [
+      "Persistent low mood, hopelessness, self-harm, or talk of not wanting to live. Seek help the same day; in India Tele-MANAS (14416) offers free mental health support.",
+      "Disordered eating, extreme exercise, or rapid weight change.",
+      "Substance use, or sharp changes in friends, grades, sleep or behaviour.",
+      "Signs of online exploitation or harassment."
+    ],
+    "guidelines": {
+      "physical_activity": "Average of at least 60 minutes a day of moderate-to-vigorous activity; vigorous and muscle/bone strengthening on at least 3 days a week. (REF-WHO-PA-2020)",
+      "sleep": "8-10 hours per 24 hours. (REF-AASM-SLEEP-2016)",
+      "screens": "No fixed limit; screens must not displace at least 1 hour of outdoor activity, 8-9 hours of sleep, schoolwork, meals or family time; device-free bedroom at night; ongoing talk about online safety and wellbeing. (REF-IAP-SCREEN-2022)"
+    }
+  },
+  {
+    "id": "S6",
+    "name": "Independence and adulthood preparation",
+    "ages": "16-18",
+    "age_min_months": 192,
+    "age_max_months": 227,
+    "nep_stage": "Secondary Stage (Classes 11-12)",
+    "overview": "Late adolescence is preparation for adult life: higher education or work, managing money, health, relationships and citizenship. Teens can think in a long-term, abstract and principled way, and they need practice making real decisions with a safety net. The parent's role moves from coach to consultant: available, interested, honest, and gradually handing over control.\n",
+    "domains": {
+      "physical": "Most reach adult height; habits of sleep, eating and exercise formed now often last. Risk-taking (driving, substances) needs open conversation and clear agreements.",
+      "cognitive": "Strong abstract reasoning, planning and specialised knowledge; can learn complex subjects independently; still developing consistency in self-control under stress or peer pressure.",
+      "language": "Writes for different audiences (applications, reports, persuasive pieces), presents and negotiates, discusses complex social and philosophical issues.",
+      "social_emotional": "Deeper, more stable friendships and romantic relationships; growing independence from family; stress from exams and decisions about the future.",
+      "moral_identity": "Consolidates values and worldview; interest in social causes; begins adult roles such as voting at 18."
+    },
+    "milestones": [
+      {
+        "age": "16-18 years (typical tendencies)",
+        "items": [
+          "Manages own schedule, study and appointments",
+          "Cooks several simple meals and manages basic household tasks",
+          "Uses a bank account, tracks spending and understands credit and fraud risks",
+          "Researches and compares higher education, training or job options",
+          "Seeks help appropriately for health, emotional or academic problems",
+          "Travels independently on public transport with a plan",
+          "Holds informed views on social issues and respects different views"
+        ]
+      }
+    ],
+    "parents_encourage": [
+      "Hand over real control of money, schedules, applications and appointments step by step.",
+      "Discuss decisions as a consultant: ask questions, share information and experience, let them decide where safe.",
+      "Keep sleep, exercise and friendships protected during exam years.",
+      "Encourage work experience, internships, volunteering or a small business.",
+      "Talk openly about relationships, consent, alcohol, drugs, driving and online reputation.",
+      "Encourage reading widely and following quality news from several sources."
+    ],
+    "suitable_activities": [
+      "part-time work or internships",
+      "independent projects and portfolios",
+      "advanced coding and AI projects",
+      "research projects",
+      "competitive or recreational sport",
+      "leadership roles in clubs",
+      "community service",
+      "travel planning",
+      "personal budgeting and investing simulations",
+      "college and career research"
+    ],
+    "skills_improving": [
+      "self-directed learning",
+      "long-term planning",
+      "financial management",
+      "professional communication",
+      "ethical reasoning",
+      "stress management",
+      "independent living"
+    ],
+    "inappropriate_expectations": [
+      "That they no longer need parental warmth and interest.",
+      "Choosing a stream, college or career only to fulfil family expectations.",
+      "Studying without breaks, sleep or exercise during board or entrance exam preparation.",
+      "Perfect money management from the first month; mistakes with small sums are part of learning."
+    ],
+    "recognizing_interests": [
+      "Help them map strengths, values and interests together and test them through real experience.",
+      "Encourage informational interviews with people in fields they are curious about.",
+      "Treat changes of direction as information, not failure."
+    ],
+    "talk_to_professional": [
+      "Persistent low mood, anxiety, panic, self-harm or suicidal thoughts. Seek help the same day; Tele-MANAS (14416) in India.",
+      "Substance dependence, risky driving or dangerous behaviour.",
+      "Disordered eating or extreme exercise.",
+      "Sleep problems lasting weeks that affect daily life."
+    ],
+    "guidelines": {
+      "physical_activity": "Average of at least 60 minutes a day of moderate-to-vigorous activity until 17; from 18 the adult guideline is 150-300 minutes of moderate activity a week plus muscle strengthening on 2 or more days. (REF-WHO-PA-2020)",
+      "sleep": "8-10 hours per 24 hours until 18. (REF-AASM-SLEEP-2016)",
+      "screens": "No fixed limit; protect sleep, study, exercise and relationships; build self-managed habits and digital reputation awareness. (REF-IAP-SCREEN-2022)"
+    }
+  }
+]

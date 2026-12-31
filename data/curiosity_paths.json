@@ -1,0 +1,521 @@
+[
+  {
+    "id": "GK-EARTH_GEOGRAPHY",
+    "topic": "Earth and geography",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "Where does rain come from?"
+        ],
+        "activity": "Splash in puddles, feel sand, soil and water; name sun, rain, wind.",
+        "discussion": "Look, the wind is moving the leaves."
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "Why is the sky blue?",
+          "Where does a river go?"
+        ],
+        "activity": "Make a mini river with sand and water in a tray and watch it flow downhill.",
+        "discussion": "Where do you think the water goes after the rain?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "Why do we have seasons and monsoons?",
+          "What is inside the Earth?"
+        ],
+        "activity": "Layer a 'Earth cake' with clay (crust, mantle, core); track the monsoon's arrival on a map of India.",
+        "discussion": "Which places in India get the most rain, and why?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "How do volcanoes and earthquakes happen?",
+          "Why are deserts dry?"
+        ],
+        "activity": "Model plate movement with biscuits on jam; read a topographic map of a hill station.",
+        "discussion": "How does geography shape what people eat and wear?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "How is climate different from weather?",
+          "Why are glaciers melting?"
+        ],
+        "activity": "Analyse 30 years of temperature data for your city from a public source.",
+        "discussion": "Who is most affected by climate change and why?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "How do rivers, borders and resources shape conflicts and cooperation?"
+        ],
+        "activity": "Write a geography brief on water sharing between states or countries.",
+        "discussion": "How should countries share rivers fairly?"
+      }
+    ]
+  },
+  {
+    "id": "GK-COUNTRIES_CULTURES",
+    "topic": "Countries and cultures",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "What songs did grandma sing?"
+        ],
+        "activity": "Hear lullabies in family languages.",
+        "discussion": "This is how Nani says goodnight."
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "How do children in other places say hello?"
+        ],
+        "activity": "Learn hello in five languages; try a dish from another state.",
+        "discussion": "What festivals do our friends celebrate?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "How many languages are spoken in India?",
+          "What do children eat for breakfast around the world?"
+        ],
+        "activity": "Make a 'breakfast around the world' poster.",
+        "discussion": "What is the same and different about families everywhere?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "Why do people migrate?",
+          "How do cultures mix?"
+        ],
+        "activity": "Interview a family that moved from another state or country.",
+        "discussion": "What foods in India came from other places, like potatoes and chillies?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "What shapes identity?",
+          "What are stereotypes and why are they harmful?"
+        ],
+        "activity": "Pen-pal or school exchange project with another region.",
+        "discussion": "Have you ever been judged by a stereotype?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "How does globalisation change cultures?"
+        ],
+        "activity": "Research a cultural tradition and its modern changes.",
+        "discussion": "What should be preserved and what should change?"
+      }
+    ]
+  },
+  {
+    "id": "GK-HISTORY_CIVILIZATIONS",
+    "topic": "Human history and civilisations",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "Who is in our family?"
+        ],
+        "activity": "Look at old family photos.",
+        "discussion": "This is Papa when he was little."
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "What was it like when grandparents were children?"
+        ],
+        "activity": "Ask a grandparent about their childhood toys and games.",
+        "discussion": "Did they have phones when Dada was small?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "How did people live before electricity?",
+          "Who built the pyramids and Harappa?"
+        ],
+        "activity": "Make a family timeline and a 'then and now' chart.",
+        "discussion": "What would you miss most without electricity?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "How did the Indus Valley people plan their cities?",
+          "Why do empires rise and fall?"
+        ],
+        "activity": "Visit a museum or heritage site and make a field journal.",
+        "discussion": "What did ancient people invent that we still use?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "How did India win independence?",
+          "What caused the World Wars?"
+        ],
+        "activity": "Compare two sources about the same event.",
+        "discussion": "How do historians decide what is true?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "What lessons do history and the Constitution offer today?"
+        ],
+        "activity": "Oral history project recording an elder's memories with permission.",
+        "discussion": "Which historical decisions still shape our lives?"
+      }
+    ]
+  },
+  {
+    "id": "GK-SPACE",
+    "topic": "Space, planets, stars and galaxies",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "Where does the moon go?"
+        ],
+        "activity": "Say goodnight to the moon each evening.",
+        "discussion": "Look, the moon is round tonight."
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "Why does the moon change shape?",
+          "Is the sun a star?"
+        ],
+        "activity": "Moon diary (LV-S2-AST-001).",
+        "discussion": "What would you pack for a trip to the moon?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "Why is there day and night?",
+          "Which planet is biggest?"
+        ],
+        "activity": "Torch-and-ball day and night model (LV-S3-AST-001).",
+        "discussion": "Could people live on Mars?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "How far are the planets?",
+          "How do rockets work?"
+        ],
+        "activity": "Toilet-paper scale model; balloon rocket on a string.",
+        "discussion": "What did Chandrayaan-3 discover near the Moon's south pole?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "How are stars born and how do they die?",
+          "What is a light-year?"
+        ],
+        "activity": "Star map night (LV-S5-AST-001).",
+        "discussion": "Are we alone in the universe?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "How did the universe begin?",
+          "How do we find exoplanets?"
+        ],
+        "activity": "Analyse public exoplanet transit data.",
+        "discussion": "Should humans settle other planets?"
+      }
+    ]
+  },
+  {
+    "id": "GK-ANIMALS_BIODIVERSITY",
+    "topic": "Animals and biodiversity",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "What sound does a cow make?"
+        ],
+        "activity": "Watch birds, cats, ants and cows on walks; animal sounds songs.",
+        "discussion": "The bird is eating seeds."
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "Where do animals sleep?",
+          "Why do birds fly?"
+        ],
+        "activity": "Build a bird feeder and watch visitors.",
+        "discussion": "Which animals live in our neighbourhood?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "How does a caterpillar become a butterfly?",
+          "What do animals need to survive?"
+        ],
+        "activity": "Observe a life cycle; make a food chain mobile.",
+        "discussion": "What would happen if all the bees disappeared?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "Why are tigers endangered?",
+          "How do animals adapt?"
+        ],
+        "activity": "Visit a national park, zoo with conservation programmes, or watch a quality documentary; create an adaptation poster.",
+        "discussion": "Should we protect animals that are dangerous to people?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "How does evolution work?",
+          "What is biodiversity worth?"
+        ],
+        "activity": "Citizen science bird count (for example eBird or the Great Backyard Bird Count).",
+        "discussion": "Is it ever right to change an ecosystem?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "How do genetics and conservation science work together?"
+        ],
+        "activity": "Volunteer with a conservation group; research a species recovery plan.",
+        "discussion": "How should development and conservation be balanced?"
+      }
+    ]
+  },
+  {
+    "id": "GK-HUMAN_BODY",
+    "topic": "The human body and health",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "Where is your nose?"
+        ],
+        "activity": "Body part songs and naming games.",
+        "discussion": "Your tummy is full!"
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "Why does my heart beat fast when I run?",
+          "Why do we need to sleep?"
+        ],
+        "activity": "Feel heartbeat before and after jumping.",
+        "discussion": "What do our bones do?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "Where does food go?",
+          "How do we see and hear?"
+        ],
+        "activity": "Body systems book (LV-S3-HLT-001).",
+        "discussion": "Which body part would you most like to learn about?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "How do vaccines work?",
+          "What happens in puberty?"
+        ],
+        "activity": "Model lungs with a bottle and balloons.",
+        "discussion": "Why do bodies grow at different times?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "How does the brain learn?",
+          "How do drugs and alcohol affect the body?"
+        ],
+        "activity": "Measure reaction time before and after a good night's sleep.",
+        "discussion": "What helps teenage brains do their best?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "How do doctors decide on a treatment?",
+          "What is a clinical trial?"
+        ],
+        "activity": "Learn first aid and CPR on a certified course.",
+        "discussion": "Who should decide about your health care?"
+      }
+    ]
+  },
+  {
+    "id": "GK-INVENTIONS_DISCOVERIES",
+    "topic": "Inventions and discoveries",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "What makes the light come on?"
+        ],
+        "activity": "Explore switches and toys with an adult.",
+        "discussion": "You pressed it, and the light came on!"
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "Who invented the wheel?",
+          "How does a bicycle move?"
+        ],
+        "activity": "Roll objects with and without wheels.",
+        "discussion": "What would you invent to help Mummy or Papa?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "Who invented the telephone and the aeroplane?",
+          "How was zero discovered?"
+        ],
+        "activity": "Invention timeline game.",
+        "discussion": "Which invention could you not live without?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "How did penicillin get discovered by accident?",
+          "How do inventions change jobs?"
+        ],
+        "activity": "Inventor's notebook: design a solution to a home problem.",
+        "discussion": "Is every invention good?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "How did the internet start?",
+          "Who gets credit for discoveries?"
+        ],
+        "activity": "Research an invention's full story including people often left out.",
+        "discussion": "Should inventions be patented or shared freely?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "What will be the most important invention of your lifetime?"
+        ],
+        "activity": "Innovation challenge or hackathon entry.",
+        "discussion": "How should society manage powerful new technologies like AI?"
+      }
+    ]
+  },
+  {
+    "id": "GK-FAMOUS_PEOPLE",
+    "topic": "Scientists, thinkers, artists and leaders",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "Who are the helpers in our family?"
+        ],
+        "activity": "Talk about family members' work.",
+        "discussion": "Dadi grows vegetables."
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "Who helps us in our community?"
+        ],
+        "activity": "Picture books about inspiring people (for example the Little People, Big Dreams series).",
+        "discussion": "What would you like to do when you grow up?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "What did Kalpana Chawla, Marie Curie and C. V. Raman discover?"
+        ],
+        "activity": "Make a 'hero card' for a scientist, artist or leader each month.",
+        "discussion": "What made them keep going when things were hard?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "How did Mahatma Gandhi, Nelson Mandela and Malala Yousafzai change the world?",
+          "What did Srinivasa Ramanujan, Ada Lovelace and Homi Bhabha contribute?"
+        ],
+        "activity": "Biography book club and a timeline of lives.",
+        "discussion": "Which quality of theirs do you share?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "What can we learn from the failures of famous people?",
+          "Who is missing from history books?"
+        ],
+        "activity": "Research a lesser-known Indian scientist, artist or reformer such as Anandi Gopal Joshi, Savitribai Phule or Satyendra Nath Bose.",
+        "discussion": "Can a person be admired and criticised at the same time?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "What does leadership mean in your generation?"
+        ],
+        "activity": "Interview a local leader or professional you admire.",
+        "discussion": "What legacy would you want to leave?"
+      }
+    ]
+  },
+  {
+    "id": "GK-HOW_THINGS_WORK",
+    "topic": "Everyday science and how things work",
+    "steps": [
+      {
+        "stage_id": "S1",
+        "questions": [
+          "What happens when I drop it?"
+        ],
+        "activity": "Drop, roll and bang safe objects.",
+        "discussion": "It fell down! Things fall down."
+      },
+      {
+        "stage_id": "S2",
+        "questions": [
+          "Why does ice melt?",
+          "How does a fridge keep food cold?"
+        ],
+        "activity": "Melt ice cubes in sun and shade and compare.",
+        "discussion": "Where did the ice go?"
+      },
+      {
+        "stage_id": "S3",
+        "questions": [
+          "How does a pressure cooker work?",
+          "Why do boats float?"
+        ],
+        "activity": "Make a foil boat and test how many coins it holds.",
+        "discussion": "How does water get to our tap?"
+      },
+      {
+        "stage_id": "S4",
+        "questions": [
+          "How does a phone send a message?",
+          "How is electricity made?"
+        ],
+        "activity": "Take apart an old, unplugged gadget with an adult (no batteries or capacitors).",
+        "discussion": "Where does our electricity come from?"
+      },
+      {
+        "stage_id": "S5",
+        "questions": [
+          "How do solar panels, engines and GPS work?"
+        ],
+        "activity": "Build a simple electric motor kit.",
+        "discussion": "Which technologies would help your city most?"
+      },
+      {
+        "stage_id": "S6",
+        "questions": [
+          "How do large systems like the power grid or UPI keep running?"
+        ],
+        "activity": "Map a system from start to end with a diagram.",
+        "discussion": "What happens when a big system fails?"
+      }
+    ]
+  }
+]
